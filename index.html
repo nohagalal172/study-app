@@ -162,6 +162,9 @@ a { color: inherit; }
   .tiles { grid-template-columns: repeat(4, 1fr); }
   .prose p, .question { max-width: 62ch; }
 }
+.prose p, .points li, .question, .choice-text, .feedback-why, .feedback-title,
+.sol-q, .sol-a, .sol-why, .review-q, .review-a, .review-why, .title, .row-title, .row-sub,
+.h2, .label, .kicker, .note, .hint { unicode-bidi: plaintext; }
 .qtype { margin: 0 0 6px; font-size: 12px; color: var(--ink-3); font-weight: 600; }
 .sol-tag { flex: none; margin-inline-start: auto; font-size: 10.5px; color: var(--ink-3); border: 1px solid var(--hairline); border-radius: 999px; padding: 2px 8px; line-height: 1.6; }
 .sol summary::after { margin-inline-start: 6px; }
@@ -335,7 +338,7 @@ function demoFinal(subject) {
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : demoUnits(termId + '-social', 'الدراسات')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
-    { id: termId + '-science', name: 'العلوم', units: demoUnits(termId + '-science', 'العلوم'), final: demoFinal('العلوم') },
+    { id: termId + '-science', name: 'العلوم', units: (termId === 't1' ? scienceUnitsT1(termId + '-science') : demoUnits(termId + '-science', 'العلوم')), final: (termId === 't1' ? realScienceFinal() : demoFinal('العلوم')) },
     { id: termId + '-math', name: 'الرياضيات', units: demoUnits(termId + '-math', 'الرياضيات'), final: demoFinal('الرياضيات') },
     { id: termId + '-arabic', name: 'اللغة العربية', units: demoUnits(termId + '-arabic', 'العربي'), final: demoFinal('العربي') },
     { id: termId + '-ict', name: 'ICT', units: demoUnits(termId + '-ict', 'الـICT'), final: demoFinal('الـICT') }
@@ -987,7 +990,6 @@ function viewHome() {
       '<p class="intro">اختاري الترم، وبعدها المادة. كل درس فيه أربع خطوات: الشرح، أهم النقط اللي بتيجي في الامتحان، أسئلة، وامتحان. وبعد كل وحدة أسئلة وامتحان عليها، وفي آخر كل مادة امتحان على المنهج كله.</p>' +
     '</div>' +
     '<div class="list">' + TERMS.map(termCard).join('') + '</div>' +
-    '<p class="note">المواد الخمسة موجودة في الترمين وجاهزة للتنقل. المحتوى اللي جوه دلوقتي نموذج للشكل، ومكتوب عليه، لحد ما يوصل المنهج الحقيقي.</p>' +
     '<p class="foot">' + (storageOk
       ? 'الدرجات بتتحفظ على الجهاز ده، وتفضل موجودة لما ترجعي تفتحي الملف تاني.'
       : 'المتصفح مش سامح بالحفظ على الجهاز، فالدرجات هتفضل في الصفحة دي بس.') + '</p>' +
@@ -1268,6 +1270,667 @@ SOCIAL_REVIEW.push(
   ESSAY('قارن بين: نظام السافانا في أمريكا الجنوبية وأستراليا.', 'كلتاهما مناطق انتقالية بين الغابات المدارية المطيرة والصحاري الحارة القاحلة، وتختلف أنواع الحشائش ومواسم الأمطار من قارة لأخرى.'),
   ESSAY('قارن بين: مناطق وجود نظام التندرا في أمريكا الشمالية وأمريكا الجنوبية.', 'في أمريكا الشمالية تنتشر في شمال القارة وجرينلاند، وفي أمريكا الجنوبية في أقصى جنوب القارة.')
 );
+/* ===== Science - Term 1 - Unit 1 Lesson 1 (Ministry book, English edition) ===== */
+function realScienceU1L1(u) {
+  return L(u + 'l1', 'Types of Chemical Reactions', [
+    'A chemical reaction is a process in which bonds are broken in the molecules of the reactants, and new bonds are formed in the molecules of the products, leading to the formation of new substances with different properties. We know a chemical reaction has happened through a change in colour or odour, evolution of a gas, formation of a precipitate, or emission of light and heat.',
+    'Direct combination reactions: two or more substances combine to form a new compound. Most metals combine with oxygen when heated in air, but they differ in reactivity: magnesium burns with a bright white flame forming white magnesium oxide (2Mg + O2 → 2MgO); steel wool (iron) burns with bright sparks forming magnetic iron oxide (3Fe + 2O2 → Fe3O4); copper does not burn with a visible flame but a black layer of copper oxide forms on its surface (2Cu + O2 → 2CuO). So magnesium is more reactive than iron, and iron is more reactive than copper.',
+    'Decomposition reactions: some compounds break down into simpler components using a form of energy such as heat or light. Red mercury oxide decomposes on heating into silver-coloured mercury and oxygen gas (2HgO → 2Hg + O2), and calcium carbonate decomposes on heating into calcium oxide and carbon dioxide (CaCO3 → CaO + CO2).',
+    'Single replacement reactions: one element replaces another element in one of its compounds. Metals differ in their chemical reactivity, and chemists arrange metals in a descending order of reactivity called the chemical reactivity series. Metals that precede hydrogen in the series replace hydrogen in dilute acids; metals that follow hydrogen do not react with dilute acids or water because they cannot replace hydrogen. Aluminum does not react instantly with dilute hydrochloric acid because a layer of aluminum oxide coats its surface and acts as an isolating layer, and this layer needs time to corrode.',
+    'Highly reactive metals at the top of the series react with water and replace its hydrogen. Sodium floats on the water surface because its density is lower than that of water, moves rapidly, and reacts violently producing sodium hydroxide solution and hydrogen gas (2Na + 2H2O → 2NaOH + H2), usually with a yellowish-orange flame.',
+    'Double replacement reactions happen between two ionic compounds, usually in aqueous solution, when the anions and cations exchange their positions to form two new compounds. The reaction of an acid with an alkali is a neutralization reaction producing a salt and water: HCl + NaOH → NaCl + H2O. With a universal indicator, sodium hydroxide solution turns violet; adding dilute hydrochloric acid gradually changes the colour to green (the neutralization point), then yellow, orange and red as more acid is added.',
+    'An acid can also react with a salt: hydrochloric acid with sodium carbonate produces sodium chloride, water and carbon dioxide (Na2CO3 + 2HCl → 2NaCl + H2O + CO2), and the evolved carbon dioxide turns clear limewater turbid. Two salt solutions can give a precipitation reaction: silver nitrate solution with sodium chloride solution produces sodium nitrate solution and a white precipitate of silver chloride (AgNO3 + NaCl → NaNO3 + AgCl), which turns violet when exposed to light for a while.',
+    'Oxidation and reduction (redox): oxidation is a chemical process in which an atom or ion loses one electron or more, and reduction is a process in which an atom or ion gains one electron or more. In Zn + CuSO4 → ZnSO4 + Cu, the zinc atom loses two electrons (Zn → Zn²⁺ + 2e⁻) and is oxidized, so zinc is the reducing agent, while the copper ion gains the two electrons (Cu²⁺ + 2e⁻ → Cu) and is reduced, so copper sulphate is the oxidizing agent. Oxidation and reduction are two concurrent processes that happen at the same time.'
+  ], [
+    'A chemical reaction produces new substances with different properties; evidence includes change in colour or odour, gas evolution, precipitate formation, and emission of light or heat.',
+    'Direct combination: two or more substances combine to form one new compound, as when metals combine with oxygen on heating.',
+    'Reactivity with oxygen: magnesium (white MgO) > iron (magnetic Fe3O4) > copper (black CuO, no visible flame).',
+    'Decomposition uses heat or light to break a compound into simpler components, e.g. 2HgO → 2Hg + O2 and CaCO3 → CaO + CO2.',
+    'Single replacement: one element replaces another in its compound.',
+    'The chemical reactivity series arranges metals in descending order of chemical reactivity.',
+    'Metals before hydrogen replace hydrogen in dilute acids; metals after hydrogen do not react with dilute acids or water.',
+    'Sodium reacts violently with water producing sodium hydroxide and hydrogen gas, with a yellowish-orange flame.',
+    'Double replacement: two ionic compounds exchange anions and cations to form two new compounds.',
+    'Neutralization is the reaction of an acid with an alkali producing a salt and water, e.g. HCl + NaOH → NaCl + H2O.',
+    'Acid with a carbonate salt gives a salt, water and carbon dioxide, which turns limewater turbid.',
+    'Precipitation: two salt solutions form an insoluble salt, e.g. AgCl white precipitate from AgNO3 + NaCl.',
+    'Oxidation is loss of electrons; reduction is gain of electrons; the reducing agent loses electrons and the oxidizing agent gains them.'
+  ], [
+    Q('When magnesium burns in air, the white substance formed is:', ['magnesium oxide (MgO)', 'magnesium carbonate', 'magnesium hydroxide'], 0, '2Mg + O2 → 2MgO, and it burns with a bright white flame.'),
+    Q('The reaction 2HgO → 2Hg + O2 is an example of:', ['a decomposition reaction', 'a direct combination reaction', 'a double replacement reaction'], 0, 'Red mercury oxide breaks down on heating into mercury and oxygen.'),
+    Q('Metals that come before hydrogen in the chemical reactivity series:', ['replace hydrogen in dilute acids', 'do not react with dilute acids', 'react with water only after heating'], 0, 'Metals after hydrogen cannot replace it, so they do not react with dilute acids or water.'),
+    Q('The reaction HCl + NaOH → NaCl + H2O is called:', ['a neutralization reaction', 'a precipitation reaction', 'a decomposition reaction'], 0, 'An acid with an alkali gives a salt and water.'),
+    Q('Adding silver nitrate solution to sodium chloride solution produces:', ['a white precipitate of silver chloride', 'a brown gas', 'no visible change'], 0, 'AgNO3 + NaCl → NaNO3 + AgCl, and the precipitate turns violet in light.'),
+    TF('Iron is more reactive than copper.', true, 'Iron burns with bright sparks forming Fe3O4, while copper only forms a black layer of CuO.'),
+    TF('Copper burns in air with a visible flame.', false, 'Copper does not burn with a visible flame; a black layer of copper oxide forms on its surface.'),
+    TF('In Zn + CuSO4, zinc is oxidized and acts as the reducing agent.', true, 'Zinc loses two electrons (Zn → Zn²⁺ + 2e⁻).'),
+    ESSAY('Explain why aluminum does not react instantly with dilute hydrochloric acid.', 'A layer of aluminum oxide (Al2O3) coats its surface and acts as an isolating layer that prevents the acid from reaching the metal; the layer needs some time to corrode, and then effervescence and hydrogen bubbles appear.'),
+    ESSAY('Compare direct combination and decomposition reactions, with one example of each.', 'In a direct combination reaction two or more substances combine to form a new compound, as in 2Mg + O2 → 2MgO. In a decomposition reaction one compound breaks down into simpler components using heat or light, as in CaCO3 → CaO + CO2.')
+  ], [
+    Q('Which metal reacts fastest with dilute hydrochloric acid?', ['magnesium', 'iron', 'copper'], 0, 'Magnesium is the most reactive of the three and copper does not react at all.'),
+    Q('The reaction CaCO3 → CaO + CO2 is a:', ['decomposition reaction', 'combination reaction', 'single replacement reaction'], 0, 'Calcium carbonate decomposes on heating.'),
+    Q('Universal indicator in a strong alkali solution turns:', ['violet', 'red', 'green'], 0, 'Green is the neutralization point.'),
+    Q('Silverware is cleaned with aluminum foil because aluminum:', ['is more reactive than silver and replaces it', 'melts and covers the silver', 'dissolves silver sulphide in water'], 0, 'Aluminum replaces silver during the reaction and restores its lustre.'),
+    TF('Metals that follow hydrogen in the reactivity series react with water.', false, 'They cannot replace hydrogen, so they do not react with dilute acids or water.'),
+    TF('Sodium floats on the surface of water because its density is lower than the density of water.', true, 'It also moves rapidly and reacts violently, producing sodium hydroxide and hydrogen.'),
+    ESSAY('What is the chemical reactivity series?', 'It is the arrangement of metal elements in a descending order according to their chemical reactivity. Metals before hydrogen replace it in dilute acids, and metals after hydrogen do not react with dilute acids or water.'),
+    ESSAY('Why does a white precipitate form when silver nitrate solution is added to sodium chloride solution?', 'Because a double replacement reaction occurs: the ions exchange positions and produce sodium nitrate solution and silver chloride, which is insoluble in water and separates as a white precipitate that turns violet in light.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 1 Lesson 2 (Ministry book, English edition) ===== */
+function realScienceU1L2(u) {
+  return L(u + 'l2', 'Combustion Reactions and Environmental Pollution', [
+    'For combustion to occur, all three elements of the combustion triangle (fire triangle) must be present: a flammable material (fuel), oxygen, and heat energy (ignition source). If one of them is absent, combustion does not happen.',
+    'Combustion begins only when a material reaches its ignition point, which is the lowest temperature a material must reach to start catching fire and continue burning spontaneously. Dry paper reaches its ignition point quickly, while wet paper does not burn easily because water absorbs heat and delays the paper from reaching its ignition point. Flammability expresses how easily and quickly a material ignites at the surrounding temperature; highly flammable materials such as gasoline and alcohol carry warning signs on their containers.',
+    'Combustion is a chemical reaction between a substance and oxygen that releases heat, light, or both, and produces new substances that vary according to the type of substance burned. Most metals burn and produce metal oxides that are basic, and some of these oxides dissolve in water forming alkaline solutions that turn litmus blue, as with magnesium forming MgO. Most nonmetals burn and produce nonmetal oxides that are acidic, and most of these dissolve in water forming acids that turn litmus red, as with coal (carbon) forming CO2.',
+    'Complete and incomplete combustion of hydrocarbon gases: hydrocarbon gases such as methane consist mainly of hydrogen and carbon (natural gas is mainly methane, while butagas is mostly propane and butane). Complete combustion happens in an abundant supply of oxygen and produces carbon dioxide and water vapour in addition to a large amount of heat energy: CH4 + 2O2 → CO2 + 2H2O + heat.',
+    'Incomplete combustion happens when there is not enough oxygen, and its products depend on how much oxygen is available: carbon monoxide may be produced along with water vapour, or soot (a form of carbon) with water vapour. Incomplete combustion of a given mass of a hydrocarbon fuel releases less thermal energy than complete combustion of the same mass.',
+    'The flame colour of a domestic gas stove shows the type of combustion: a blue flame means enough oxygen and complete combustion, giving carbon dioxide, water vapour and a large amount of heat with faster cooking and lower gas consumption, while a yellow flame means incomplete combustion due to a lack of oxygen, producing toxic carbon monoxide and black soot and reducing heating efficiency.',
+    'Products of combustion: carbon dioxide (colourless, odourless, does not burn or support combustion, heavier than air, dissolves in water forming carbonic acid), carbon monoxide (toxic, colourless, odourless, formed in incomplete combustion), water vapour (from burning hydrogen-containing materials, condenses into droplets when cooled), carbon soot (fine black particles from incomplete combustion), sulphur dioxide (when a sulphur-containing fuel burns; colourless with a choking odour, dissolves in water forming sulphurous acid), and nitrogen oxides (mainly from burning nitrogen-containing compounds in fossil fuels; nitric oxide reacts with oxygen to form reddish-brown nitrogen dioxide with a pungent choking odour, which dissolves in water forming nitrous and nitric acids).',
+    'Polluting combustion processes include burning agricultural wastes (rice straw burned in piles undergoes incomplete combustion and releases suspended carbon particles forming the black cloud, which reduces visibility, causes breathing difficulty and increases asthma and chest allergies), combustion in car engines (exhaust contains carbon monoxide, carbon dioxide, soot and nitrogen oxides and is a main cause of air pollution in cities), and combustion in industry (metal smelting, ceramics, cement and glass, petroleum distillation and power plants burning fossil fuels).',
+    'Pollution can be reduced by using cleaner fuels such as natural gas or switching to electric cars, relying on eco-friendly public transport, installing filters to purify gases before they leave factory chimneys, using renewable energy such as solar and wind, and using a catalytic converter in cars, which depends on catalysts that speed up redox reactions converting toxic gases such as carbon monoxide and nitrogen oxides into safer substances such as carbon dioxide and nitrogen. Natural gas is preferred to coal because it produces low carbon dioxide emissions and very low sulphur oxides and carbon particles.'
+  ], [
+    'The combustion triangle has three elements: flammable material (fuel), oxygen, and heat energy (ignition source).',
+    'Ignition point is the lowest temperature a material must reach to start catching fire and continue burning spontaneously.',
+    'Flammability expresses how easily and quickly a material ignites at the surrounding temperature.',
+    'Combustion is a reaction between a substance and oxygen that releases heat, light, or both.',
+    'Most metal oxides are basic and turn litmus blue; most nonmetal oxides are acidic and turn litmus red.',
+    'Complete combustion of hydrocarbons in abundant oxygen gives carbon dioxide, water vapour and a large amount of heat.',
+    'Incomplete combustion gives carbon monoxide or soot with water vapour, and releases less heat for the same mass of fuel.',
+    'A blue gas flame means complete combustion; a yellow flame means incomplete combustion with carbon monoxide and soot.',
+    'Combustion products: CO2, CO, water vapour, soot, SO2 from sulphur-containing fuels, and nitrogen oxides.',
+    'Burning rice straw in piles gives incomplete combustion and the black cloud, which increases asthma and chest allergies.',
+    'Car exhaust is a main cause of air pollution in cities; the catalytic converter converts CO and nitrogen oxides into safer substances.',
+    'Industrial pollution is reduced by natural gas, filters on chimneys and renewable energy; natural gas is cleaner than coal.'
+  ], [
+    Q('The three elements that must be present for combustion are:', ['fuel, oxygen and heat', 'fuel, water and heat', 'oxygen, water and light'], 0, 'They form the combustion (fire) triangle.'),
+    Q('The lowest temperature a material must reach to start catching fire is called the:', ['ignition point', 'melting point', 'boiling point'], 0, 'Water absorbs heat, so wet paper reaches it slowly.'),
+    Q('Complete combustion of methane produces:', ['carbon dioxide and water vapour', 'carbon monoxide and hydrogen', 'sulphur dioxide and water vapour'], 0, 'CH4 + 2O2 → CO2 + 2H2O + heat.'),
+    Q('Burning a fuel that contains sulphur impurities produces:', ['sulphur dioxide', 'nitrogen dioxide', 'carbon monoxide'], 0, 'It dissolves in water forming sulphurous acid.'),
+    Q('The black cloud that appears over Egyptian fields results mainly from:', ['incomplete combustion of piled rice straw', 'complete combustion of natural gas', 'evaporation of irrigation water'], 0, 'Suspended carbon particles (soot) are released in dense smoke.'),
+    TF('Incomplete combustion of a given mass of fuel releases more heat than complete combustion of the same mass.', false, 'It releases less thermal energy than complete combustion.'),
+    TF('Most metal oxides are basic and turn litmus blue.', true, 'Magnesium oxide dissolves in water forming an alkaline solution.'),
+    TF('A yellow flame in a gas stove indicates complete combustion.', false, 'A yellow flame means a lack of oxygen and incomplete combustion producing carbon monoxide and soot.'),
+    ESSAY('Why is natural gas preferred to coal as a source of heat energy?', 'Because its combustion is less harmful to the environment: it produces low carbon dioxide emissions, while emissions of sulphur oxides and carbon particles are very low, unlike coal which produces a very high proportion of carbon dioxide and greater amounts of sulphur oxides and carbon particles.'),
+    ESSAY('Explain the role of the catalytic converter in cars.', 'It reduces environmental pollution from fuel combustion in the engine. It contains catalysts that speed up redox reactions in the exhaust system, converting toxic gases such as carbon monoxide and nitrogen oxides into safer substances such as carbon dioxide and nitrogen.')
+  ], [
+    Q('Which gas is toxic and colourless and forms during incomplete combustion?', ['carbon monoxide', 'carbon dioxide', 'nitrogen'], 0, 'It forms because of a lack of oxygen.'),
+    Q('The colour of nitrogen dioxide gas is:', ['reddish-brown', 'colourless', 'pale blue'], 0, 'It has a pungent choking odour.'),
+    Q('Soot is a form of:', ['carbon', 'sulphur', 'nitrogen'], 0, 'Fine black particles from the incomplete combustion of hydrocarbons.'),
+    Q('The gas that turns clear limewater turbid is:', ['carbon dioxide', 'carbon monoxide', 'oxygen'], 0, 'It dissolves in water forming carbonic acid.'),
+    TF('Water vapour produced by combustion condenses into water droplets when cooled.', true, 'That is why anhydrous cobalt chloride paper changes from pale blue to pink.'),
+    TF('Burning coal produces very low amounts of sulphur oxides.', false, 'Coal combustion produces greater amounts of sulphur oxides and carbon particles than natural gas.'),
+    ESSAY('State three ways to reduce pollution caused by combustion in industry.', 'Using natural gas as a fuel because it causes less environmental pollution, installing filters to purify gases before they leave factory chimneys, and using renewable energy sources such as solar and wind energy to generate electricity.'),
+    ESSAY('Why does wet paper not burn easily?', 'Because water absorbs heat, so the paper takes longer to reach its ignition point; combustion begins only when a material reaches that temperature.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 1 Lesson 3 (Ministry book, English edition) ===== */
+function realScienceU1L3(u) {
+  return L(u + 'l3', 'Smoking and Its Hazards', [
+    'Tobacco plant leaves contain many chemical substances. The most important is nicotine: a natural organic compound that contains carbon, hydrogen and nitrogen in its chemical structure and has an alkaline effect. The high temperature generated when a cigarette is lit causes nicotine to vaporize and change into a gas, which mixes with the smoke and is inhaled by the smoker.',
+    'The combustion of tobacco leaves and their components releases a mixture of harmful substances: toxic gases such as carbon monoxide and hydrogen cyanide, gases that irritate the respiratory system such as nitrogen oxides and ammonia, and the combustion of carbohydrates and proteins produces carbon monoxide and tar, which is a viscous liquid made up of a mixture of the combustion products of sugars, plant proteins and fibres. Tobacco also contains mineral elements such as potassium, magnesium and calcium, toxic heavy elements most importantly cadmium, lead and arsenic, and small amounts of radioactive elements such as polonium-210 that can cause radiation damage to a smoker lungs.',
+    'During smoking, mineral and radioactive elements pass through four stages: volatilization, when some heavy metals and radioactive elements vaporize as tobacco ignites and become gases or adhere to fine tar particles; inhalation, when radioactive atoms enter the lungs and deposit in the bronchi branches; radioactive accumulation, which causes DNA damage in lung cells and increases the risk of cancerous tumours; and ash, the residual ash that contains nonvolatile minerals such as calcium and potassium and gives the ash its white or grey colour.',
+    'A cigarette is not merely a paper roll containing dried plant leaves: once it is lit, complex chemical reactions produce several thousand chemicals, most of which are toxic gases and carcinogenic substances. Tobacco smoking is therefore one of the greatest threats to public health, estimated to cause more than 8 million deaths worldwide every year according to reports of the World Health Organization and the Egyptian Ministry of Health.',
+    'On the respiratory system, smoking changes the lungs from their normal pink colour to a dark or black colour because of the deposition of tar and fine chemical particles within the lung tissues. Over time the lungs lose their elasticity and their capacity gradually decreases, so smokers suffer from chronic shortness of breath, continuous coughing and a noticeable decline in the ability to perform physical activity, and the risk of lung cancer increases. Alveoli are small, thin-walled and numerous structures that give a large surface area for gas exchange between the lungs and the blood.',
+    'Smoking may also cause emphysema: when smoke is inhaled, sticky tar condenses and gradually deposits on the inner walls of the alveoli, so the lung tissue loses its elasticity, and as tar continues to accumulate the walls of the alveoli rupture and change from numerous small sacs into large sagging cavities. The surface area available for gas exchange decreases greatly, less oxygen reaches the blood, and the patient suffers from severe chronic difficulty in breathing.',
+    'On the circulatory system, carbon monoxide produced by smoking binds to blood haemoglobin much faster than oxygen does, which reduces the amount of oxygen carried in the blood. Nicotine also increases heart rate, raises blood pressure and constricts blood vessels, which increases the risk of heart disease and atherosclerosis. On the nervous system and senses, toxins from smoking cause disorders, and nicotine may increase anxiety and cause sleep and vision disorders, and in the long term may negatively affect brain function.',
+    'When a person smokes, nicotine quickly reaches the brain and stimulates the secretion of substances that cause a temporary feeling of well-being; this effect fades quickly and creates a craving for another trial, so repeated smoking leads to addiction and makes smoking a harmful habit that is difficult to quit. The harm is not limited to people: smoking releases large amounts of carbon dioxide that contribute to global warming, and cigarette butts are among the most widespread forms of litter, containing harmful chemicals that leach into soil and water and affect living organisms.',
+    'There are different types of smoking. Traditional smoking relies on burning tobacco leaves in cigarettes, while vaping (e-smoking) relies on heating a nicotine-containing liquid with an electronic device. It is a common misconception that vaping is less harmful than traditional smoking, but both cause severe direct damage to the lungs and heart, and the high nicotine concentration in vaping causes rapid addiction and may lead to acute disorders of heart and nervous system functions.',
+    'Exposure to smoking products is either active smoking, when a smoker deliberately inhales smoke from burning tobacco or the aerosol released by vaping devices, or passive smoking, when non-smokers inhale smoke exhaled by a smoker or smoke released from the burning tip of a cigarette. This smoke contains higher concentrations of toxic and carcinogenic gases because it has not passed through the cigarette filter, so non-smokers are at risk of the same heart and respiratory diseases that may affect active smokers.',
+    'Prevention of smoking begins with a conscious personal decision supported by the surrounding environment and healthy behaviours: decide to refuse and learn to say no to anyone who offers you to smoke, choose positive friends and stay away from peers who encourage smoking, keep yourself engaged in positive activities such as exercise, reading or hobbies, avoid smoking areas to protect yourself from passive smoking, ask for help from a parent or a teacher when you feel pressured, and learn about the harmful effects of smoking.'
+  ], [
+    'Nicotine is a natural organic compound containing carbon, hydrogen and nitrogen with an alkaline effect, and it is the substance that causes addiction.',
+    'Burning tobacco releases toxic gases such as carbon monoxide and hydrogen cyanide, and irritant gases such as nitrogen oxides and ammonia.',
+    'Tar is a viscous liquid formed from the combustion products of sugars, plant proteins and fibres, and it deposits in the lungs.',
+    'Tobacco contains heavy elements such as cadmium, lead and arsenic, and radioactive elements such as polonium-210.',
+    'The stages of mineral and radioactive elements during smoking: volatilization, inhalation, radioactive accumulation, then ash.',
+    'Smoking produces several thousand chemicals, most of them toxic or carcinogenic, and causes more than 8 million deaths a year worldwide.',
+    'Tar deposition darkens the lungs and makes them lose elasticity, so lung capacity decreases and the risk of lung cancer increases.',
+    'Emphysema: tar on the alveoli walls makes them rupture into large sagging cavities, so the surface area for gas exchange decreases.',
+    'Carbon monoxide binds to haemoglobin faster than oxygen, so less oxygen is carried in the blood.',
+    'Nicotine raises heart rate and blood pressure and constricts blood vessels, increasing the risk of heart disease and atherosclerosis.',
+    'Vaping is not less harmful than traditional smoking; both damage the lungs and heart and cause rapid addiction.',
+    'Passive smoking is dangerous because the smoke has not passed through the cigarette filter, so it carries higher concentrations of toxic gases.',
+    'Prevention: refuse, choose positive friends, keep busy with useful activities, avoid smoking areas, ask for help, and learn about the harms.'
+  ], [
+    Q('Which substance in cigarette smoke causes addiction?', ['nicotine', 'tar', 'water vapour'], 0, 'Nicotine reaches the brain quickly and creates craving.'),
+    Q('Which gas reduces the ability of the blood to carry oxygen?', ['carbon monoxide', 'nitrogen', 'oxygen'], 0, 'It binds to haemoglobin much faster than oxygen does.'),
+    Q('The walls of the alveoli are damaged and the surface area for gas exchange decreases because of the accumulation of:', ['tar', 'nicotine', 'lead'], 0, 'This condition is called emphysema.'),
+    Q('Which element in tobacco smoke is radioactive and deposits in the lungs?', ['polonium-210', 'cadmium', 'arsenic'], 0, 'It causes DNA damage in lung cells and increases the risk of cancerous tumours.'),
+    Q('Passive smoking is dangerous because the inhaled smoke:', ['has not passed through the cigarette filter', 'contains more oxygen', 'contains less tar than filtered smoke'], 0, 'So it carries higher concentrations of toxic and carcinogenic gases.'),
+    TF('Vaping is less harmful than traditional smoking.', false, 'Both cause severe direct damage to the lungs and heart, and vaping causes rapid addiction.'),
+    TF('Tar deposition makes the lungs lose their elasticity and decreases their capacity.', true, 'Smokers then suffer chronic shortness of breath and continuous coughing.'),
+    TF('Smoking harms only the smoker and has no effect on the environment.', false, 'It releases carbon dioxide that contributes to global warming, and cigarette butts pollute soil and water.'),
+    ESSAY('Define emphysema and explain how it reduces the amount of oxygen reaching the blood.', 'Emphysema is a lung condition caused by smoking: sticky tar deposits on the inner walls of the alveoli, the lung tissue loses its elasticity, and the walls of the alveoli rupture and change into large sagging cavities. The surface area available for gas exchange decreases greatly, so less oxygen reaches the blood and the patient suffers severe chronic difficulty in breathing.'),
+    ESSAY('Give two reasons why smoking is a harmful habit that is difficult to quit.', 'Because nicotine reaches the brain quickly and stimulates substances that give a temporary feeling of well-being; this effect fades quickly and creates a craving for another trial, so repeated smoking leads to addiction.')
+  ], [
+    Q('Which body organ is directly damaged by smoking, reducing the ability to perform physical activity?', ['the lungs', 'the bones', 'the nails'], 0, 'Tar deposition reduces lung capacity and causes chronic shortness of breath.'),
+    Q('Nicotine affects the circulatory system by:', ['raising heart rate and blood pressure and constricting blood vessels', 'widening blood vessels and lowering blood pressure', 'increasing the oxygen carried by the blood'], 0, 'This increases the risk of heart disease and atherosclerosis.'),
+    Q('The dark or black colour of a smoker lungs is due to:', ['deposition of tar and fine chemical particles', 'deposition of oxygen', 'loss of water'], 0, 'Normal lungs are pink.'),
+    Q('One effect of smoking on the nervous system is:', ['increased anxiety and sleep and vision disorders', 'improved memory', 'increased calm and better sleep'], 0, 'Toxins from smoking cause disorders in the nervous system.'),
+    TF('Cigarette butts are harmless to soil and water.', false, 'They contain harmful chemicals that leach into soil and water and affect living organisms.'),
+    TF('Active smoking means deliberately inhaling smoke from burning tobacco or aerosol from vaping devices.', true, 'Passive smoking is inhaling smoke exhaled by a smoker or released from the burning tip.'),
+    ESSAY('State three ways to prevent smoking.', 'Decide to refuse and say no to anyone who offers a cigarette, choose positive friends and stay away from peers who encourage smoking, keep busy with positive activities such as exercise or reading, avoid smoking areas, and ask a parent or teacher for help when pressured.'),
+    ESSAY('Explain how smoking harms the surrounding environment.', 'It releases large amounts of carbon dioxide into the atmosphere, contributing to global warming, and cigarette butts are among the most widespread forms of litter, containing harmful chemicals that leach into soil and water and affect living organisms.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 2 Lesson 1 (Ministry book, English edition) ===== */
+function realScienceU2L1(u) {
+  return L(u + 'l1', 'Electric Current', [
+    'Metals such as copper and aluminum are good conductors of electricity because their atoms tend to lose some electrons, which become free. Free electrons are electric charges that move within the metal. Metals contain an abundance of free electrons that move randomly, but when metal wires form a closed electric circuit, the electric cell pushes these free electrons in one direction along a continuous path.',
+    'The flow of electric charges through a conducting material is called electric current. For electric current to flow through a circuit, an electric source is needed to drive the electric charges, and a closed electric circuit is needed so that the charges can flow through a closed path.',
+    'Electric current intensity expresses the quantity of electric charge that passes through a cross-section of a conductor per second. If a quantity of charge (Q) coulombs passes through a cross-section of a conductor in time (t) seconds, then I = Q/t. The unit of current intensity is the ampere (A), which is equivalent to coulomb per second (C/s).',
+    'To measure the electric current intensity in a circuit we use an ammeter, and it is connected in series with the component through which the current intensity is to be measured.',
+    'Electric charges flow through a conductor from a point of higher electric potential to a point of lower electric potential, just as water flows from the container with the higher water level to the one with the lower level. By convention, the electric current flows through a circuit from the positive pole of the source, which is of higher potential, to its negative pole, which is of lower potential, while the free electrons actually flow from the negative pole towards the positive pole. No electric current flows between two points in a circuit if there is no electric potential difference between them.',
+    'The electric potential difference between two points (voltage) is the work done to move one coulomb of electric charge between these two points. If (W) joules of work are done to move (Q) coulombs between two points, then V = W/Q. Its unit is the volt (V), which is equivalent to joule per coulomb (J/C), and it is measured with a voltmeter connected in parallel across the two points.',
+    'The electric source is the source of electrical energy in a circuit, responsible for driving electric charges through it. There are two types: a direct-voltage source such as an electric cell and a battery, which supplies a direct current of constant intensity flowing in one direction, and an alternating-voltage source such as an alternating-current generator, which supplies an alternating current whose value and direction change with time.',
+    'The total work done by an electrical source to move one coulomb of charge through the whole circuit is called the electromotive force (emf) of the source; it is denoted by the Greek letter epsilon and measured in volts. Because the circuit must form a complete conducting path, the emf is divided into an external potential difference (V) across the battery terminals and an internal potential difference within the source to overcome the internal resistance, so the emf is greater than V. In this unit we assume the internal resistance is negligible, so the potential difference between the terminals equals the emf.'
+  ], [
+    'Metals conduct electricity because they contain free electrons that can move within the metal.',
+    'Electric current is the flow of electric charges through a conducting material.',
+    'Two conditions are needed for current to flow: an electric source and a closed electric circuit.',
+    'Electric current intensity is the quantity of electric charge passing through a cross-section of a conductor per second.',
+    'I = Q/t, and the unit of current intensity is the ampere (A) = coulomb per second (C/s).',
+    'The ammeter measures current intensity and is connected in series.',
+    'Charges flow from higher to lower electric potential; by convention current flows from the positive pole to the negative pole.',
+    'Free electrons actually move from the negative pole towards the positive pole.',
+    'No current flows between two points with no potential difference between them.',
+    'Potential difference (voltage) is the work done to move one coulomb between two points: V = W/Q, measured in volts (J/C).',
+    'The voltmeter measures potential difference and is connected in parallel.',
+    'A direct-voltage source (cell, battery) gives direct current; an alternating generator gives alternating current.',
+    'Electromotive force is the total work done by the source to move one coulomb through the whole circuit; it is measured in volts and is greater than the terminal potential difference when internal resistance is not negligible.'
+  ], [
+    Q('Electric current is the flow of:', ['electric charges through a conducting material', 'free neutrons through a wire', 'water through a pipe'], 0, 'Metals contain free electrons that move when the circuit is closed.'),
+    Q('The unit of electric current intensity is the:', ['ampere', 'volt', 'joule'], 0, 'One ampere equals one coulomb per second.'),
+    Q('The ammeter is connected in a circuit:', ['in series with the component', 'in parallel across the component', 'instead of the battery'], 0, 'To measure the current intensity passing through the component.'),
+    Q('The electric potential difference is measured in:', ['volts', 'amperes', 'coulombs'], 0, 'One volt equals one joule per coulomb.'),
+    Q('The voltmeter is connected:', ['in parallel across the two points', 'in series with the battery', 'in series with the lamp'], 0, 'To measure the potential difference between two points.'),
+    TF('Free electrons in a metal move from the negative pole towards the positive pole.', true, 'The conventional current direction is from the positive pole to the negative pole.'),
+    TF('An electric cell supplies an alternating current.', false, 'A cell supplies a direct current of constant intensity in one direction; an alternating generator supplies alternating current.'),
+    TF('No electric current flows between two points if there is no potential difference between them.', true, 'Current flows from a point of higher potential to one of lower potential.'),
+    ESSAY('State the conditions needed for an electric current to flow in a circuit.', 'An electric source is needed to drive the electric charges, and the circuit must be closed so that the charges can flow through a continuous closed path.'),
+    ESSAY('A charge of 12 coulombs passes through a cross-section of a conductor in 4 seconds. Calculate the current intensity.', 'I = Q/t = 12/4 = 3 amperes.')
+  ], [
+    Q('The electric potential difference between two points is:', ['the work done to move one coulomb between them', 'the charge passing per second', 'the resistance of the conductor'], 0, 'V = W/Q and its unit is the volt.'),
+    Q('Which of the following is a direct-voltage source?', ['a battery', 'an alternating-current generator', 'a voltmeter'], 0, 'Cells and batteries supply direct current.'),
+    Q('The electromotive force of a source is measured in:', ['volts', 'amperes', 'ohms'], 0, 'It is the total work done to move one coulomb through the whole circuit.'),
+    Q('When the internal resistance of a source is negligible, the potential difference across its terminals is:', ['equal to its electromotive force', 'greater than its electromotive force', 'zero'], 0, 'Because emf = external potential difference + internal potential difference.'),
+    TF('By convention, the electric current flows from the positive pole to the negative pole.', true, 'This convention was defined before electrons were discovered.'),
+    TF('A voltmeter is connected in series with the component.', false, 'A voltmeter is connected in parallel across the two points.'),
+    ESSAY('Explain the difference between a direct-voltage source and an alternating-voltage source.', 'A direct-voltage source such as an electric cell or a battery supplies a direct current that has constant intensity and flows in one direction in the circuit. An alternating-voltage source such as an alternating-current generator supplies an alternating current whose value and direction change with time.'),
+    ESSAY('Why is the electromotive force of a source greater than the potential difference across its terminals?', 'Because the emf is divided into an external potential difference across the battery terminals and an internal potential difference inside the source needed to overcome its internal resistance; when the internal resistance is negligible the two are equal.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 2 Lesson 2 (Ministry book, English edition) ===== */
+function realScienceU2L2(u) {
+  return L(u + 'l2', 'Electric Circuits', [
+    'In a closed electric circuit, an electric current flows through a conductor if there is a potential difference across its terminals, while its electric resistance opposes this flow. When the relationship between the electric current intensity through a fixed resistor and the potential difference across it is represented graphically, a straight line passing through the origin is obtained.',
+    'Ohm Law: the intensity of electric current flowing through a conductor (fixed resistor) is directly proportional to the potential difference across its terminals, at constant temperature. It is written as I = V/R, or V = I x R, or R = V/I. The value of the fixed resistance can be determined from the graph by calculating the change in potential difference divided by the change in current intensity.',
+    'Resistors can be connected in series, forming a single continuous path for the electric current, or in parallel, forming branching paths. In a series connection the same current intensity flows through all resistors and the potential difference is distributed equally across identical resistors, while in a parallel connection the current intensity is distributed equally among identical resistors and the potential difference across each resistor is equal.',
+    'For identical resistors the equivalent resistance in a series connection is R = n x R, where n is the number of identical resistors, and in a parallel connection it is R = R/n. The equivalent resistance of a group of resistors connected in series is greater than the resistance of one resistor, while in parallel it is less than the resistance of one resistor; so series connection is used to obtain a large equivalent resistance and parallel connection to obtain a small one.',
+    'Equivalent resistance is the single resistance that produces the same effect on a circuit as a group of interconnected resistors. For example, three identical resistors connected in series to a source of 12 volts with a current of 2 amperes have a total resistance of 12/2 = 6 ohms, so the resistance of each resistor is 6/3 = 2 ohms.',
+    'Household appliances are connected in parallel so that each appliance can be operated independently: if any appliance is disconnected or damaged, the others continue operating because each appliance has an independent path with the source.',
+    'Electric power (P) is the rate at which an appliance consumes electric energy, that is the amount of electric energy (E) it consumes per second: P = E/t, and it can also be calculated as P = V x I. Electric power is measured in watts (W) and electric energy in joules (J), so one watt is equivalent to one joule per second; a 9 W LED bulb consumes 9 joules of electric energy in one second.',
+    'The energy efficiency label attached to an appliance shows its monthly consumption of electric energy and its energy efficiency level, which allows consumers to choose products that consume less energy; the green arrow marked (A) indicates the highest efficiency and the lowest electric energy consumption. The monthly cost of electric energy consumed at home is calculated from the electric power of each appliance, the time it is used, and the price of the kilowatt-hour, so safety precautions and using efficient appliances such as LED bulbs save energy and money.'
+  ], [
+    'Ohm Law: the current intensity through a conductor is directly proportional to the potential difference across its terminals at constant temperature.',
+    'Ohm Law equations: I = V/R, V = I x R and R = V/I.',
+    'The graph of current intensity against potential difference for a fixed resistor is a straight line passing through the origin.',
+    'In series connection: one path, the same current through all resistors, and the potential difference is distributed equally across identical resistors.',
+    'In parallel connection: branching paths, the current is distributed equally among identical resistors, and the potential difference across each is equal.',
+    'Equivalent resistance of identical resistors: R = n x R in series, and R = R/n in parallel.',
+    'Series connection gives a large equivalent resistance; parallel connection gives a small one.',
+    'Equivalent resistance is the single resistance that has the same effect as the group of resistors.',
+    'Household appliances are connected in parallel so each works independently if another is damaged.',
+    'Electric power is the rate of consuming electric energy: P = E/t, and P = V x I; the unit is the watt (J/s).',
+    'The energy efficiency label shows monthly consumption and efficiency level; class (A) is the most efficient.',
+    'The cost of electric energy depends on the power of the appliance, the time of use and the price of the kilowatt-hour.'
+  ], [
+    Q('Ohm Law states that the current intensity through a conductor is:', ['directly proportional to the potential difference at constant temperature', 'inversely proportional to the potential difference', 'independent of the potential difference'], 0, 'I = V/R at constant temperature.'),
+    Q('Three identical resistors of 2 ohms each are connected in series. The equivalent resistance is:', ['6 ohms', '2 ohms', '0.67 ohm'], 0, 'R = n x R = 3 x 2 = 6 ohms.'),
+    Q('Three identical resistors of 6 ohms each are connected in parallel. The equivalent resistance is:', ['2 ohms', '18 ohms', '6 ohms'], 0, 'R = R/n = 6/3 = 2 ohms.'),
+    Q('Household appliances are connected in parallel so that:', ['each appliance works independently', 'the same current passes through all of them', 'the total resistance increases'], 0, 'If one appliance is damaged the others keep working.'),
+    Q('One watt is equivalent to:', ['one joule per second', 'one joule per coulomb', 'one coulomb per second'], 0, 'Electric power is the rate of consuming energy.'),
+    TF('The equivalent resistance of resistors connected in parallel is less than the resistance of one of them.', true, 'R = R/n for identical resistors.'),
+    TF('In a series connection the potential difference across each identical resistor is different.', false, 'The potential difference is distributed equally across identical resistors in series.'),
+    TF('A 9 W LED bulb consumes 9 joules of electric energy in one second.', true, 'Power is the energy consumed per second.'),
+    ESSAY('Compare connecting resistors in series and in parallel, in terms of current intensity and equivalent resistance.', 'In series the resistors form one continuous path, the same current intensity flows through all of them, and the equivalent resistance is R = n x R, which is greater than the resistance of one resistor. In parallel the resistors form branching paths, the current intensity is distributed equally among identical resistors, and the equivalent resistance is R = R/n, which is less than the resistance of one resistor.'),
+    ESSAY('Three identical resistors are connected in series to a 12 V source and a current of 2 A flows. Calculate the resistance of each resistor.', 'The total resistance R = V/I = 12/2 = 6 ohms. Since the three resistors are identical and in series, the resistance of each is R/n = 6/3 = 2 ohms.')
+  ], [
+    Q('The unit of electric resistance is the:', ['ohm', 'volt', 'ampere'], 0, 'Resistance is measured with an ohmmeter.'),
+    Q('The resistance of a conductor increases when:', ['its length increases and its cross-sectional area decreases', 'its length decreases and its area increases', 'it is made of a material of lower resistivity'], 0, 'The bulb filament is long, thin tungsten, so its resistance is high.'),
+    Q('Electric power can be calculated from:', ['P = V x I', 'P = I/V', 'P = V/I'], 0, 'It is the rate of consuming electric energy.'),
+    Q('The green arrow marked (A) on an energy efficiency label means:', ['the highest efficiency and lowest energy consumption', 'the lowest efficiency', 'the appliance works on direct current only'], 0, 'It helps consumers choose efficient products.'),
+    TF('The filament of an incandescent bulb is made of thin, long tungsten wire to give a high resistance.', true, 'Its resistance is much greater than that of the connecting copper wires.'),
+    TF('A rheostat is used to control the electric current in a circuit.', true, 'Changing the slider changes the length of wire and so the resistance.'),
+    ESSAY('Explain why the potential difference between the terminals of a battery is usually less than its electromotive force.', 'Because the electromotive force is the total work done by the source to move one coulomb through the whole circuit, and it is divided into an external potential difference across the terminals and an internal potential difference inside the source to overcome its internal resistance.'),
+    ESSAY('Why are household appliances connected in parallel?', 'So that each appliance can be operated independently; if any appliance is disconnected or damaged, the others continue working because each has an independent path with the source, and the potential difference across each appliance is the same.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 2 Lesson 3 (Ministry book, English edition) ===== */
+function realScienceU2L3(u) {
+  return L(u + 'l3', 'Electric and Magnetic Forces', [
+    'Hans Oersted discovered that when an electric current passes through a wire, it produces a magnetic field around the wire, causing a compass needle to deflect from its original direction. This phenomenon is known as the magnetic effect of electric current, and it is the foundation of many innovations based on the relationship between electric and magnetic forces, such as the electromagnet, the electric motor and the electric generator.',
+    'An electromagnet consists of an insulated copper wire wound around a soft iron core. When an electric current flows through the coil, a magnetic field is produced around it that magnetizes the iron core, so it attracts iron objects such as paper clips. When the current stops, the electromagnet loses its magnetism and the paper clips fall off, which makes it a temporary magnet that can be switched on and off. The soft iron core is used because it is easily magnetized and demagnetized.',
+    'The strength of an electromagnet can be measured by the number of paper clips it attracts: the more paper clips, the stronger the electromagnet. Its strength increases by increasing the number of turns in the coil, by increasing the electric current intensity through the coil, and by using a soft iron core. Electromagnets are used in machines that move iron scrap, in sorting metal waste for recycling, and in the electric bell, where the electromagnet attracts a metal strip so a hammer strikes the gong and the circuit then opens and closes rapidly to give a continuous ringing sound.',
+    'When a straight wire carrying an electric current is placed perpendicular to a magnetic field, such as the field of a permanent magnet, the wire is affected by a magnetic force in a specific direction, which may cause it to move.',
+    'A direct current (DC) motor consists of a coil of insulated copper wire that is free to rotate between the poles of a strong U-shaped permanent magnet. The two ends of the coil are connected to a direct-current source through a commutator, a metal cylinder split into two mutually insulated halves, and two graphite brushes that act as contact points for the electric current.',
+    'When an electric current flows through the motor coil, a magnetic force acts on each of the two long sides of the coil; the two forces are equal in magnitude, opposite in direction, and act along different lines of action, so they form a couple that causes the coil to rotate. The torque acting on the motor coil increases by increasing the electric current intensity through the coil, the number of coil turns, the area of the coil, and the magnetic field strength, which can be increased by using more powerful magnets or a larger number of magnets. The direction of rotation can be reversed by reversing the direction of the current or reversing the poles of the magnet.',
+    'An electric motor converts electric energy into kinetic energy, which makes it useful in household appliances such as blenders, fans and washing machines, and in transportation such as electric cars and the metro. Controlling the speed of the motor suits different tasks, as in the electric drill and screwdriver: low speed to loosen or tighten screws accurately and very high speed to drill into walls.',
+    'An electric generator works in the opposite way to a motor: if the shaft of a motor is rotated by hand, the process is reversed and the device produces electrical energy. A device that converts mechanical energy into electrical energy is called an electric generator. Its coil is rotated between the poles of a magnet by a source of mechanical energy, and the electromotive force generated makes a bulb connected to the brushes light up; the faster the coil rotates and the stronger the magnetic field and the greater the number of turns, the greater the generated electromotive force.'
+  ], [
+    'Oersted discovered that an electric current produces a magnetic field around the wire, which deflects a compass needle.',
+    'An electromagnet is an insulated copper wire wound around a soft iron core, and it works only while current flows.',
+    'An electromagnet is a temporary magnet: it can be switched on and off by closing and opening the circuit.',
+    'The strength of an electromagnet increases with more coil turns, higher current intensity, and a soft iron core.',
+    'Soft iron is used for the core because it is easily magnetized and demagnetized.',
+    'A current-carrying wire placed perpendicular to a magnetic field is affected by a magnetic force that may move it.',
+    'A DC motor has a coil between the poles of a U-shaped magnet, connected through a commutator and graphite brushes.',
+    'The two forces on the sides of the motor coil form a couple that produces torque and rotates the coil.',
+    'Torque increases with current intensity, number of turns, coil area and magnetic field strength.',
+    'The motor converts electric energy into kinetic energy; the generator converts mechanical energy into electrical energy.',
+    'A generator works by rotating a coil between the poles of a magnet, producing an electromotive force.'
+  ], [
+    Q('The scientist who discovered the magnetic effect of electric current is:', ['Hans Oersted', 'Thomas Edison', 'Georg Ohm'], 0, 'A current-carrying wire deflected a compass needle.'),
+    Q('An electromagnet consists of an insulated copper wire wound around:', ['a soft iron core', 'a copper core', 'a glass rod'], 0, 'Soft iron is easily magnetized and demagnetized.'),
+    Q('The strength of an electromagnet increases by:', ['increasing the number of turns and the current intensity', 'decreasing the current intensity', 'using a plastic core'], 0, 'A soft iron core also increases its strength.'),
+    Q('A device that converts mechanical energy into electrical energy is the:', ['electric generator', 'electric motor', 'electromagnet'], 0, 'It is a motor operated in reverse.'),
+    Q('The part of a DC motor that reverses the connection of the coil to the source is the:', ['commutator', 'rheostat', 'voltmeter'], 0, 'It is a metal cylinder split into two insulated halves, with graphite brushes.'),
+    TF('An electromagnet keeps its magnetism after the current is switched off.', false, 'It is a temporary magnet and loses its magnetism when the current stops.'),
+    TF('The two magnetic forces acting on the sides of a motor coil form a couple that rotates the coil.', true, 'They are equal in magnitude and opposite in direction along different lines of action.'),
+    TF('An electric motor converts electric energy into kinetic energy.', true, 'It is used in fans, blenders, washing machines and electric cars.'),
+    ESSAY('Explain how an electric bell works using an electromagnet.', 'When the bell button is pressed the circuit is closed, the soft iron core of the electromagnet becomes magnetized and attracts the metal strip, so the hammer strikes the gong and produces a sound. At the same moment the circuit opens as the strip moves away from the contact screw, the current stops, the electromagnet loses its magnetism and the strip returns to its position, closing the circuit again; the cycle repeats rapidly and gives a continuous ringing sound.'),
+    ESSAY('State the factors that increase the torque acting on a motor coil.', 'The torque increases by increasing the electric current intensity through the coil, the number of coil turns, the area of the coil, and the strength of the magnetic field, which can be increased by using more powerful magnets or a larger number of magnets.')
+  ], [
+    Q('The magnetic force acts on a current-carrying wire when the wire is:', ['perpendicular to a magnetic field', 'parallel to a magnetic field', 'outside any magnetic field'], 0, 'The force may cause the wire to move in a specific direction.'),
+    Q('To reverse the direction of rotation of a motor coil you can:', ['reverse the direction of the current or reverse the poles of the magnet', 'increase the current intensity only', 'increase the number of turns only'], 0, 'Both changes reverse the direction of the forces.'),
+    Q('A generator produces an electromotive force when its coil is rotated:', ['between the poles of a magnet', 'in a vacuum only', 'without any magnet'], 0, 'Mechanical energy is converted into electrical energy.'),
+    Q('Which appliance uses an electric motor to convert electric energy into kinetic energy?', ['an electric fan', 'a photovoltaic cell', 'a thermometer'], 0, 'Also blenders, washing machines and electric cars.'),
+    TF('The core of an electromagnet is made of soft iron because it is easily magnetized and demagnetized.', true, 'This is what makes the electromagnet a temporary magnet.'),
+    TF('An electric generator is an electric motor rotated by an external source of mechanical energy.', true, 'Rotating the motor shaft reverses the process and produces electrical energy.'),
+    ESSAY('Compare a permanent magnet and an electromagnet.', 'Both produce a magnetic field and attract iron. The difference is that a permanent magnet keeps its magnetism permanently, while an electromagnet is a temporary magnet that works only while electric current flows through its coil, and its strength can be changed by changing the current or the number of turns.'),
+    ESSAY('Explain how a DC motor works.', 'When an electric current flows through the coil between the poles of the magnet, a magnetic force acts on each of the two long sides of the coil. The two forces are equal in magnitude, opposite in direction and act along different lines, so they form a couple that produces torque and rotates the coil. The commutator and graphite brushes keep the current flowing in the coil so that rotation continues.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 3 Lesson 1 (Ministry book, English edition) ===== */
+function realScienceU3L1(u) {
+  return L(u + 'l1', 'Heredity and Variation of Traits', [
+    'Family members often share certain inherited traits while differing in others. Genetics is the science that explains these similarities and differences by studying how genetic information is passed down from parents to their offspring. Genetic information is stored in cells as a chemical substance called genetic material, or Deoxyribonucleic Acid (DNA).',
+    'The DNA molecule is extremely long, so it coils around molecules of protein to form thread-like structures called chromosomes. The genetic material forming each chromosome is divided into specific segments, and each segment is called a gene. A gene is therefore a segment of genetic material that carries the genetic information responsible for a specific inherited trait, such as eye colour, hair texture or body height.',
+    'Inherited traits are passed from parents to offspring through genes carried by gametes. Parents produce these gametes (sperm in the male and ovum in the female) in their gonads through meiosis, and each gamete contains only half of the genetic material, so it carries only one copy of each gene. During fertilization the nucleus of the father\u2019s sperm fuses with the nucleus of the mother\u2019s egg, producing a new individual that carries two copies of each gene for every inherited trait.',
+    'The existence of different copies of the same gene leads to variation in how an inherited trait appears, and each copy of the same gene is called an allele. A gene may have more than one allele: for eye colour there are brown, blue and green alleles, and for hair colour blond, red, brown and black alleles. For each inherited trait an individual usually receives two alleles, one from the father and one from the mother.',
+    'When an individual has two different alleles for a trait, the allele that is expressed is called the dominant allele, while the allele that is completely masked is called the recessive allele; when the dominant trait appears and completely masks the contrasting trait this is known as the principle of complete dominance. Two individuals may show the same trait (the same phenotype) but differ in the alleles they carry (their genotype): one may have two identical alleles (homozygous) and the other two different alleles (heterozygous).',
+    'The phenotype is the inherited trait that appears in an individual and can be observed, while the genotype is the genetic makeup of the individual, that is the types of alleles carried. The dominant allele is represented by a capital letter and the recessive allele by the corresponding small letter: for eye colour, brown eyes are dominant and represented by B while blue eyes are recessive and represented by b. Brown eyes appear with the genotype BB or Bb, but blue eyes require two recessive alleles, bb.',
+    'Gregor Mendel (1822-1884) conducted a series of systematic experiments on pea plants because they have clear contrasting inherited traits that are easy to distinguish, such as seed colour (yellow and green), seed shape (round and wrinkled), stem length (tall and short) and flower colour (purple and white). His results showed regular patterns in the transmission of traits that help predict the probability that a trait will appear in offspring.',
+    'Mendel\u2019s first law, the law of segregation: when two purebred individuals are crossed for a pair of contrasting traits, the first generation shows only the dominant trait with a percentage of 100%, and when the individuals of the first generation are crossed with each other both traits appear in the second generation in a ratio of 3 dominant to 1 recessive. Each inherited trait is controlled by a pair of alleles, the pair segregates during the formation of gametes so each gamete carries only one allele, and during fertilization an allele from one parent combines with an allele from the other to form a new pair in the offspring.',
+    'A Punnett square is a scientific tool used to predict the possible genotypes and phenotypes of offspring from a certain mating: the number of cells is determined by the number of gametes produced by each parent, the gametes of one parent are written across the top and those of the other down the side, and each inner cell combines an allele from each parent.',
+    'Mendel\u2019s second law, the law of independent assortment: if two purebred individuals differing in two or more pairs of contrasting traits are crossed, each pair is inherited independently of the others, and when each trait is analysed separately it appears in the second generation in a ratio of 3 to 1. For seed shape and colour, a cross between pure round yellow seeds and wrinkled green seeds gives a first generation that is all round and yellow (RrYy), and crossing two first-generation plants gives four types of gametes (RY), (Ry), (rY) and (ry) with equal probability and 16 possible combinations in the second generation.'
+  ], [
+    'Genetics is the science that studies how genetic information is passed from parents to offspring.',
+    'Genetic information is stored in cells as DNA (deoxyribonucleic acid).',
+    'DNA coils around protein molecules to form chromosomes, and each chromosome is divided into segments called genes.',
+    'A gene is a segment of genetic material that carries the information for a specific inherited trait.',
+    'Gametes are produced by meiosis, and each gamete carries only one copy of each gene.',
+    'At fertilization the sperm nucleus fuses with the egg nucleus, so the offspring carries two copies of each gene.',
+    'Different copies of the same gene are called alleles, and they cause variation in the appearance of a trait.',
+    'The dominant allele is expressed and completely masks the recessive allele (principle of complete dominance).',
+    'Phenotype is the observable trait; genotype is the genetic makeup (homozygous or heterozygous).',
+    'Dominant alleles are written with a capital letter and recessive alleles with a small letter; brown eyes are BB or Bb and blue eyes are bb.',
+    'Mendel experimented on pea plants because their contrasting traits are clear and easy to distinguish.',
+    'Law of segregation: the first generation shows only the dominant trait (100%), and the second generation shows 3 dominant to 1 recessive.',
+    'A Punnett square predicts the possible genotypes and phenotypes of the offspring.',
+    'Law of independent assortment: pairs of contrasting traits are inherited independently of each other.'
+  ], [
+    Q('The segment of genetic material that carries the information for a specific inherited trait is called a:', ['gene', 'chromosome', 'gamete'], 0, 'Chromosomes are formed of DNA coiled around protein, and each is divided into genes.'),
+    Q('Each gamete contains:', ['only one copy of each gene', 'two copies of each gene', 'all the genes of both parents'], 0, 'Because the pair of alleles segregates during meiosis.'),
+    Q('An individual with the genotype Bb for eye colour has:', ['brown eyes because B is dominant', 'blue eyes because b is recessive', 'green eyes'], 0, 'The dominant allele is expressed and masks the recessive one.'),
+    Q('Mendel chose the pea plant for his experiments because:', ['it has clear contrasting inherited traits that are easy to distinguish', 'it has no chromosomes', 'it reproduces without gametes'], 0, 'Such as yellow and green seeds, and round and wrinkled seeds.'),
+    Q('In Mendel first law, the second generation shows the dominant and recessive traits in the ratio:', ['3 to 1', '1 to 1', '2 to 1'], 0, 'Three dominant to one recessive.'),
+    TF('The phenotype is the genetic makeup of an individual, while the genotype is the observable trait.', false, 'The phenotype is the observable trait and the genotype is the genetic makeup.'),
+    TF('A recessive trait appears only when the individual carries two recessive alleles.', true, 'For example blue eyes require the genotype bb.'),
+    TF('Mendel second law states that each pair of contrasting traits is inherited independently of the other pairs.', true, 'This is the law of independent assortment.'),
+    ESSAY('Explain how genetic information passes from parents to offspring.', 'Genetic information is carried in genes on chromosomes. Parents produce gametes (sperm and ovum) by meiosis, and each gamete carries only one copy of each gene. During fertilization the sperm nucleus fuses with the egg nucleus, so the new individual carries two copies of each gene for every inherited trait, one from each parent.'),
+    ESSAY('Use a Punnett square to explain why two brown-eyed parents (Bb x Bb) can have a blue-eyed child.', 'Each parent produces two types of gametes, B and b. The Punnett square gives the genotypes BB, Bb, Bb and bb in a ratio of 1:2:1, so three quarters of the offspring have brown eyes and one quarter (bb) has blue eyes.'),
+    ESSAY('What is a Punnett square and how is it constructed?', 'A Punnett square is a scientific tool used to predict the possible genotypes and phenotypes of offspring from a certain mating. The number of cells is determined by the number of gametes produced by each parent, a grid of rows and columns is drawn, the gametes of one parent are written across the top and the gametes of the other down the side, and each inner cell is filled by combining an allele from one parent with an allele from the other.')
+  ], [
+    Q('The genetic material in cells is:', ['DNA', 'protein only', 'water'], 0, 'DNA coils around protein to form chromosomes.'),
+    Q('Two individuals with the same phenotype:', ['may have different genotypes', 'must have the same genotype', 'cannot have the same alleles'], 0, 'One may be homozygous (BB) and the other heterozygous (Bb).'),
+    Q('The law that states that the pair of alleles segregates during gamete formation is the:', ['law of segregation', 'law of independent assortment', 'law of dominance'], 0, 'Mendel first law.'),
+    Q('In pea plants, the dominant seed colour is:', ['yellow', 'green', 'white'], 0, 'Green is the recessive trait.'),
+    TF('A gene may have more than one allele, as in eye colour and hair colour.', true, 'Different alleles cause variation in the appearance of the trait.'),
+    TF('During fertilization each parent gives two alleles to the offspring.', false, 'Each parent gives one allele through its gamete, so the offspring carries two alleles in total.'),
+    ESSAY('Distinguish between the genotype and the phenotype, giving an example.', 'The genotype is the genetic makeup of an individual, that is the types of alleles carried, while the phenotype is the inherited trait that appears and can be observed. For eye colour, an individual with the genotype Bb has brown eyes: Bb is the genotype and brown eyes are the phenotype.'),
+    ESSAY('State Mendel second law and give an example.', 'The law of independent assortment states that when two purebred individuals differing in two or more pairs of contrasting traits are crossed, each pair is inherited independently of the others. For example, crossing pure round yellow seeds with wrinkled green seeds gives a first generation that is all round and yellow, and crossing two first-generation plants gives four types of gametes (RY, Ry, rY, ry) and 16 combinations in the second generation.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 3 Lesson 2 (Ministry book, English edition) ===== */
+function realScienceU3L2(u) {
+  return L(u + 'l2', 'Natural Selection and Artificial Selection', [
+    'Studying the characteristics of an individual organism alone is not enough to understand its behaviour and activities within an ecosystem; it is also necessary to analyse the populations that exist in that ecosystem. A population is a group of individuals of the same species that can reproduce with one another and live in the same place at the same time.',
+    'Populations are not static: the number of individuals in some species may remain stable for long periods, while others undergo periods of rapid increase or a sudden collapse. This continuous change reflects the interaction between living organisms and various environmental factors. If a small population of rabbits is introduced into an environment rich in food and free of competitors, the rabbits first acclimate, then reproduce, and with abundant food the population increases rapidly; as the population increases food resources begin to deplete, competition increases and the growth rate slows down until the population reaches a state of relative stability in balance with its environment.',
+    'The growth curve of a population shows four main phases: a lag phase, an exponential growth phase in which the number of individuals multiplies rapidly (2, 4, 8, 16 and so on), a growth deceleration phase, and a stationary phase. In nature growth does not continue indefinitely because environmental resources such as food, water and space are limited.',
+    'As the number of individuals increases, environmental factors that limit growth appear; these are known as environmental resistance and include depletion of resources, increased competition among individuals for resources, and rapid spread of diseases and parasites. Because of environmental resistance, population growth stops at a certain limit called the carrying capacity, which is the maximum number of individuals of a particular species that the environment can support continuously without degrading its resources. In nature reserves, determining the carrying capacity is important so that ecologists can intervene to prevent an excessive increase or a sharp decline in population size and maintain the balance of the ecosystem.',
+    'Population growth is affected by two main types of factors: environmental factors, such as abundant rainfall increasing wheat plants or water pollution decreasing a fish population, and genetic factors, such as an inherited disease spreading among a species or birds surviving and reproducing because their strong beaks help them crack hard seeds.',
+    'Natural selection depends on variation among individuals of the same population: individuals that carry traits making them better adapted to their environment survive and reproduce, while others die or fail to reproduce. The greater the ratio of survived individuals carrying a particular trait, the greater the chance that this trait is passed on to future generations, and as this process is repeated over time the trait becomes more common within the population. Natural selection is therefore a cumulative process that occurs over successive generations and leads to gradual change in population traits.',
+    'Artificial selection is a process in which humans select plants or animals that have desirable traits and breed or propagate them to produce offspring in which these traits are more pronounced. For example, if a farmer selects female cows with the highest milk production and breeds them, their offspring are more likely to inherit this trait, and repeating this over successive generations improves the breed and increases average milk production.',
+    'Examples of artificial selection in agriculture and animal breeding include selecting plants that produce larger fruits, selecting cattle with higher meat production, selecting hens with higher egg-laying rates, and selecting dogs with specific physical or behavioural traits. Artificial selection differs from natural selection in what drives the selection: in natural selection the environment allows the best-adapted individuals to survive and change usually occurs gradually over long periods, while in artificial selection humans select the desirable traits so change may occur in a relatively short period of time; natural selection is associated with survival and adaptation, while artificial selection is associated with meeting human needs and interests.',
+    'Humans use different techniques to preserve beneficial inherited traits because they improve production, preserve superior breeds and support food security. These techniques are traditional, such as crossbreeding good breeds and selecting the best plants for cultivation, and modern, such as gamete preservation and tissue culture; tissue culture helps produce disease-free plants, and gene banks preserve important gametes, cells and valuable breeds to support treatment, scientific research and biodiversity protection. Artificial selection can improve breeds and increase production, but it may also reduce genetic diversity.'
+  ], [
+    'A population is a group of individuals of the same species that can reproduce with one another and live in the same place at the same time.',
+    'Population size changes with time: lag phase, exponential growth, growth deceleration, then a stationary phase.',
+    'Exponential growth multiplies the number rapidly: 2, 4, 8, 16 and so on.',
+    'Environmental resistance includes depletion of resources, increased competition, and spread of diseases and parasites.',
+    'Carrying capacity is the maximum number of individuals of a species that the environment can support continuously without degrading its resources.',
+    'Population growth is affected by environmental factors and by genetic factors.',
+    'Natural selection: individuals better adapted to the environment survive and reproduce, so their traits become more common over generations.',
+    'Natural selection is a cumulative process that causes gradual change in population traits over successive generations.',
+    'Artificial selection: humans select plants or animals with desirable traits and breed them so these traits become more pronounced.',
+    'Examples of artificial selection: larger fruits, more meat, higher egg-laying rates, and specific traits in dogs.',
+    'Natural selection is driven by the environment and is gradual; artificial selection is driven by humans and can occur quickly.',
+    'Traditional artificial-selection techniques include crossbreeding and selecting the best plants; modern ones include gamete preservation and tissue culture.'
+  ], [
+    Q('A group of individuals of the same species that can reproduce with one another and live in the same place at the same time is called a:', ['population', 'community', 'habitat'], 0, 'Its size changes over time with environmental factors.'),
+    Q('The maximum number of individuals of a species that an environment can support continuously is called the:', ['carrying capacity', 'growth rate', 'population density'], 0, 'Growth stops at this limit because of environmental resistance.'),
+    Q('Which of the following is an environmental resistance factor?', ['increased competition for resources', 'beak shape', 'fur colour'], 0, 'Along with depletion of resources and spread of diseases.'),
+    Q('In natural selection, the factor that allows the best-adapted individuals to survive is:', ['the environment', 'human choice', 'the carrying capacity'], 0, 'In artificial selection humans do the selecting.'),
+    Q('Selecting hens with higher egg-laying rates is an example of:', ['artificial selection', 'natural selection', 'exponential growth'], 0, 'Humans select the desirable trait and breed the animals.'),
+    TF('Population growth in nature continues indefinitely.', false, 'Environmental resources are limited, so growth stops at the carrying capacity.'),
+    TF('Natural selection is a cumulative process that causes gradual change over successive generations.', true, 'Traits of the individuals that survive become more common in the population.'),
+    TF('Artificial selection usually takes much longer than natural selection.', false, 'Artificial selection can produce change in a relatively short period of time.'),
+    ESSAY('Explain the four phases of a population growth curve.', 'First a lag phase in which individuals acclimate, then an exponential growth phase in which numbers multiply rapidly because resources are abundant, then a deceleration phase when resources begin to deplete and competition increases, and finally a stationary phase in which the population reaches the carrying capacity and stays relatively stable in balance with its environment.'),
+    ESSAY('Compare natural selection and artificial selection.', 'In natural selection the environment is the factor that allows the best-adapted individuals to survive, change usually occurs gradually over long periods, and it is associated with survival and adaptation. In artificial selection humans select the desirable traits and breed the organisms, change may occur in a relatively short period, and it is associated with meeting human needs and interests such as higher milk or meat production.')
+  ], [
+    Q('Exponential growth of a population is represented by:', ['2, 4, 8, 16 ...', '16, 8, 4, 2 ...', '2, 2, 2, 2 ...'], 0, 'Each generation doubles the number of individuals.'),
+    Q('A decrease in a fish population because of water pollution is an example of:', ['an environmental factor', 'a genetic factor', 'artificial selection'], 0, 'Pollution is an environmental factor affecting population growth.'),
+    Q('Tissue culture and gene banks are examples of:', ['modern artificial-selection techniques', 'natural selection', 'environmental resistance'], 0, 'Traditional techniques include crossbreeding and selecting the best plants.'),
+    Q('Natural selection is associated with:', ['survival and adaptation', 'human interests only', 'reducing genetic diversity'], 0, 'Artificial selection is associated with meeting human needs.'),
+    TF('Birds with strong beaks surviving and reproducing because they can crack hard seeds is a genetic factor affecting the population.', true, 'The trait is inherited and gives an advantage in survival.'),
+    TF('Artificial selection may reduce genetic diversity.', true, 'This is one of the issues raised about it.'),
+    ESSAY('Why does the number of individuals decrease when a population exceeds the carrying capacity of the environment?', 'Because the environment cannot support more individuals than its carrying capacity: resources such as food, water and space are depleted, competition increases, diseases and parasites spread quickly, and more individuals die or fail to reproduce until the population returns to a size the environment can sustain.'),
+    ESSAY('State examples of artificial selection in agriculture and animal breeding.', 'Selecting plants that produce larger fruits, selecting cattle with higher meat production, selecting hens with higher egg-laying rates, and selecting dogs with specific physical or behavioural traits.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 4 Lesson 1 (Ministry book, English edition) ===== */
+function realScienceU4L1(u) {
+  return L(u + 'l1', 'The Fossil Record', [
+    'Fossils are the remains or traces of organisms such as plants, animals and microorganisms that lived in ancient geologic times. These remains were preserved because of special environmental conditions after the organism died, and in rare cases an entire organism is preserved intact.',
+    'Fossils usually form when an organism is rapidly buried after its death in a suitable medium that protects it from decomposition, such as sediments (fragments of clay, sand or limestone), permafrost (a frozen layer of ground that remains without melting for prolonged periods), natural tar (a form of crude oil), and amber (a material formed by the hardening of resin secreted by some trees).',
+    'Types of fossils include body fossils, which are parts of an organism body such as bones, teeth, shells, tree trunks, leaves, or the whole organism such as insects trapped in amber and mammoths preserved in ice; trace fossils, which are footprints, tracks, burrows or coprolites that indicate an organism behaviour or feeding habits; and mold and cast fossils.',
+    'A mold is an impression of the organism external surface preserved in rock, while a cast represents the shape of the internal cavity of an organism shell; a cast forms when the cavity is filled with mineral solutions such as silica or calcite, or with sand and clay sediments that become consolidated over time, as in the mold and cast of ammonites.',
+    'Petrified fossils form when an organism remains buried in sediments for millions of years and some minerals such as silica or calcium carbonate gradually replace the organic matter in its tissues, so the remains become a solid petrified fossil; an example is the Petrified Forest in Cairo Governorate.',
+    'The fossil record refers to the collection of all fossils that have been naturally preserved in rock layers or other media such as ice, tar or amber and then have been discovered. Studying fossils in an undisturbed rock sequence helps trace the emergence and evolution of living organisms, because the deep layers in such a sequence are older than the surface layers, so organisms whose fossils are found in deeper layers appeared on Earth earlier: fossils of invertebrates have been found in layers deeper than those containing vertebrates, which indicates that most invertebrates appeared before vertebrates.',
+    'Studying the fossil record has led to discovering mass extinctions in certain periods of geologic time, when a huge number of species die out in a relatively short period. The mass extinction that happened about 66 million years ago wiped out approximately 75% of all species on Earth, including most dinosaur species. Scientists propose several explanations, including cosmic catastrophes such as meteorite impacts, severe climate changes and shifts in atmospheric composition, massive volcanic activity, and changes in sea level and the shaping of continents over time.',
+    'Palaeontology works together with anatomy and genetics to identify the links between ancient organisms and those living today and to show how different species branched from common ancestors over time; for example, the modern Asian elephant is the closest relative to the extinct mammoth because they share a common ancestor that lived in ancient times.',
+    'The fossil record also helps build an accurate picture of changes in Earth climate and ecosystems: fossil skeletons of primitive whales in Wadi Al-Hitan in Fayoum indicate that the region was once covered by an ancient sea, and the Petrified Forest in Cairo indicates that the region was once a humid forest, so the climate there has changed from humid to dry.',
+    'Scientists explain the diversity of life forms and the emergence of new species through geologic time by adaptation to new and different environments such as the deep sea, forests and deserts, which led to the evolution of different species each adapted to its own conditions; by evolution through natural selection, which may occur gradually over long periods or relatively rapidly in some cases; by accumulated genetic mutations within a particular class of organisms; and by geographical isolation, the separation of a group of organisms from the rest of its species by a natural barrier such as a mountain range, a wide river or a deep valley, which over time may produce different species.'
+  ], [
+    'Fossils are the remains or traces of organisms that lived in ancient geologic times and were preserved by special environmental conditions.',
+    'Fossils usually form when an organism is rapidly buried in a medium that protects it from decomposition.',
+    'Media of fossilization: sediments, permafrost, natural tar and amber (hardened resin).',
+    'Body fossils are parts of the organism such as bones, teeth, shells, leaves, or the whole organism.',
+    'Trace fossils are footprints, tracks, burrows or coprolites that indicate behaviour or feeding habits.',
+    'A mold is an impression of the external surface; a cast is the shape of the internal cavity filled with minerals or sediments.',
+    'Petrified fossils form when minerals replace the organic matter over millions of years, as in the Petrified Forest in Cairo.',
+    'The fossil record is the collection of all fossils preserved in rock layers or other media and then discovered.',
+    'In an undisturbed rock sequence, deeper layers are older, so their fossils are of organisms that appeared earlier.',
+    'Mass extinction is the dying out of a huge number of species in a relatively short period; about 66 million years ago about 75% of species died out.',
+    'The fossil record shows evolutionary relationships, as between the Asian elephant and the mammoth, and ancient environments such as Wadi Al-Hitan and the Petrified Forest.',
+    'Diversity of life forms is explained by adaptation, natural selection, genetic mutations and geographical isolation.'
+  ], [
+    Q('Fossils are the remains or traces of organisms that lived in:', ['ancient geologic times', 'the last ten years', 'the future'], 0, 'They were preserved by special environmental conditions after death.'),
+    Q('Which of the following is a medium in which fossils can be preserved?', ['amber', 'boiling water', 'dry sand only'], 0, 'Along with sediments, permafrost and natural tar.'),
+    Q('Footprints and burrows are examples of:', ['trace fossils', 'body fossils', 'petrified fossils'], 0, 'They indicate the organism behaviour or feeding habits.'),
+    Q('An impression of the organism external surface preserved in rock is called a:', ['mold', 'cast', 'coprolite'], 0, 'A cast is the shape of the internal cavity filled with minerals.'),
+    Q('The fossil record shows that most invertebrates appeared on Earth:', ['before vertebrates', 'after vertebrates', 'at the same time as vertebrates'], 0, 'Their fossils are found in deeper, older rock layers.'),
+    TF('In an undisturbed rock sequence, the deeper layers are older than the surface layers.', true, 'This helps arrange the appearance of organisms in time.'),
+    TF('The mass extinction that happened about 66 million years ago wiped out about 75% of all species on Earth.', true, 'It included most dinosaur species.'),
+    TF('The Petrified Forest in Cairo indicates that the region was once covered by an ancient sea.', false, 'It indicates the region was once a humid forest; Wadi Al-Hitan indicates an ancient sea.'),
+    ESSAY('Explain how a petrified fossil forms.', 'When an organism remains buried in sediments for millions of years, mineral solutions such as silica or calcium carbonate gradually replace the organic matter in its tissues, so the remains become a solid petrified fossil. An example is the Petrified Forest in Cairo Governorate.'),
+    ESSAY('State the importance of the fossil record.', 'It helps trace the appearance and evolution of life, identify mass extinctions in geologic time, identify evolutionary relationships between ancient and recent organisms, and infer ancient environmental conditions such as the presence of an ancient sea or a humid forest.')
+  ], [
+    Q('The remains of an organism preserved in a frozen layer of ground for prolonged periods is a fossil in:', ['permafrost', 'amber', 'natural tar'], 0, 'Amber is hardened resin and tar is a form of crude oil.'),
+    Q('A cast fossil forms when the internal cavity is filled with:', ['mineral solutions or sediments that consolidate over time', 'air only', 'water only'], 0, 'Silica, calcite, sand or clay can fill the cavity.'),
+    Q('The closest living relative to the extinct mammoth is the:', ['Asian elephant', 'giraffe', 'hippopotamus'], 0, 'They share a common ancestor that lived in ancient times.'),
+    Q('Geographical isolation means:', ['the separation of a group of organisms by a natural barrier', 'the migration of all individuals to a new place', 'the extinction of a whole species'], 0, 'Over time it may produce different species.'),
+    TF('Body fossils include bones, teeth, shells and leaves.', true, 'They are parts of the organism body.'),
+    TF('The mass extinction of the dinosaurs happened about 66 million years ago.', true, 'About 75% of all species died out in that extinction.'),
+    ESSAY('Give reasons: fossils of invertebrates are found in rock layers deeper than those containing vertebrates.', 'Because in an undisturbed rock sequence the deeper layers are older than the upper layers, so the organisms whose fossils are found deeper appeared on Earth earlier. This indicates that most invertebrates appeared before vertebrates.'),
+    ESSAY('Explain how the fossil record helps infer ancient environmental conditions, giving two examples from Egypt.', 'Fossils indicate the conditions in which organisms lived. In Egypt, fossil skeletons of primitive whales in Wadi Al-Hitan in Fayoum indicate that the region was once covered by an ancient sea, and the Petrified Forest in Cairo indicates that the region was once a humid forest, so the climate there changed from humid to dry.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 4 Lesson 2 (Ministry book, English edition) ===== */
+function realScienceU4L2(u) {
+  return L(u + 'l2', 'Geologic Time', [
+    'Scientists have inferred much of Earth history by studying both the fossil record, which is all fossils naturally preserved in rock layers or in other media such as ice or amber and subsequently discovered, and the rock record, which is all rock layers and formations in Earth crust. Together, the rock record and the fossil record help scientists infer past environmental and climatic changes on Earth and organize major geologic events.',
+    'Just as time is divided into units such as years, months, days and hours, scientists have divided Earth history into time units based on rock and fossil evidence. This division is known as the geologic time scale, and it helps understand the sequence of major events in Earth history such as the major geologic changes that occurred over millions of years, the appearance of different living organisms, and the major mass extinctions.',
+    'The units of the geologic time scale are arranged from largest to smallest: eons, then eras, then periods, then epochs. An eon is the largest unit of geologic time, and each eon is divided into several eras; for example the Phanerozoic Eon is divided into the Paleozoic, Mesozoic and Cenozoic eras. Each era is divided into several geologic periods, each of which had distinct climatic conditions, and each period is subdivided into several epochs.',
+    'Analysing geologic structures, sequences of rock layers and fossils helps scientists infer past geologic events. Igneous rocks such as granite form deep within Earth by cooling of magma, while metamorphic rocks form under intense heat and pressure, so the rocks of the Red Sea and Uweinat mountains are among the oldest rocks formed on Earth. Basalt is an igneous rock that indicates past volcanic activity, while limestone is a sedimentary rock that usually forms on the floor of a marine environment, so a basalt layer overlying limestone indicates that the area was once covered by sea water that later retreated, followed by volcanic eruptions.',
+    'Marine fossils form only on the floors of seas and oceans, so their presence on mountain peaks indicates that the area was once a sea floor that was uplifted by the collision of tectonic plates to form mountain ranges. The presence of a specific fossil type in a particular rock layer worldwide followed by its complete disappearance from higher layers indicates the extinction of those organisms.',
+    'Scientists use two main methods to determine the age of rocks: relative age and absolute age. The relative age of a rock determines whether it is older or younger than another rock without determining its age in years, and it is based on the law of superposition and on index fossils.',
+    'The law of superposition states that in an undisturbed sequence of sedimentary rock layers, the oldest layers are at the bottom and the youngest are at the top. Index fossils are fossils found in some sedimentary rock layers that belonged to organisms that lived for a short period of time and were widely distributed geographically before becoming extinct and not appearing in later geologic periods, such as trilobite and ammonite fossils.',
+    'Index fossils are used to match rock layers in distant areas and determine their relative ages: when the same index fossil is found in two distant rock layers, the two layers have the same relative age even if the rocks above and below them are different, and the layer containing the index fossil is used as a reference within a rock sequence, so the layer below it is older and the layer above it is younger.',
+    'Scientists can determine the absolute (or actual) age of some rocks and fossils using radioactivity. Some minerals in rocks contain unstable radioactive elements such as uranium-238 and carbon-14 whose nuclei emit radiation and transform into more stable elements, and the half-life is the time needed for half the radioactive atoms in a sample to decay, which allows scientists to calculate the age of the rock from the ratio of the parent element to the stable element produced.'
+  ], [
+    'The rock record is all rock layers and formations in Earth crust; with the fossil record it reveals past environments and major geologic events.',
+    'The geologic time scale divides Earth history into units based on rock and fossil evidence.',
+    'Units of the geologic time scale from largest to smallest: eons, eras, periods, epochs.',
+    'The Phanerozoic Eon is divided into the Paleozoic, Mesozoic and Cenozoic eras.',
+    'Igneous rocks form by cooling of magma and metamorphic rocks under heat and pressure; basalt indicates volcanic activity and limestone a marine environment.',
+    'Marine fossils on mountain peaks indicate an ancient sea floor uplifted by plate collision.',
+    'Relative age determines whether a rock is older or younger than another without giving its age in years.',
+    'Law of superposition: in an undisturbed sequence the oldest layers are at the bottom and the youngest at the top.',
+    'Index fossils belong to organisms that lived for a short time and were widely distributed, such as trilobites and ammonites.',
+    'The same index fossil in two distant layers means the layers have the same relative age.',
+    'Absolute age is determined by radioactivity of unstable elements such as uranium-238 and carbon-14.',
+    'Half-life is the time needed for half the radioactive atoms in a sample to decay.'
+  ], [
+    Q('The division of Earth history into units based on rock and fossil evidence is called the:', ['geologic time scale', 'rock record', 'law of superposition'], 0, 'It organizes major geologic events.'),
+    Q('The units of the geologic time scale from largest to smallest are:', ['eons, eras, periods, epochs', 'epochs, periods, eras, eons', 'eras, eons, epochs, periods'], 0, 'The eon is the largest unit.'),
+    Q('The law of superposition states that in an undisturbed rock sequence:', ['the oldest layers are at the bottom', 'the oldest layers are at the top', 'all layers have the same age'], 0, 'The youngest layers are at the top.'),
+    Q('Fossils of organisms that lived for a short time and were widely distributed are called:', ['index fossils', 'body fossils', 'trace fossils'], 0, 'Examples are trilobites and ammonites.'),
+    Q('The absolute age of a rock is determined by:', ['radioactivity of unstable elements', 'the colour of the rock', 'the number of layers above it'], 0, 'Using elements such as uranium-238 and carbon-14.'),
+    TF('A basalt layer overlying limestone indicates that the area was once covered by sea water and later had volcanic activity.', true, 'Limestone forms in a marine environment and basalt is igneous.'),
+    TF('The half-life is the time needed for half the radioactive atoms in a sample to decay.', true, 'It allows the age of the rock to be calculated.'),
+    TF('The layer containing an index fossil is younger than the layer above it.', false, 'The layer below the index fossil layer is older and the layer above it is younger.'),
+    ESSAY('Compare relative age and absolute age of rocks.', 'Relative age determines whether a rock is older or younger than another rock without determining its age in years, using the law of superposition and index fossils. Absolute age determines the actual age of the rock in years using radioactivity, by measuring the ratio between the unstable radioactive element and the stable element produced from it.'),
+    ESSAY('Explain how marine fossils found on mountain peaks are evidence of plate movement.', 'Marine fossils form only on the floors of seas and oceans. Their presence on mountain peaks indicates that the area was once a sea floor, and that the collision of tectonic plates uplifted this ancient sea floor to form mountain ranges, carrying the fossils with it.')
+  ], [
+    Q('The Phanerozoic Eon is divided into:', ['three eras: Paleozoic, Mesozoic and Cenozoic', 'two eras only', 'four periods only'], 0, 'Each era is divided into periods and each period into epochs.'),
+    Q('Limestone is a sedimentary rock that usually forms:', ['on the floor of a marine environment', 'by cooling of magma', 'under intense heat and pressure'], 0, 'So it indicates an ancient sea.'),
+    Q('When the same index fossil is found in two distant rock layers, this means the two layers:', ['have the same relative age', 'have different ages', 'were formed by volcanoes'], 0, 'Even if the rocks above and below them are different.'),
+    Q('Uranium-238 and carbon-14 are examples of:', ['unstable radioactive elements used in absolute dating', 'index fossils', 'sedimentary rocks'], 0, 'Their nuclei emit radiation and change into stable elements.'),
+    TF('The rock record and the fossil record together help infer past climatic changes on Earth.', true, 'They also help organize major geologic events.'),
+    TF('Granite forms by cooling of magma deep within Earth.', true, 'It is an igneous rock, while metamorphic rocks form under heat and pressure.'),
+    ESSAY('Explain how scientists arrange the units of the geologic time scale and what this scale is used for.', 'Scientists divide Earth history into units based on rock and fossil evidence: the largest unit is the eon, which is divided into eras, then periods, then epochs. The scale helps understand the sequence of major events in Earth history such as major geologic changes over millions of years, the appearance of living organisms, and the major mass extinctions.'),
+    ESSAY('How can the presence of a specific fossil type worldwide followed by its disappearance be interpreted?', 'Its presence in a particular rock layer worldwide and its complete disappearance from higher layers indicates the extinction of those organisms, because that fossil type is no longer found in the younger layers above.')
+  ]);
+}
+/* ===== Science - Term 1 - Unit 1 questions and exam (Ministry book, English edition) ===== */
+function realScienceUnit1Questions(u) {
+  return [
+    Q('The reaction 2Mg + O2 → 2MgO is an example of a:', ['direct combination reaction', 'decomposition reaction', 'single replacement reaction'], 0, 'Two substances combine to form one new compound.'),
+    Q('Which metal does NOT react with dilute hydrochloric acid?', ['copper', 'zinc', 'iron'], 0, 'Copper follows hydrogen in the reactivity series, so it cannot replace it.'),
+    Q('Complete combustion of a hydrocarbon needs:', ['an abundant supply of oxygen', 'a lack of oxygen', 'water vapour'], 0, 'It produces carbon dioxide, water vapour and a large amount of heat.'),
+    Q('The gas that dissolves in water forming sulphurous acid is:', ['sulphur dioxide', 'carbon dioxide', 'carbon monoxide'], 0, 'It forms when a fuel containing sulphur burns.'),
+    Q('Which smoking stage causes DNA damage in lung cells?', ['radioactive accumulation', 'volatilization', 'ash formation'], 0, 'It increases the risk of cancerous tumours.'),
+    TF('Most nonmetal oxides are acidic and turn litmus red.', true, 'Carbon dioxide is an example, forming carbonic acid in water.'),
+    ESSAY('Explain why the flame of a gas stove turns yellow and what this indicates.', 'A yellow flame means incomplete combustion due to a lack of oxygen. It produces toxic carbon monoxide and black soot that deposits on cookware, and it reduces heating efficiency, so the flame openings should be cleaned or the air intake adjusted.')
+  ];
+}
+function realScienceUnit1Exam(u) {
+  return [
+    Q('Which reaction produces a white precipitate that turns violet in light?', ['AgNO3 + NaCl', 'HCl + NaOH', 'CaCO3 on heating'], 0, 'Silver chloride is the white precipitate.'),
+    Q('In Zn + CuSO4 → ZnSO4 + Cu, the oxidizing agent is:', ['copper sulphate', 'zinc', 'copper'], 0, 'Copper ions gain electrons and are reduced.'),
+    Q('Rice straw burned in piles undergoes:', ['incomplete combustion producing the black cloud', 'complete combustion producing only water vapour', 'no combustion at all'], 0, 'Suspended carbon particles form dense smoke.'),
+    Q('Nicotine reaches the brain and causes:', ['a temporary feeling of well-being followed by craving', 'a permanent increase in oxygen', 'immediate loss of memory'], 0, 'Repeated smoking then leads to addiction.'),
+    Q('The device that converts carbon monoxide and nitrogen oxides in car exhaust into safer substances is the:', ['catalytic converter', 'acid gas scrubber', 'Bunsen burner'], 0, 'It depends on catalysts that speed up redox reactions.'),
+    TF('Emphysema decreases the surface area available for gas exchange in the lungs.', true, 'Alveoli walls rupture into large sagging cavities.'),
+    ESSAY('Compare complete and incomplete combustion of methane, mentioning the products of each.', 'Complete combustion happens in an abundant supply of oxygen and produces carbon dioxide and water vapour with a large amount of heat (CH4 + 2O2 → CO2 + 2H2O). Incomplete combustion happens when oxygen is insufficient and produces carbon monoxide with water vapour, or soot with water vapour, and releases less thermal energy for the same mass of fuel.'),
+    ESSAY('Explain how passive smoking harms non-smokers.', 'Non-smokers inhale smoke exhaled by a smoker or smoke released from the burning tip of a cigarette. This smoke contains higher concentrations of toxic and carcinogenic gases because it has not passed through the cigarette filter, so non-smokers are at risk of the same heart and respiratory diseases that may affect active smokers.')
+  ];
+}
+
+function realScienceUnit1(prefix) {
+  var u = prefix + '-u1';
+  var lessons = [realScienceU1L1(u), realScienceU1L2(u), realScienceU1L3(u)];
+  lessons.forEach(function (x) { x.real = true; });
+  return {
+    id: u,
+    real: true,
+    title: 'Unit 1: Chemical Reactions and Their Environmental Impacts',
+    lessons: lessons,
+    questions: realScienceUnit1Questions(u),
+    exam: realScienceUnit1Exam(u)
+  };
+}
+
+/* وحدات العلوم في الترم الأول: الأربع وحدات من كتاب الوزارة */
+function scienceUnitsT1(prefix) {
+  return [realScienceUnit1(prefix), realScienceUnit2(prefix), realScienceUnit3(prefix), realScienceUnit4(prefix)];
+}
+/* ===== Science - Term 1 - Unit 2 questions and exam (Ministry book, English edition) ===== */
+function realScienceUnit2Questions(u) {
+  return [
+    Q('The quantity of electric charge passing through a cross-section of a conductor per second is called the:', ['electric current intensity', 'electric potential difference', 'electric resistance'], 0, 'I = Q/t and it is measured in amperes.'),
+    Q('If the potential difference across a conductor is doubled at constant temperature, the current intensity:', ['is doubled', 'is halved', 'does not change'], 0, 'Ohm Law: the current is directly proportional to the potential difference.'),
+    Q('A device that measures the electric resistance of a component is the:', ['ohmmeter', 'ammeter', 'voltmeter'], 0, 'The resistor is connected between its terminals.'),
+    Q('The efficiency of LED bulbs compared with CFL bulbs is:', ['higher, so they consume less energy for the same period', 'lower, so they consume more energy', 'the same'], 0, 'LED bulbs are more energy and cost efficient.'),
+    Q('Which appliance consumes the most electric energy at home?', ['an air conditioner', 'a laptop', 'a television'], 0, 'Heating appliances and air conditioners are among the highest consumers.'),
+    TF('Increasing the operating hours of an appliance increases the consumed electric energy and the cost.', true, 'Consumed energy depends on power and time.'),
+    ESSAY('Why should several high-power appliances not be connected to a single socket?', 'Because this overloads the circuit: the electric current intensity increases greatly, the wires heat up and this may cause a fire. Safety requires avoiding overloading, using properly insulated wires, keeping hands and wires dry, and disconnecting the source before changing any component.')
+  ];
+}
+function realScienceUnit2Exam(u) {
+  return [
+    Q('In an experiment to verify Ohm Law, the resistance of the rheostat is changed several times. The constant factor is the:', ['resistance of the conductor', 'potential difference across the conductor', 'current intensity through the conductor'], 0, 'The fixed resistor keeps its resistance while V and I change.'),
+    Q('The unit used to measure the rate at which an appliance consumes electric energy is the:', ['watt', 'ampere', 'volt'], 0, 'The watt is one joule per second.'),
+    Q('Three identical resistors are connected in parallel and their equivalent resistance is 2 ohms. Their equivalent resistance in series is:', ['18 ohms', '6 ohms', '2 ohms'], 0, 'Each resistor is 6 ohms, so in series R = 3 x 6 = 18 ohms.'),
+    Q('Two appliances of 2000 W and 1000 W are used. To consume the same energy, the second appliance must work:', ['twice the time of the first', 'half the time of the first', 'the same time'], 0, 'Energy = power x time.'),
+    Q('A device that converts electric energy into kinetic energy is the:', ['electric motor', 'electric generator', 'voltmeter'], 0, 'Motors are used in fans, blenders and electric cars.'),
+    TF('The equivalent resistance of a group of resistors connected in series is greater than the resistance of one resistor.', true, 'R = n x R for identical resistors.'),
+    ESSAY('Explain the magnetic effect of electric current and mention one application of it.', 'When an electric current passes through a wire it produces a magnetic field around the wire, which deflects a compass needle placed near it; this was discovered by Oersted. Applications include the electromagnet, the electric motor, the electric generator and the electric bell.'),
+    ESSAY('State the safety precautions that must be followed when dealing with electricity.', 'Avoid overloading by not connecting several high-power appliances to a single socket, make sure wires are properly insulated to avoid electric shock, keep hands and wires dry because tap water conducts electricity, and disconnect the electric source before modifying any part of the circuit or replacing a component.')
+  ];
+}
+
+function realScienceUnit2(prefix) {
+  var u = prefix + '-u2';
+  var lessons = [realScienceU2L1(u), realScienceU2L2(u), realScienceU2L3(u)];
+  lessons.forEach(function (x) { x.real = true; });
+  return {
+    id: u,
+    real: true,
+    title: 'Unit 2: Electricity and Magnetism',
+    lessons: lessons,
+    questions: realScienceUnit2Questions(u),
+    exam: realScienceUnit2Exam(u)
+  };
+}
+/* ===== Science - Term 1 - Unit 3 questions and exam (Ministry book, English edition) ===== */
+function realScienceUnit3Questions(u) {
+  return [
+    Q('The genotype of a person with blue eyes, knowing that brown eyes (B) are dominant over blue eyes (b), is:', ['bb', 'BB', 'Bb'], 0, 'Blue eyes need two recessive alleles.'),
+    Q('When two hybrid pea plants with yellow seeds are crossed, the percentage of offspring expected to have green seeds is:', ['25%', '50%', '75%'], 0, 'The ratio is 3 yellow to 1 green.'),
+    Q('An inherited disease in which the body cannot break down galactose is:', ['galactosemia', 'thalassemia', 'influenza'], 0, 'It causes vomiting, yellow skin and eyes, and poor growth in infants.'),
+    Q('A child is affected by a recessive inherited disease only if he inherits:', ['two disease-causing alleles, one from each parent', 'one disease-causing allele', 'no disease-causing alleles'], 0, 'Parents may be healthy carriers.'),
+    Q('The phase of the growth curve in which the number of individuals multiplies rapidly is the:', ['exponential growth phase', 'lag phase', 'stationary phase'], 0, 'Resources are abundant in this phase.'),
+    TF('A carrier of a recessive inherited disease shows the symptoms of the disease.', false, 'A carrier appears healthy but can pass the allele to his children.'),
+    ESSAY('Why do health authorities recommend medical screening before marriage between close relatives?', 'Because relatives share some genes inherited from common ancestors, so the chance that both partners carry the same recessive disease-causing allele is higher than in an unrelated couple; when both carry it, the probability of having a child with the disease increases. Screening helps couples make informed health decisions and reduces transmission of these diseases to future generations.')
+  ];
+}
+function realScienceUnit3Exam(u) {
+  return [
+    Q('The DNA segment that carries the genetic information for a specific trait is the:', ['gene', 'chromosome', 'nucleus'], 0, 'Chromosomes are formed of DNA and protein and are divided into genes.'),
+    Q('In pea plants, tall stems (T) are dominant over short stems (t). A cross between two hybrid tall plants gives:', ['3 tall to 1 short', '1 tall to 1 short', 'all short'], 0, 'This is Mendel first law ratio.'),
+    Q('An individual that carries one normal allele and one recessive disease-causing allele is called a:', ['carrier', 'patient', 'purebred'], 0, 'He appears healthy but can pass the allele to his children.'),
+    Q('The maximum number of individuals an environment can support continuously is the:', ['carrying capacity', 'environmental resistance', 'population density'], 0, 'Growth stops at this limit.'),
+    Q('Selecting cattle with higher meat production is an example of:', ['artificial selection', 'natural selection', 'genetic drift'], 0, 'Humans choose the desirable trait.'),
+    TF('A Punnett square is used to predict the possible genotypes of offspring.', true, 'It combines the gametes of both parents in a grid.'),
+    ESSAY('Give reasons: siblings may differ in some inherited traits.', 'Because each parent produces gametes that carry only one allele of each gene, and fertilization combines them randomly, so each sibling receives a different combination of alleles from the two parents and may therefore show different traits.'),
+    ESSAY('Explain how comprehensive genetic screening helps in the early detection of inherited diseases.', 'It examines thousands of genes at the same time instead of examining only one gene, which allows the early detection of rare inherited diseases before symptoms appear, so families can take informed health decisions.')
+  ];
+}
+
+function realScienceUnit3(prefix) {
+  var u = prefix + '-u3';
+  var lessons = [realScienceU3L1(u), realScienceU3L2(u)];
+  lessons.forEach(function (x) { x.real = true; });
+  return {
+    id: u,
+    real: true,
+    title: 'Unit 3: Variation of Traits in Living Organisms',
+    lessons: lessons,
+    questions: realScienceUnit3Questions(u),
+    exam: realScienceUnit3Exam(u)
+  };
+}
+/* ===== Science - Term 1 - Unit 4 questions, exam, and subject final exam (Ministry book) ===== */
+function realScienceUnit4Questions(u) {
+  return [
+    Q('An impression of an organism external surface preserved in rock is a:', ['mold fossil', 'cast fossil', 'body fossil'], 0, 'A cast is the shape of the internal cavity.'),
+    Q('The closest living relative to the extinct mammoth is the:', ['Asian elephant', 'hippopotamus', 'giraffe'], 0, 'They share a common ancestor.'),
+    Q('The largest unit of geologic time is the:', ['eon', 'era', 'epoch'], 0, 'Each eon is divided into eras, then periods, then epochs.'),
+    Q('Fossils of organisms that lived for a short period and were widely distributed are used to:', ['match rock layers in distant areas', 'determine the absolute age of rocks', 'measure radioactivity'], 0, 'They are index fossils such as trilobites and ammonites.'),
+    Q('Wings of a bat and wings of an insect are examples of:', ['analogous structures indicating adaptation to similar environments', 'homologous structures indicating a common ancestor', 'index fossils'], 0, 'They have different internal structure but similar function.'),
+    TF('The Petrified Forest in Cairo indicates that the region was once a humid forest.', true, 'While Wadi Al-Hitan indicates an ancient sea.'),
+    ESSAY('Define the fossil record and state two of its uses.', 'The fossil record is the collection of all fossils naturally preserved in rock layers or other media such as ice, tar or amber and then discovered. It is used to trace the appearance and evolution of life, to identify mass extinctions, to identify evolutionary relationships between ancient and recent organisms, and to infer ancient environmental conditions.')
+  ];
+}
+function realScienceUnit4Exam(u) {
+  return [
+    Q('A transitional fossil that has reptile-like and bird-like traits is:', ['Archaeopteryx', 'trilobite', 'ammonite'], 0, 'It had teeth and a bony tail like reptiles and feathered wings like birds.'),
+    Q('The law of superposition is used to determine the:', ['relative age of rocks', 'absolute age of rocks', 'radioactivity of rocks'], 0, 'In an undisturbed sequence the oldest layers are at the bottom.'),
+    Q('A fossil preserved in ice gives scientists:', ['an entire body fossil that may contain soft tissue', 'only footprints', 'only a mold'], 0, 'It is the best choice for an intact sample.'),
+    Q('Mass extinction may be caused by:', ['severe environmental changes', 'abundant food', 'increased biodiversity'], 0, 'Also meteorite impacts and massive volcanic activity.'),
+    Q('Marine fossils found on the peaks of the Himalayan mountains indicate that the area was once:', ['a sea floor uplifted by plate collision', 'a desert', 'a volcanic crater'], 0, 'Tectonic plates collided and uplifted the ancient sea floor.'),
+    TF('Analogous structures indicate adaptation to similar environments rather than a recent common ancestor.', true, 'As in the wings of a bat and a butterfly.'),
+    ESSAY('Compare mold fossils and cast fossils in terms of how each is formed.', 'A mold is an impression of the organism external surface preserved in rock, formed when the organism leaves its impression in the sediment. A cast forms when the internal cavity of an organism shell is filled with mineral solutions such as silica or calcite or with sand and clay sediments that consolidate over time, so it represents the shape of the internal cavity.'),
+    ESSAY('Explain how the structure of the forelimb of a whale and a human arm is evidence of a common ancestor.', 'Both have the same internal arrangement of bones, which means they are homologous structures. The more similar the internal structures of two species are, the closer their evolutionary relationship, so the structural similarity indicates that they share a common ancestor and that the limb changed over time to suit each environment.')
+  ];
+}
+
+function realScienceUnit4(prefix) {
+  var u = prefix + '-u4';
+  var lessons = [patchSciU4L1(realScienceU4L1(u)), realScienceU4L2(u)];
+  lessons.forEach(function (x) { x.real = true; });
+  return {
+    id: u,
+    real: true,
+    title: 'Unit 4: Dating Planet Earth',
+    lessons: lessons,
+    questions: realScienceUnit4Questions(u),
+    exam: realScienceUnit4Exam(u)
+  };
+}
+
+/* الجزء اللي في آخر درس السجل الأحفوري عن التشريح المقارن */
+function patchSciU4L1(lesson) {
+  lesson.paragraphs.push('Comparing the anatomy of ancient and recent organisms shows that the presence of the same organ does not always indicate a shared evolutionary origin. Homologous structures have a similar internal structure and indicate a common ancestor, while analogous structures have a similar function but a different internal structure and indicate adaptation to similar environments, as in the wings of a pterosaur, a bat and a butterfly. The more similar the internal structures of two species are, the closer their evolutionary relationship: modern birds share hollow bones, body posture and feathers with the carnivorous theropod dinosaurs, and jaw bones in reptiles evolved into middle-ear bones in mammals. Comparing the skeleton of an extinct animal with that of living animals allows scientists to reconstruct what it looked like, as with Archaeopteryx, a transitional fossil that went extinct 150 million years ago and had teeth and a bony tail like reptiles and feathered wings like birds.');
+  lesson.points.push('Homologous structures have a similar internal structure and indicate a common ancestor; analogous structures have a similar function with a different structure and indicate adaptation to similar environments.');
+  lesson.points.push('Transitional fossils such as Archaeopteryx show structures shared by two groups and support gradual evolutionary transition.');
+  lesson.questions.push(Q('Wings of a bat and wings of a butterfly are:', ['analogous structures', 'homologous structures', 'index fossils'], 0, 'They have the same function but a different internal structure.'));
+  lesson.questions.push(TF('Modern birds share hollow bones and feathers with theropod dinosaurs.', true, 'This indicates a close evolutionary relationship.'));
+  lesson.exam.push(Q('Structures that have a similar internal structure and indicate a common ancestor are called:', ['homologous structures', 'analogous structures', 'trace fossils'], 0, 'Analogous structures have a similar function but a different structure.'));
+  return lesson;
+}
+
+/* امتحان المادة النهائي للعلوم - الترم الأول */
+function realScienceFinal() {
+  return [
+    Q('Which reaction is a decomposition reaction?', ['2HgO → 2Hg + O2', '2Mg + O2 → 2MgO', 'HCl + NaOH → NaCl + H2O'], 0, 'One compound breaks down into simpler components.'),
+    Q('Incomplete combustion of hydrocarbons produces:', ['carbon monoxide or soot', 'only carbon dioxide', 'only water vapour'], 0, 'Because of a lack of oxygen.'),
+    Q('The device that measures electric current intensity is the:', ['ammeter', 'voltmeter', 'ohmmeter'], 0, 'It is connected in series.'),
+    Q('Three identical resistors of 3 ohms in parallel have an equivalent resistance of:', ['1 ohm', '9 ohms', '3 ohms'], 0, 'R = R/n = 3/3 = 1 ohm.'),
+    Q('The torque on a motor coil increases by:', ['increasing the current and the number of turns', 'decreasing the magnetic field', 'decreasing the coil area'], 0, 'Also by increasing the coil area and the field strength.'),
+    Q('A carrier of a recessive inherited disease:', ['appears healthy but can pass the allele to children', 'shows the disease symptoms', 'cannot have children'], 0, 'A child is affected only with two disease-causing alleles.'),
+    Q('The maximum number of individuals an environment can support continuously is the:', ['carrying capacity', 'environmental resistance', 'population density'], 0, 'Growth stops at this limit.'),
+    Q('In an undisturbed rock sequence the oldest layer is at the:', ['bottom', 'top', 'middle'], 0, 'This is the law of superposition.'),
+    Q('Absolute age of rocks is determined by:', ['radioactivity and half-life', 'the law of superposition', 'index fossils only'], 0, 'Using unstable elements such as uranium-238.'),
+    Q('Smoking harms the blood by:', ['carbon monoxide binding to haemoglobin faster than oxygen', 'increasing the oxygen carried', 'increasing haemoglobin production'], 0, 'So less oxygen is carried in the blood.'),
+    TF('Vaping is less harmful than traditional smoking.', false, 'Both damage the lungs and heart.'),
+    ESSAY('Explain how the fossil record and the rock record together help scientists date and sequence Earth history.', 'The fossil record gives the fossils preserved in rock layers and the rock record gives the layers and formations of Earth crust. Because deeper layers in an undisturbed sequence are older, fossils in them are of organisms that appeared earlier, and index fossils match layers in distant areas; radioactivity of unstable elements such as uranium-238 then gives the absolute age, so together they arrange the major geologic events and mass extinctions in order.')
+  ];
+}
 /* ===== تنويع الأسئلة في الدراسات الاجتماعية: مقالي + صح وغلط + اختيار من متعدد ===== */
 var SOCIAL_MIX = {
   'u1l1': {
@@ -1754,9 +2417,10 @@ function retry() {
 }
 
 function onClick(event) {
-  var node = event.target;
-  while (node && node !== app && !node.getAttribute) node = node.parentNode;
-  if (!node || node === app) return;
+  var target = event.target;
+  if (!target || typeof target.closest !== 'function') return;
+  var node = target.closest('[data-answer],[data-reveal],[data-next],[data-retry]');
+  if (!node) return;
 
   if (node.hasAttribute('data-answer')) {
     choose(Number(node.getAttribute('data-answer')));
