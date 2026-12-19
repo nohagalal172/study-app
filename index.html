@@ -10803,6 +10803,63 @@ function socialUnitsT2(prefix) {
   return [realSocialT2Unit1(prefix), realSocialT2Unit2(prefix), p3, p4];
 }
 
+/* ===== تدعيم الترم الأول: استكمال بنوك المراجعة والامتحانات النهائية ===== */
+function t1PatchSubjects(subjects) {
+  var t1 = { subjects: subjects };
+  var FINAL_TARGET = 30;
+  var UNIT_TARGET = 120;
+  t1.subjects.forEach(function (s) {
+    /* 1) الامتحان النهائي: تغطية كل الوحدات بأسئلة شاملة من بنوك الوحدات */
+    var fin = (s.final || []).slice();
+    var used = {};
+    fin.forEach(function (q) { if (q && q.q) used[q.q] = 1; });
+    var perUnit = s.units.map(function (u) {
+      return (u.questions || []).filter(function (q) { return q && q.type !== 'essay' && !used[q.q]; });
+    });
+    var seen = {};
+    Object.keys(used).forEach(function (k) { seen[k] = 1; });
+    var i = 0, guard = 0;
+    while (fin.length < FINAL_TARGET && guard < 500) {
+      var added = false;
+      for (var ui = 0; ui < perUnit.length && fin.length < FINAL_TARGET; ui++) {
+        var cand = perUnit[ui];
+        if (i < cand.length) {
+          var q = cand[i];
+          if (q && !seen[q.q]) { seen[q.q] = 1; fin.push(q); added = true; }
+        }
+      }
+      i++; guard++;
+      if (!added && i > 200) break;
+    }
+    s.final = fin;
+
+    /* 2) بنوك مراجعة الوحدات: استكمالها من بنوك دروسها حتى ١٢٠ سؤالًا */
+    s.units.forEach(function (u) {
+      if ((u.questions || []).length >= UNIT_TARGET) return;
+      var have = {};
+      (u.questions || []).forEach(function (q) { if (q && q.q) have[q.q] = 1; });
+      var pools = (u.lessons || []).map(function (l) {
+        return (l.questions || []).filter(function (q) { return q && q.type !== 'essay' && !have[q.q]; });
+      });
+      var j = 0, g2 = 0;
+      while (u.questions.length < UNIT_TARGET && g2 < 400) {
+        var any = false;
+        for (var li = 0; li < pools.length && u.questions.length < UNIT_TARGET; li++) {
+          var c = pools[li];
+          if (j < c.length) {
+            var qq = c[j];
+            if (qq && !have[qq.q]) { have[qq.q] = 1; u.questions.push(qq); any = true; }
+          }
+        }
+        j++; g2++;
+        if (!any && j > 150) break;
+      }
+    });
+  });
+}
+var __bs0 = buildSubjects;
+buildSubjects = function (termId) { var arr = __bs0(termId); if (termId === 't1') t1PatchSubjects(arr); return arr; };
+
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : socialUnitsT2(termId + '-social')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
