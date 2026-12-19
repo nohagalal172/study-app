@@ -8186,6 +8186,505 @@ function realMathUnit2Deep(prefix) {
   return base;
 }
 
+/* ===== Mathematics - Term 1 - Unit 3 - Lessons 1-4 extra banks (Ministry book) ===== */
+function mathU3L1Extra(u) {
+  return [
+    Q('The similarity ratio of two similar polygons is the ratio between:', ['the lengths of two corresponding sides', 'their areas', 'their perimeters squared'], 0, 'It is the ratio of corresponding sides, the same for every pair.'),
+    Q('If the similarity ratio of two similar polygons is 5, the ratio between their perimeters is:', ['5', '25', '10'], 0, 'The ratio of the perimeters equals the similarity ratio.'),
+    Q('If the similarity ratio of two similar polygons is 1 ÷ 3, the ratio between their areas is:', ['1 ÷ 9', '1 ÷ 3', '1 ÷ 6'], 0, 'The ratio of the areas equals the square of the similarity ratio.'),
+    Q('If the ratio between the areas of two similar polygons is 36 ÷ 49, the similarity ratio is:', ['6 ÷ 7', '36 ÷ 49', '18 ÷ 24'], 0, 'The similarity ratio is the positive square root of the area ratio.'),
+    Q('If the ratio between the areas of two similar figures is 16, the similarity ratio is:', ['4', '8', '16'], 0, 'The positive square root of 16 is 4.'),
+    Q('Two similar polygons have perimeters 15 cm and 45 cm. The similarity ratio is:', ['1 ÷ 3', '3', '1 ÷ 9'], 0, 'The perimeter ratio equals the similarity ratio.'),
+    Q('Two similar polygons have perimeters 20 cm and 30 cm. The ratio between their areas is:', ['4 ÷ 9', '2 ÷ 3', '4 ÷ 6'], 0, 'The similarity ratio is 2 ÷ 3, so the area ratio is 4 ÷ 9.'),
+    Q('Two similar polygons have similarity ratio 2. A side of the first is 3 cm, so the corresponding side of the second is:', ['6 cm', '5 cm', '9 cm'], 0, 'Multiply by the similarity ratio.'),
+    Q('A square of side 2 cm and a square of side 6 cm have similarity ratio 1 ÷ 3 and area ratio:', ['1 ÷ 9', '1 ÷ 3', '1 ÷ 6'], 0, 'All squares are similar and the area ratio is the square of the ratio.'),
+    Q('Two rectangles are 3 cm × 4 cm and 6 cm × 8 cm. They are:', ['similar with similarity ratio 2', 'not similar', 'similar with similarity ratio 3'], 0, 'Both pairs of corresponding sides are in the ratio 2.'),
+    Q('Two rectangles are 3 cm × 4 cm and 6 cm × 9 cm. They are:', ['not similar, because the sides are not proportional', 'similar with ratio 2', 'similar with ratio 3'], 0, 'The ratios are 2 and 2.25, which are different.'),
+    Q('A map is drawn to a scale of 1 : 50000. The similarity ratio between the map and the real region is:', ['1 ÷ 50000', '50000', '1 ÷ 2500'], 0, 'The scale of a drawing is its similarity ratio.'),
+    Q('If the similarity ratio of two similar polygons is 3 and the area of the smaller is 5 cm^2, the area of the larger is:', ['45 cm^2', '15 cm^2', '25 cm^2'], 0, 'The area ratio is 9, so 5 × 9 = 45.'),
+    Q('If the similarity ratio of two similar polygons is 1 ÷ 2 and the area of the larger is 100 cm^2, the area of the smaller is:', ['25 cm^2', '50 cm^2', '20 cm^2'], 0, 'The area ratio is 1 ÷ 4, so 100 ÷ 4 = 25.'),
+    Q('Two similar polygons have similarity ratio 2 and the perimeter of the smaller is 12 cm. The perimeter of the larger is:', ['24 cm', '14 cm', '48 cm'], 0, 'The perimeter ratio equals the similarity ratio.'),
+    Q('If the similarity ratio is 0.5, the ratio between the areas is:', ['1 ÷ 4', '1 ÷ 2', '1 ÷ 8'], 0, 'The square of 0.5 is 0.25 = 1 ÷ 4.'),
+    Q('Two similar pentagons have similarity ratio 4. A side of the smaller is 3 cm, so the corresponding side of the larger is:', ['12 cm', '7 cm', '16 cm'], 0, 'Multiply by 4.'),
+    Q('If the ratio between the areas of two similar polygons is 9 ÷ 16, the ratio between their perimeters is:', ['3 ÷ 4', '9 ÷ 16', '4 ÷ 3'], 0, 'The similarity ratio is 3 ÷ 4 and the perimeter ratio equals it.'),
+    Q('Two similar polygons have corresponding sides 7 cm and 21 cm. The similarity ratio is:', ['1 ÷ 3', '3', '1 ÷ 7'], 0, '7 ÷ 21 = 1 ÷ 3.'),
+    Q('Two similar triangles have similarity ratio 2 ÷ 3 and the area of the smaller is 18 cm^2. The area of the larger is:', ['40.5 cm^2', '27 cm^2', '12 cm^2'], 0, 'The area ratio is 4 ÷ 9, so the larger area is 18 × 9 ÷ 4 = 40.5.'),
+    Q('A model car is built to a scale of 1 : 20. The similarity ratio is:', ['1 ÷ 20', '20', '1 ÷ 400'], 0, 'The scale is the similarity ratio.'),
+    Q('The ratio between the areas of a map region and the real region equals:', ['the square of the scale', 'the scale', 'twice the scale'], 0, 'The area ratio is the square of the similarity ratio.'),
+    Q('The symbol used to show that two polygons are similar is:', ['~', '=', '⊥'], 0, 'Similarity is written with the symbol ~.'),
+    Q('Two polygons have proportional corresponding sides but unequal corresponding angles. They are:', ['not similar', 'similar', 'congruent'], 0, 'Both conditions must hold together.'),
+    Q('If the similarity ratio of two similar polygons is 6, the ratio between their areas is:', ['36', '6', '12'], 0, 'The area ratio is the square of the similarity ratio.'),
+    Q('Two similar polygons have similarity ratio 1 ÷ 4. The ratio between their perimeters is:', ['1 ÷ 4', '1 ÷ 16', '1 ÷ 2'], 0, 'The perimeter ratio equals the similarity ratio.'),
+    Q('Two squares of sides 5 cm and 15 cm have area ratio:', ['1 ÷ 9', '1 ÷ 3', '1 ÷ 25'], 0, 'The similarity ratio is 1 ÷ 3, so the area ratio is 1 ÷ 9.'),
+    Q('Two similar polygons have area ratio 25 ÷ 4. The similarity ratio is:', ['5 ÷ 2', '25 ÷ 4', '2 ÷ 5'], 0, 'The positive square root of 25 ÷ 4 is 5 ÷ 2.'),
+    Q('If two similar figures have similarity ratio k, the ratio between their areas is:', ['k^2', 'k', '2k'], 0, 'Areas scale by the square of the ratio.'),
+    Q('A photograph is enlarged so that its sides double. The ratio between the areas is:', ['4', '2', '8'], 0, 'The similarity ratio is 2, so the area ratio is 4.'),
+    TF('Two polygons are similar when their corresponding angles are equal and their corresponding sides are proportional.', true, 'Both conditions are required.'),
+    TF('The similarity ratio is the ratio between two corresponding sides.', true, 'It is the same for every pair of corresponding sides.'),
+    TF('If the similarity ratio is k, the ratio between the areas is k.', false, 'The area ratio is k^2.'),
+    TF('All squares are similar.', true, 'Their angles are equal and their sides are proportional.'),
+    TF('Two congruent figures are similar with similarity ratio 1.', true, 'Congruence is similarity with ratio 1.'),
+    TF('The ratio between the perimeters of two similar polygons equals the similarity ratio.', true, 'Perimeters are lengths, so they scale like lengths.'),
+    TF('Equal corresponding angles alone are enough for two polygons to be similar.', false, 'The sides must also be proportional.'),
+    TF('If the ratio between the areas of two similar figures is 25 ÷ 9, the similarity ratio is 5 ÷ 3.', true, 'Take the positive square root.'),
+    TF('Similar polygons have equal corresponding angles.', true, 'That is part of the definition.'),
+    TF('The scale of a map is a similarity ratio.', true, 'The map is similar to the real region.')
+  ];
+}
+function mathU3L1ExamExtra(u) {
+  return [
+    Q('If the similarity ratio of two similar polygons is 7, the ratio between their areas is:', ['49', '7', '14'], 0, 'The area ratio is the square of the similarity ratio.'),
+    Q('If the ratio between the areas of two similar polygons is 64 ÷ 81, the similarity ratio is:', ['8 ÷ 9', '64 ÷ 81', '4 ÷ 9'], 0, 'Take the positive square root.'),
+    Q('Two similar polygons have perimeters 18 cm and 24 cm. The similarity ratio is:', ['3 ÷ 4', '4 ÷ 3', '9 ÷ 16'], 0, '18 ÷ 24 = 3 ÷ 4.'),
+    Q('Two similar polygons have similarity ratio 1 ÷ 5. The ratio between their perimeters is:', ['1 ÷ 5', '1 ÷ 25', '1 ÷ 10'], 0, 'The perimeter ratio equals the similarity ratio.'),
+    Q('Two similar figures have similarity ratio 3 and the smaller area is 8 cm^2. The larger area is:', ['72 cm^2', '24 cm^2', '64 cm^2'], 0, 'The area ratio is 9, so 8 × 9 = 72.'),
+    Q('All of the following pairs are always similar except:', ['two rectangles', 'two squares', 'two equilateral triangles'], 0, 'Rectangles may have different side ratios.'),
+    Q('Two similar polygons have corresponding sides 4 cm and 10 cm. The similarity ratio is:', ['2 ÷ 5', '5 ÷ 2', '4 ÷ 10 ÷ 2'], 0, '4 ÷ 10 = 2 ÷ 5.'),
+    Q('A drawing has a scale of 1 : 200. The ratio between the area of the drawing and the real area is:', ['1 ÷ 40000', '1 ÷ 200', '1 ÷ 400'], 0, 'The area ratio is the square of the scale.'),
+    Q('Two similar polygons have similarity ratio 1 ÷ 2. The ratio between their areas is:', ['1 ÷ 4', '1 ÷ 2', '1 ÷ 8'], 0, 'The square of 1 ÷ 2 is 1 ÷ 4.'),
+    Q('Two similar polygons have area ratio 100 ÷ 49. The ratio between their perimeters is:', ['10 ÷ 7', '100 ÷ 49', '7 ÷ 10'], 0, 'The similarity ratio is 10 ÷ 7.'),
+    TF('The ratio between the areas of two similar polygons is the square of the similarity ratio.', true, 'Areas scale by the square.'),
+    TF('Two rectangles are always similar.', false, 'Their side ratios may differ.')
+  ];
+}
+function mathU3L2Extra(u) {
+  return [
+    Q('If two angles of one triangle equal two angles of another, the triangles are similar by:', ['the AA case', 'the SSS case', 'the SAS case'], 0, 'Two equal angles determine the third.'),
+    Q('The SSS similarity case requires:', ['three proportional corresponding sides', 'three equal angles', 'two equal sides'], 0, 'The three pairs of sides must be proportional.'),
+    Q('The SAS similarity case requires:', ['two proportional sides and equal included angles', 'three proportional sides', 'two equal angles'], 0, 'The angle between the two proportional sides must be equal.'),
+    Q('Triangles with sides 3, 4, 5 and 6, 8, 10 are:', ['similar with ratio 1 ÷ 2', 'not similar', 'congruent'], 0, 'Every pair of corresponding sides is in the ratio 1 ÷ 2.'),
+    Q('Triangles with sides 3, 4, 5 and 6, 8, 9 are:', ['not similar', 'similar', 'congruent'], 0, 'The ratios are 2, 2 and 1.8, which are not equal.'),
+    Q('Two similar triangles have corresponding sides in the ratio 2 ÷ 5. The ratio between their areas is:', ['4 ÷ 25', '2 ÷ 5', '4 ÷ 10'], 0, 'The area ratio is the square of the side ratio.'),
+    Q('Two similar triangles have corresponding sides in the ratio 1 ÷ 2. The ratio between their perimeters is:', ['1 ÷ 2', '1 ÷ 4', '1 ÷ 8'], 0, 'The perimeter ratio equals the side ratio.'),
+    Q('A vertical pole 2 m high casts a shadow 3 m long, and at the same time a tree casts a shadow 15 m long. The height of the tree is:', ['10 m', '12 m', '7.5 m'], 0, 'The triangles are similar, so the height is 2 × 15 ÷ 3 = 10 m.'),
+    Q('A pole 1.5 m high casts a shadow 2 m long, and a building casts a shadow 20 m long. The height of the building is:', ['15 m', '12 m', '10 m'], 0, 'The height is 1.5 × 20 ÷ 2 = 15 m.'),
+    Q('Triangle ABC ~ triangle DEF with AB = 6 cm and DE = 9 cm. If BC = 8 cm then EF equals:', ['12 cm', '10.5 cm', '5.3 cm'], 0, 'The ratio is 6 ÷ 9 = 2 ÷ 3, so EF = 8 × 3 ÷ 2 = 12.'),
+    Q('Triangle ABC ~ triangle DEF with AB ÷ DE = 2 ÷ 3. If AC = 10 cm then DF equals:', ['15 cm', '6.7 cm', '13 cm'], 0, 'DF = 10 × 3 ÷ 2 = 15.'),
+    Q('Two similar triangles have areas 25 cm^2 and 49 cm^2. The ratio between their corresponding sides is:', ['5 ÷ 7', '25 ÷ 49', '7 ÷ 5'], 0, 'The side ratio is the positive square root of the area ratio.'),
+    Q('Two similar triangles have areas 9 cm^2 and 36 cm^2. The ratio between their perimeters is:', ['1 ÷ 2', '1 ÷ 4', '3 ÷ 36'], 0, 'The side ratio is 3 ÷ 6 = 1 ÷ 2.'),
+    Q('In triangle ABC ~ triangle DEF, angle A = 40° and angle B = 60°. Then angle F equals:', ['80°', '40°', '60°'], 0, 'Angle C = 80° and it corresponds to angle F.'),
+    Q('Two triangles have two sides in the ratio 2 ÷ 3 and the included angles equal. They are similar by:', ['the SAS case', 'the AA case', 'the SSS case'], 0, 'This is exactly the SAS case.'),
+    Q('A stick 2 m long casts a shadow 1 m long while a tower casts a shadow 30 m long. The height of the tower is:', ['60 m', '15 m', '30 m'], 0, 'The height is 2 × 30 ÷ 1 = 60 m.'),
+    Q('A person 1.8 m tall casts a shadow 2.4 m long, and a lamppost casts a shadow 4 m long at the same time. The height of the lamppost is:', ['3 m', '3.6 m', '2.4 m'], 0, 'The height is 1.8 × 4 ÷ 2.4 = 3 m.'),
+    Q('Triangles with sides 5, 12, 13 and 10, 24, 26 are:', ['similar with ratio 1 ÷ 2', 'not similar', 'congruent'], 0, 'Every side of the second is twice the corresponding side.'),
+    Q('In two similar triangles the ratio between the perimeters is 3 ÷ 4. The ratio between the areas is:', ['9 ÷ 16', '3 ÷ 4', '6 ÷ 8'], 0, 'The area ratio is the square of the perimeter ratio.'),
+    Q('A man 1.7 m tall casts a shadow 1.7 m long. The angle of the sun rays is:', ['45°', '30°', '60°'], 0, 'The shadow equals his height, so tan of the angle is 1.'),
+    Q('Two similar triangles have corresponding sides 9 cm and 6 cm. The similarity ratio is:', ['3 ÷ 2', '2 ÷ 3', '1 ÷ 3'], 0, '9 ÷ 6 = 3 ÷ 2.'),
+    Q('If the ratio between the areas of two similar triangles is 49 ÷ 25, the ratio between their perimeters is:', ['7 ÷ 5', '49 ÷ 25', '5 ÷ 7'], 0, 'The perimeter ratio is the square root of the area ratio.'),
+    Q('In two similar triangles the ratio between corresponding sides is 4. The ratio between their perimeters is:', ['4', '16', '8'], 0, 'Perimeters scale like lengths.'),
+    Q('Two triangles with angles 50°, 60°, 70° and 50°, 60°, 70° are:', ['similar by the AA case', 'not similar', 'congruent'], 0, 'Two equal angles are enough.'),
+    Q('In similar triangles, the ratio between corresponding sides is 5. The ratio between the areas is:', ['25', '5', '10'], 0, 'The area ratio is the square of the side ratio.'),
+    Q('If two triangles are similar then their corresponding angles are:', ['equal', 'supplementary', 'unequal'], 0, 'That is part of the definition of similarity.'),
+    Q('Congruent triangles are similar with similarity ratio:', ['1', '0', '2'], 0, 'Congruent figures are similar with ratio 1.'),
+    Q('Two triangles have two proportional sides but the included angles are not equal. They are:', ['not necessarily similar', 'always similar', 'congruent'], 0, 'The SAS case requires equal included angles.'),
+    Q('Two triangles with equal corresponding angles have corresponding sides that are:', ['proportional', 'equal', 'perpendicular'], 0, 'Similar triangles have proportional sides.'),
+    Q('If two triangles have three pairs of proportional sides then their corresponding angles are:', ['equal', 'not necessarily equal', 'supplementary'], 0, 'The SSS case guarantees similarity, so the angles are equal.'),
+    TF('Two equal corresponding angles are enough to prove that two triangles are similar.', true, 'This is the AA case.'),
+    TF('The SSS case requires three pairs of proportional sides.', true, 'The three ratios must be equal.'),
+    TF('The SAS case requires two proportional sides and equal included angles.', true, 'The angle lies between the two sides.'),
+    TF('Similar triangles have equal areas.', false, 'Their areas are in the ratio of the squares of corresponding sides.'),
+    TF('The ratio between the perimeters of similar triangles equals the ratio between corresponding sides.', true, 'Perimeters are lengths.'),
+    TF('Congruent triangles are similar.', true, 'With similarity ratio 1.'),
+    TF('If the three sides of two triangles are proportional then their corresponding angles are equal.', true, 'SSS gives similarity.'),
+    TF('The ratio between the areas of similar triangles equals the ratio between corresponding sides.', false, 'It equals the square of that ratio.'),
+    TF('The AA case is the shortest test for similarity of two triangles.', true, 'Two angles are enough.'),
+    TF('Similar triangles must have the same orientation on the page.', false, 'One may be rotated or reflected.')
+  ];
+}
+function mathU3L2ExamExtra(u) {
+  return [
+    Q('Two triangles are similar if:', ['two angles of one equal two angles of the other', 'two sides of one equal two sides of the other', 'their areas are equal'], 0, 'This is the AA case.'),
+    Q('Triangles with sides 4, 6, 8 and 6, 9, 12 are:', ['similar with ratio 2 ÷ 3', 'not similar', 'congruent'], 0, 'Every ratio equals 2 ÷ 3.'),
+    Q('Two similar triangles have corresponding sides in the ratio 3 ÷ 5. The ratio between their areas is:', ['9 ÷ 25', '3 ÷ 5', '9 ÷ 15'], 0, 'The area ratio is the square.'),
+    Q('In triangle ABC ~ triangle DEF, AB = 4 cm and DE = 6 cm. If BC = 10 cm then EF equals:', ['15 cm', '6.7 cm', '12 cm'], 0, 'EF = 10 × 6 ÷ 4 = 15.'),
+    Q('Two similar triangles have areas 16 cm^2 and 25 cm^2. The ratio between their corresponding sides is:', ['4 ÷ 5', '16 ÷ 25', '5 ÷ 4'], 0, 'The square root of the area ratio.'),
+    Q('A tree casts a shadow 12 m long while a 2 m pole casts a shadow 3 m long. The height of the tree is:', ['8 m', '18 m', '6 m'], 0, '2 × 12 ÷ 3 = 8 m.'),
+    Q('Two triangles with two proportional sides and equal included angles are similar by:', ['the SAS case', 'the AA case', 'the SSS case'], 0, 'This is the SAS case.'),
+    Q('In two similar triangles the ratio of the perimeters is 2 ÷ 7. The ratio of the areas is:', ['4 ÷ 49', '2 ÷ 7', '4 ÷ 14'], 0, 'The area ratio is the square.'),
+    Q('Two triangles with sides 7, 24, 25 and 14, 48, 50 are:', ['similar with ratio 1 ÷ 2', 'not similar', 'congruent'], 0, 'Each side doubles.'),
+    Q('If two triangles are similar, the ratio between their perimeters equals:', ['the ratio between corresponding sides', 'the square of that ratio', 'one'], 0, 'Perimeters are lengths.'),
+    TF('Two triangles with equal corresponding angles are similar.', true, 'The AA case.'),
+    TF('Similar triangles have corresponding sides proportional.', true, 'That is part of the definition.')
+  ];
+}
+function mathU3L3Extra(u) {
+  return [
+    Q('A dilation is determined by:', ['a centre and a scale factor', 'a direction only', 'an axis of symmetry'], 0, 'The centre is the fixed point and k is the scale factor.'),
+    Q('If the scale factor of a dilation is 0.5, the image is:', ['a reduction of the original figure', 'an enlargement', 'the same size'], 0, 'When 0 < k < 1 the image is smaller.'),
+    Q('Under a dilation with centre O and scale factor 3, the image A′ of A satisfies:', ['OA′ = 3 × OA', 'OA′ = OA ÷ 3', 'OA′ = OA + 3'], 0, 'The distance from the centre is multiplied by k.'),
+    Q('The image of a segment under a dilation is:', ['a parallel segment whose length is k times the original', 'a perpendicular segment', 'the same segment'], 0, 'Dilation keeps direction and multiplies length.'),
+    Q('A dilation with scale factor 2 multiplies the area of a figure by:', ['4', '2', '8'], 0, 'The area ratio is k^2.'),
+    Q('A dilation with scale factor 3 multiplies the perimeter of a figure by:', ['3', '9', '6'], 0, 'The perimeter ratio is k.'),
+    Q('If the scale factor of a dilation is 1, the figure is:', ['unchanged', 'doubled', 'halved'], 0, 'A scale factor of 1 leaves the figure as it is.'),
+    Q('A dilation with scale factor 1 ÷ 2 multiplies the area by:', ['1 ÷ 4', '1 ÷ 2', '1 ÷ 8'], 0, 'The area ratio is k^2 = 1 ÷ 4.'),
+    Q('Under a dilation the angles of a figure:', ['are preserved', 'are doubled', 'become right angles'], 0, 'Dilation preserves angles.'),
+    Q('The image of a straight line under a dilation is:', ['a parallel straight line', 'a perpendicular straight line', 'a circle'], 0, 'Lines map to parallel lines.'),
+    Q('A triangle has sides 3 cm, 4 cm and 5 cm and is dilated with scale factor 3. The sides of the image are:', ['9, 12 and 15 cm', '6, 7 and 8 cm', '3, 4 and 5 cm'], 0, 'Every length is multiplied by 3.'),
+    Q('A dilation with scale factor 4 multiplies the area by:', ['16', '4', '8'], 0, 'The area ratio is k^2.'),
+    Q('A dilation with scale factor 1 ÷ 3 multiplies the perimeter by:', ['1 ÷ 3', '1 ÷ 9', '3'], 0, 'The perimeter ratio is k.'),
+    Q('If OA = 5 cm and the scale factor is 2, then OA′ equals:', ['10 cm', '7 cm', '2.5 cm'], 0, 'OA′ = k × OA.'),
+    Q('If OA = 6 cm and the scale factor is 1 ÷ 2, then OA′ equals:', ['3 cm', '12 cm', '5.5 cm'], 0, 'OA′ = 6 × 1 ÷ 2 = 3.'),
+    Q('If the ratio between the areas of a figure and its image is 9, the scale factor is:', ['3', '9', '4.5'], 0, 'k is the positive square root of the area ratio.'),
+    Q('If the ratio between the perimeters of a figure and its image is 5, the scale factor is:', ['5', '25', '2.5'], 0, 'The perimeter ratio equals k.'),
+    Q('A photograph is enlarged to 200% of its size. The scale factor is:', ['2', '0.2', '200'], 0, '200% means the lengths double.'),
+    Q('A scale model is built at 1 : 50. The scale factor of the dilation is:', ['1 ÷ 50', '50', '1 ÷ 2500'], 0, 'The model is a reduction with k = 1 ÷ 50.'),
+    Q('If the image of a figure is smaller than the original, the scale factor k satisfies:', ['0 < k < 1', 'k > 1', 'k = 1'], 0, 'A reduction has a scale factor between 0 and 1.'),
+    Q('The image of a triangle under a dilation is:', ['similar to the original with similarity ratio k', 'congruent to the original', 'not similar'], 0, 'Dilation produces a similar figure.'),
+    Q('A dilation with scale factor 2 followed by a dilation with scale factor 3 gives a total scale factor of:', ['6', '5', '9'], 0, 'The scale factors multiply.'),
+    Q('If OA′ = 4 × OA then the scale factor is:', ['4', '1 ÷ 4', '2'], 0, 'The ratio of the distances is the scale factor.'),
+    Q('If OA = 3 cm and OA′ = 9 cm then the scale factor is:', ['3', '6', '1 ÷ 3'], 0, 'k = 9 ÷ 3 = 3.'),
+    Q('A dilation with scale factor 3 is applied to a figure of area 5 cm^2. The area of the image is:', ['45 cm^2', '15 cm^2', '25 cm^2'], 0, 'The area is multiplied by 9.'),
+    Q('A dilation with scale factor 2 is applied to a figure of perimeter 12 cm. The perimeter of the image is:', ['24 cm', '14 cm', '48 cm'], 0, 'The perimeter is multiplied by 2.'),
+    Q('Dilation of a figure changes:', ['its size but not its shape', 'its shape but not its size', 'its angles'], 0, 'The shape is preserved.'),
+    Q('The only point that does not move under a dilation is:', ['the centre of dilation', 'the nearest vertex', 'the origin always'], 0, 'The centre is fixed.'),
+    Q('A dilation with scale factor 1 ÷ 4 multiplies lengths by:', ['1 ÷ 4', '4', '1 ÷ 16'], 0, 'Lengths are multiplied by k.'),
+    Q('If a figure is dilated with k = 2, the ratio between the areas of the image and the figure is:', ['4 ÷ 1', '2 ÷ 1', '1 ÷ 4'], 0, 'The area ratio is k^2.'),
+    TF('A dilation changes the size of a figure and keeps its shape.', true, 'That is the definition of dilation.'),
+    TF('The centre of dilation is the only point that does not move.', true, 'Its distance from itself is zero.'),
+    TF('A dilation with scale factor 1 leaves the figure unchanged.', true, 'All lengths are multiplied by 1.'),
+    TF('A dilation changes the angles of a figure.', false, 'Angles are preserved.'),
+    TF('The image of a segment under a dilation is parallel to the original segment.', true, 'The direction is preserved.'),
+    TF('The ratio between the areas of a figure and its image under a dilation is k^2.', true, 'Areas scale by the square of the scale factor.'),
+    TF('The ratio between the perimeters of a figure and its image under a dilation is k.', true, 'Perimeters are lengths.'),
+    TF('A scale factor between 0 and 1 gives an enlargement.', false, 'It gives a reduction.'),
+    TF('The image of a figure under a dilation is similar to the original figure.', true, 'With similarity ratio k.'),
+    TF('Dilation is used in enlarging photographs and in scale models.', true, 'These are practical uses of dilation.')
+  ];
+}
+function mathU3L3ExamExtra(u) {
+  return [
+    Q('A dilation with scale factor 5 multiplies the area by:', ['25', '5', '10'], 0, 'The area ratio is k^2.'),
+    Q('If the scale factor is 1 ÷ 5, the image is:', ['a reduction', 'an enlargement', 'the same size'], 0, '0 < k < 1 gives a reduction.'),
+    Q('If OA = 8 cm and the scale factor is 3, then OA′ equals:', ['24 cm', '11 cm', '2.7 cm'], 0, 'OA′ = k × OA.'),
+    Q('A dilation with scale factor 3 multiplies the perimeter by:', ['3', '9', '6'], 0, 'The perimeter ratio is k.'),
+    Q('A figure of area 7 cm^2 is dilated with k = 2. The area of the image is:', ['28 cm^2', '14 cm^2', '49 cm^2'], 0, 'The area is multiplied by 4.'),
+    Q('The image of a straight line under a dilation is:', ['a parallel line', 'a perpendicular line', 'a circle'], 0, 'Direction is preserved.'),
+    Q('If the ratio between the areas of a figure and its image is 16, the scale factor is:', ['4', '8', '16'], 0, 'Take the positive square root.'),
+    Q('A model is built at 1 : 25. The scale factor is:', ['1 ÷ 25', '25', '1 ÷ 625'], 0, 'The model is a reduction.'),
+    Q('Under a dilation with k = 2, a segment of length 4.5 cm maps to:', ['9 cm', '6.5 cm', '2.25 cm'], 0, 'Multiply by 2.'),
+    Q('A dilation with k = 1 ÷ 2 followed by k = 4 gives a total scale factor of:', ['2', '5', '8'], 0, 'The scale factors multiply: 1 ÷ 2 × 4 = 2.'),
+    TF('A dilation preserves the shape of a figure.', true, 'Only the size changes.'),
+    TF('Under a dilation the image of a triangle is similar to the original.', true, 'With similarity ratio k.')
+  ];
+}
+function mathU3L4Extra(u) {
+  return [
+    Q('In a right triangle, sin θ equals:', ['the opposite side ÷ the hypotenuse', 'the adjacent side ÷ the hypotenuse', 'the opposite side ÷ the adjacent side'], 0, 'That is the definition of the sine.'),
+    Q('In a right triangle, cos θ equals:', ['the adjacent side ÷ the hypotenuse', 'the opposite side ÷ the hypotenuse', 'the hypotenuse ÷ the adjacent side'], 0, 'That is the definition of the cosine.'),
+    Q('In a right triangle, tan θ equals:', ['the opposite side ÷ the adjacent side', 'the adjacent side ÷ the hypotenuse', 'the hypotenuse ÷ the opposite side'], 0, 'That is the definition of the tangent.'),
+    Q('csc θ equals:', ['1 ÷ sin θ', '1 ÷ cos θ', '1 ÷ tan θ'], 0, 'The cosecant is the reciprocal of the sine.'),
+    Q('sec θ equals:', ['1 ÷ cos θ', '1 ÷ sin θ', '1 ÷ tan θ'], 0, 'The secant is the reciprocal of the cosine.'),
+    Q('cot θ equals:', ['1 ÷ tan θ', '1 ÷ sin θ', '1 ÷ cos θ'], 0, 'The cotangent is the reciprocal of the tangent.'),
+    Q('If sin θ = 3 ÷ 5 then cos θ equals:', ['4 ÷ 5', '5 ÷ 3', '3 ÷ 4'], 0, 'The 3-4-5 triangle gives the adjacent side 4.'),
+    Q('If sin θ = 5 ÷ 13 then cos θ equals:', ['12 ÷ 13', '13 ÷ 12', '5 ÷ 12'], 0, 'The 5-12-13 triangle gives the adjacent side 12.'),
+    Q('If sin θ = 8 ÷ 17 then cos θ equals:', ['15 ÷ 17', '17 ÷ 15', '8 ÷ 15'], 0, 'The 8-15-17 triangle gives the adjacent side 15.'),
+    Q('If cos θ = 3 ÷ 5 then sin θ equals:', ['4 ÷ 5', '5 ÷ 3', '3 ÷ 4'], 0, 'The opposite side is 4 in the 3-4-5 triangle.'),
+    Q('If tan θ = 3 ÷ 4 then sin θ equals:', ['3 ÷ 5', '4 ÷ 5', '4 ÷ 3'], 0, 'The opposite side is 3 and the hypotenuse is 5.'),
+    Q('For an acute angle θ, cos (90° − θ) equals:', ['sin θ', 'cos θ', 'tan θ'], 0, 'Complementary angles swap sine and cosine.'),
+    Q('For an acute angle θ, sin (90° − θ) equals:', ['cos θ', 'sin θ', 'cot θ'], 0, 'Complementary angles swap sine and cosine.'),
+    Q('tan θ equals:', ['sin θ ÷ cos θ', 'cos θ ÷ sin θ', 'sin θ × cos θ'], 0, 'The tangent is the sine divided by the cosine.'),
+    Q('In a right triangle the hypotenuse is 13 cm and one leg is 5 cm. The other leg is:', ['12 cm', '8 cm', '18 cm'], 0, '13^2 − 5^2 = 144, so the leg is 12.'),
+    Q('In a right triangle the legs are 6 cm and 8 cm. The sine of the angle opposite the 6 cm side is:', ['3 ÷ 5', '4 ÷ 5', '3 ÷ 4'], 0, 'The hypotenuse is 10, so sin = 6 ÷ 10.'),
+    Q('In a right triangle the legs are 6 cm and 8 cm. The tangent of the angle opposite the 8 cm side is:', ['4 ÷ 3', '3 ÷ 4', '4 ÷ 5'], 0, 'tan = 8 ÷ 6 = 4 ÷ 3.'),
+    Q('The trigonometric ratios of an acute angle depend on:', ['the measure of the angle only', 'the size of the triangle', 'the lengths of the sides only'], 0, 'Similar right triangles have equal ratios.'),
+    Q('Two right triangles with the same acute angle are:', ['similar', 'congruent', 'equal in area'], 0, 'They have equal corresponding angles.'),
+    Q('cot θ equals:', ['the adjacent side ÷ the opposite side', 'the opposite side ÷ the adjacent side', 'the hypotenuse ÷ the opposite side'], 0, 'It is the reciprocal of the tangent.'),
+    Q('If cos θ = 5 ÷ 13 then tan θ equals:', ['5 ÷ 12', '12 ÷ 5', '12 ÷ 13'], 0, 'The opposite side is 12, so tan = 12 ÷ 5 and cot = 5 ÷ 12.'),
+    Q('If sin θ = 0.6 then cos θ equals:', ['0.8', '0.4', '1.2'], 0, 'The triangle is 3-4-5 scaled, so cos θ = 0.8.'),
+    Q('If cos θ = 0.8 then tan θ equals:', ['0.75', '1.25', '0.6'], 0, 'The opposite side is 0.6 and the adjacent is 0.8.'),
+    Q('The hypotenuse of a right triangle is:', ['the longest side', 'the shortest side', 'always 5 cm'], 0, 'It faces the right angle, the largest angle.'),
+    Q('The side facing the right angle is called:', ['the hypotenuse', 'the opposite side', 'the adjacent side'], 0, 'That is the definition of the hypotenuse.'),
+    Q('The sine of an acute angle is always:', ['less than 1', 'greater than 1', 'equal to 1'], 0, 'The opposite side is shorter than the hypotenuse.'),
+    Q('In a right triangle with an acute angle of 45°, the two legs are:', ['equal', 'in the ratio 1 ÷ 2', 'in the ratio 2 ÷ 1'], 0, 'The triangle is isosceles.'),
+    Q('If tan θ = 1 for an acute angle then θ equals:', ['45°', '30°', '60°'], 0, 'The legs are equal, so the angle is 45°.'),
+    Q('If sin θ = 1 ÷ 2 for an acute angle then θ equals:', ['30°', '45°', '60°'], 0, 'The sine of 30° is 1 ÷ 2.'),
+    Q('If cos θ = 1 ÷ 2 for an acute angle then θ equals:', ['60°', '30°', '45°'], 0, 'The cosine of 60° is 1 ÷ 2.'),
+    TF('sin θ = the opposite side ÷ the hypotenuse.', true, 'That is the definition of the sine.'),
+    TF('tan θ = the adjacent side ÷ the opposite side.', false, 'The tangent is opposite ÷ adjacent.'),
+    TF('csc θ = 1 ÷ sin θ.', true, 'The cosecant is the reciprocal of the sine.'),
+    TF('The trigonometric ratios of an angle depend on the size of the triangle.', false, 'They depend only on the angle.'),
+    TF('sin θ = cos (90° − θ) for an acute angle θ.', true, 'Complementary angles swap sine and cosine.'),
+    TF('cos θ = sin (90° − θ) for an acute angle θ.', true, 'Complementary angles swap sine and cosine.'),
+    TF('tan θ = sin θ ÷ cos θ.', true, 'This follows from the definitions.'),
+    TF('If sin θ = 3 ÷ 5 then cos θ = 4 ÷ 5.', true, 'From the 3-4-5 triangle.'),
+    TF('The hypotenuse is the side facing the right angle.', true, 'That is its definition.'),
+    TF('The sine of an acute angle can equal 1.5.', false, 'The sine of an acute angle is less than 1.')
+  ];
+}
+function mathU3L4ExamExtra(u) {
+  return [
+    Q('In a right triangle, sin θ equals:', ['the opposite side ÷ the hypotenuse', 'the adjacent side ÷ the hypotenuse', 'the hypotenuse ÷ the adjacent side'], 0, 'Definition of the sine.'),
+    Q('If sin θ = 12 ÷ 13 then cos θ equals:', ['5 ÷ 13', '13 ÷ 5', '12 ÷ 5'], 0, 'The 5-12-13 triangle gives the adjacent side 5.'),
+    Q('If cos θ = 8 ÷ 17 then sin θ equals:', ['15 ÷ 17', '17 ÷ 15', '8 ÷ 15'], 0, 'The opposite side is 15.'),
+    Q('For an acute angle θ, sin (90° − θ) equals:', ['cos θ', 'sin θ', 'tan θ'], 0, 'Complementary angles swap sine and cosine.'),
+    Q('In a right triangle the hypotenuse is 10 cm and one leg is 6 cm. The other leg is:', ['8 cm', '4 cm', '16 cm'], 0, '100 − 36 = 64, so the leg is 8.'),
+    Q('If tan θ = 4 ÷ 3 then sin θ equals:', ['4 ÷ 5', '3 ÷ 5', '3 ÷ 4'], 0, 'The hypotenuse is 5, so sin = 4 ÷ 5.'),
+    Q('sec θ equals:', ['1 ÷ cos θ', '1 ÷ sin θ', '1 ÷ tan θ'], 0, 'The secant is the reciprocal of the cosine.'),
+    Q('If sin θ = 0.8 then cos θ equals:', ['0.6', '0.2', '1.25'], 0, 'The triangle is 3-4-5 scaled, so cos θ = 0.6.'),
+    Q('The tangent of an acute angle equals:', ['the sine divided by the cosine', 'the cosine divided by the sine', 'the sine times the cosine'], 0, 'tan θ = sin θ ÷ cos θ.'),
+    Q('In a right triangle with legs 5 cm and 12 cm, the sine of the angle opposite the 5 cm side is:', ['5 ÷ 13', '12 ÷ 13', '5 ÷ 12'], 0, 'The hypotenuse is 13.'),
+    TF('cos θ = the adjacent side ÷ the hypotenuse.', true, 'Definition of the cosine.'),
+    TF('The trigonometric ratios of an acute angle do not depend on the size of the triangle.', true, 'They depend only on the angle.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 3 - Lessons 5-7 extra banks (Ministry book) ===== */
+function mathU3L5Extra(u) {
+  return [
+    Q('The value of sin 30° is:', ['1 ÷ 2', '√3 ÷ 2', '1 ÷ √2'], 0, 'From half an equilateral triangle of side 2.'),
+    Q('The value of cos 30° is:', ['√3 ÷ 2', '1 ÷ 2', '√2 ÷ 2'], 0, 'The adjacent side is √3 and the hypotenuse is 2.'),
+    Q('The value of tan 30° is:', ['1 ÷ √3', '√3', '1'], 0, 'The opposite side is 1 and the adjacent side is √3.'),
+    Q('The value of sin 45° is:', ['1 ÷ √2', '1 ÷ 2', '√3 ÷ 2'], 0, 'From a right isosceles triangle with legs 1.'),
+    Q('The value of cos 45° is:', ['1 ÷ √2', '√3 ÷ 2', '1 ÷ 2'], 0, 'The legs are equal, so the sine and cosine are equal.'),
+    Q('The value of tan 45° is:', ['1', '1 ÷ √3', '√3'], 0, 'The two legs are equal.'),
+    Q('The value of sin 60° is:', ['√3 ÷ 2', '1 ÷ 2', '1 ÷ √3'], 0, 'The opposite side is √3 and the hypotenuse is 2.'),
+    Q('The value of cos 60° is:', ['1 ÷ 2', '√3 ÷ 2', '1'], 0, 'The adjacent side is 1 and the hypotenuse is 2.'),
+    Q('The value of tan 60° is:', ['√3', '1 ÷ √3', '1'], 0, 'The opposite side is √3 and the adjacent side is 1.'),
+    Q('The value of sin 30° + cos 60° is:', ['1', '1 ÷ 2', '√3 ÷ 2'], 0, '1 ÷ 2 + 1 ÷ 2 = 1.'),
+    Q('The value of sin 30° × cos 60° + tan 45° is:', ['5 ÷ 4', '3 ÷ 4', '1'], 0, '1 ÷ 4 + 1 = 5 ÷ 4.'),
+    Q('The value of 2 sin 30° is:', ['1', '1 ÷ 2', '2'], 0, '2 × 1 ÷ 2 = 1.'),
+    Q('The value of cos 30° × tan 30° is:', ['1 ÷ 2', '√3 ÷ 2', '1 ÷ √3'], 0, 'It equals sin 30°.'),
+    Q('The value of sin 45° × cos 45° is:', ['1 ÷ 2', '1 ÷ √2', '1'], 0, '1 ÷ √2 × 1 ÷ √2 = 1 ÷ 2.'),
+    Q('The value of tan 30° × tan 60° is:', ['1', '√3', '1 ÷ 3'], 0, '1 ÷ √3 × √3 = 1.'),
+    Q('The value of sin^2 30° + cos^2 30° is:', ['1', '1 ÷ 2', '3 ÷ 4'], 0, 'The sum of the squares is always 1.'),
+    Q('The value of sin 60° ÷ cos 60° is:', ['√3', '1 ÷ √3', '1'], 0, 'It equals tan 60°.'),
+    Q('The value of 2 sin 30° cos 30° is:', ['√3 ÷ 2', '1 ÷ 2', '1'], 0, 'It equals sin 60°.'),
+    Q('The value of cos^2 45° is:', ['1 ÷ 2', '1', '1 ÷ 4'], 0, '(1 ÷ √2)^2 = 1 ÷ 2.'),
+    Q('A ladder 10 m long makes an angle of 30° with the ground. The height it reaches on the wall is:', ['5 m', '8.7 m', '10 m'], 0, 'The height is 10 sin 30° = 5 m.'),
+    Q('A ladder 8 m long makes an angle of 60° with the ground. The height it reaches is:', ['4√3 m', '4 m', '8√3 m'], 0, 'The height is 8 × √3 ÷ 2 = 4√3 m.'),
+    Q('A ladder 6 m long makes an angle of 45° with the ground. The height it reaches is:', ['3√2 m', '3 m', '6√2 m'], 0, 'The height is 6 × 1 ÷ √2 = 3√2 m.'),
+    Q('A tower is seen from a point 10 m from its base with an angle of elevation of 30°. Its height is:', ['10 ÷ √3 m', '10√3 m', '10 m'], 0, 'The height is 10 tan 30° = 10 ÷ √3.'),
+    Q('The value of 1 − cos 60° is:', ['1 ÷ 2', '1 ÷ 4', '3 ÷ 4'], 0, '1 − 1 ÷ 2 = 1 ÷ 2.'),
+    Q('The value of sin 45° + cos 45° is:', ['√2', '1', '2√2'], 0, '2 × 1 ÷ √2 = √2.'),
+    Q('The value of tan 60° × cos 60° is:', ['√3 ÷ 2', '√3', '1 ÷ 2'], 0, 'It equals sin 60°.'),
+    Q('The value of 4 sin 30° is:', ['2', '1', '4'], 0, '4 × 1 ÷ 2 = 2.'),
+    Q('The value of sin 30° ÷ cos 30° is:', ['1 ÷ √3', '√3', '1 ÷ 2'], 0, 'It equals tan 30°.'),
+    Q('The angle whose sine is 1 ÷ 2 is:', ['30°', '45°', '60°'], 0, 'sin 30° = 1 ÷ 2.'),
+    Q('The angle whose tangent is 1 is:', ['45°', '30°', '60°'], 0, 'tan 45° = 1.'),
+    TF('sin 30° = 1 ÷ 2.', true, 'From half an equilateral triangle of side 2.'),
+    TF('cos 30° = 1 ÷ 2.', false, 'cos 30° = √3 ÷ 2.'),
+    TF('tan 45° = 1.', true, 'The legs of the right isosceles triangle are equal.'),
+    TF('sin 60° = cos 30°.', true, 'The two angles are complementary.'),
+    TF('tan 30° = √3.', false, 'tan 30° = 1 ÷ √3.'),
+    TF('sin 45° = 1 ÷ √2.', true, 'From the right isosceles triangle.'),
+    TF('cos 60° = sin 30°.', true, 'The two angles are complementary.'),
+    TF('tan 60° = 1 ÷ √3.', false, 'tan 60° = √3.'),
+    TF('sin^2 45° + cos^2 45° = 1.', true, 'The sum of the squares of the sine and cosine is 1.'),
+    TF('The angles 30° and 60° are complementary.', true, 'Their sum is 90°.')
+  ];
+}
+function mathU3L5ExamExtra(u) {
+  return [
+    Q('The value of cos 60° is:', ['1 ÷ 2', '√3 ÷ 2', '1'], 0, 'From half an equilateral triangle of side 2.'),
+    Q('The value of tan 45° is:', ['1', '1 ÷ √3', '√3'], 0, 'The legs are equal.'),
+    Q('The value of sin 60° is:', ['√3 ÷ 2', '1 ÷ 2', '√3'], 0, 'The opposite side is √3 and the hypotenuse is 2.'),
+    Q('The value of 2 cos 30° is:', ['√3', '1', '2√3'], 0, '2 × √3 ÷ 2 = √3.'),
+    Q('The value of sin 30° + tan 45° is:', ['3 ÷ 2', '1 ÷ 2', '2'], 0, '1 ÷ 2 + 1 = 3 ÷ 2.'),
+    Q('The value of cos 45° × sin 45° is:', ['1 ÷ 2', '1', '1 ÷ √2'], 0, '1 ÷ √2 × 1 ÷ √2 = 1 ÷ 2.'),
+    Q('A ladder 12 m long makes an angle of 30° with the ground. The height it reaches is:', ['6 m', '6√3 m', '12 m'], 0, '12 sin 30° = 6 m.'),
+    Q('The value of tan 60° ÷ tan 30° is:', ['3', '1', '√3'], 0, '√3 ÷ (1 ÷ √3) = 3.'),
+    Q('The angle whose cosine is 1 ÷ 2 is:', ['60°', '30°', '45°'], 0, 'cos 60° = 1 ÷ 2.'),
+    Q('The value of sin^2 60° + cos^2 60° is:', ['1', '3 ÷ 4', '1 ÷ 4'], 0, 'The sum of the squares is 1.'),
+    TF('sin 30° = cos 60°.', true, 'The angles are complementary.'),
+    TF('cos 45° = 1 ÷ √2.', true, 'From the right isosceles triangle.')
+  ];
+}
+function mathU3L6Extra(u) {
+  return [
+    Q('The slope of the line through (1, 2) and (3, 6) is:', ['2', '4', '1 ÷ 2'], 0, '(6 − 2) ÷ (3 − 1) = 4 ÷ 2 = 2.'),
+    Q('The slope of the line through (2, 1) and (5, 7) is:', ['2', '3', '1 ÷ 2'], 0, '(7 − 1) ÷ (5 − 2) = 6 ÷ 3 = 2.'),
+    Q('The slope of the line through (0, 0) and (4, 2) is:', ['1 ÷ 2', '2', '4'], 0, '2 ÷ 4 = 1 ÷ 2.'),
+    Q('The slope of the line through (1, 3) and (4, 3) is:', ['0', 'undefined', '1'], 0, 'The y-coordinates are equal, so the line is horizontal.'),
+    Q('The slope of the line through (2, 1) and (2, 5) is:', ['undefined', '0', '4'], 0, 'The x-coordinates are equal, so the line is vertical.'),
+    Q('A line perpendicular to a line of slope 3 has slope:', ['−1 ÷ 3', '3', '1 ÷ 3'], 0, 'The slopes multiply to −1.'),
+    Q('A line perpendicular to a line of slope −2 has slope:', ['1 ÷ 2', '−2', '2'], 0, 'The product must be −1.'),
+    Q('A line perpendicular to a line of slope 1 ÷ 4 has slope:', ['−4', '1 ÷ 4', '4'], 0, 'The negative reciprocal of 1 ÷ 4 is −4.'),
+    Q('A line parallel to a line of slope 5 has slope:', ['5', '−5', '1 ÷ 5'], 0, 'Parallel lines have equal slopes.'),
+    Q('A line parallel to a line of slope −3 ÷ 2 has slope:', ['−3 ÷ 2', '3 ÷ 2', '2 ÷ 3'], 0, 'Parallel lines have equal slopes.'),
+    Q('Two lines are perpendicular when:', ['the product of their slopes is −1', 'their slopes are equal', 'the sum of their slopes is zero'], 0, 'That is the condition for perpendicularity.'),
+    Q('Two lines are parallel when:', ['their slopes are equal', 'their slopes multiply to −1', 'both slopes are zero'], 0, 'Equal slopes mean parallel lines.'),
+    Q('The slope of a horizontal line is:', ['0', 'undefined', '1'], 0, 'It does not rise.'),
+    Q('The slope of a vertical line is:', ['undefined', '0', '1'], 0, 'The change in x is zero.'),
+    Q('The lines y = 2x + 1 and y = 2x − 3 are:', ['parallel', 'perpendicular', 'neither'], 0, 'Their slopes are both 2.'),
+    Q('The lines y = 3x + 1 and y = −1 ÷ 3 x + 2 are:', ['perpendicular', 'parallel', 'neither'], 0, 'The product of the slopes is −1.'),
+    Q('The lines y = 2x + 1 and y = −2x + 1 are:', ['neither parallel nor perpendicular', 'parallel', 'perpendicular'], 0, 'The slopes are neither equal nor a negative reciprocal pair.'),
+    Q('The slope of the line through (−1, 2) and (1, 6) is:', ['2', '4', '−2'], 0, '(6 − 2) ÷ (1 + 1) = 2.'),
+    Q('The slope of the line through (3, −1) and (6, 5) is:', ['2', '1 ÷ 2', '−2'], 0, '(5 + 1) ÷ (6 − 3) = 2.'),
+    Q('The slope of the line through (1, 1) and (2, 4) is:', ['3', '2', '1 ÷ 3'], 0, '(4 − 1) ÷ (2 − 1) = 3.'),
+    Q('The slope of the line through (0, 5) and (5, 0) is:', ['−1', '1', '0'], 0, '(0 − 5) ÷ (5 − 0) = −1.'),
+    Q('A line perpendicular to a horizontal line is:', ['a vertical line', 'another horizontal line', 'a line of slope 1'], 0, 'The vertical line is perpendicular to the horizontal one.'),
+    Q('A line perpendicular to a line of slope −1 ÷ 2 has slope:', ['2', '−2', '1 ÷ 2'], 0, 'The negative reciprocal of −1 ÷ 2 is 2.'),
+    Q('If one of two perpendicular lines has slope 2 ÷ 3, the other has slope:', ['−3 ÷ 2', '3 ÷ 2', '−2 ÷ 3'], 0, 'The negative reciprocal.'),
+    Q('The slope of the line x = 4 is:', ['undefined', '0', '4'], 0, 'It is a vertical line.'),
+    Q('The slope of the line y = 5 is:', ['0', 'undefined', '5'], 0, 'It is a horizontal line.'),
+    Q('The lines y = 4x − 1 and y = 4x + 7 are:', ['parallel', 'perpendicular', 'neither'], 0, 'The slopes are equal.'),
+    Q('A line perpendicular to y = 5x − 2 has slope:', ['−1 ÷ 5', '5', '1 ÷ 5'], 0, 'The negative reciprocal of 5.'),
+    Q('A line parallel to y = −3x + 4 has slope:', ['−3', '3', '1 ÷ 3'], 0, 'Parallel lines have equal slopes.'),
+    Q('The slope of the line through (2, 3) and (2, 9) is:', ['undefined', '3', '0'], 0, 'It is a vertical line.'),
+    TF('The slope of the line through (x1, y1) and (x2, y2) is (y2 − y1) ÷ (x2 − x1).', true, 'That is the definition of the slope.'),
+    TF('The slope of a horizontal line is undefined.', false, 'The slope of a horizontal line is zero.'),
+    TF('Parallel lines have equal slopes.', true, 'That is the condition for parallelism.'),
+    TF('Two lines are perpendicular when the product of their slopes is −1.', true, 'Each slope is the negative reciprocal of the other.'),
+    TF('A line perpendicular to a line of slope 4 has slope 1 ÷ 4.', false, 'It has slope −1 ÷ 4.'),
+    TF('Two vertical lines are parallel to each other.', true, 'They never meet.'),
+    TF('A horizontal line is perpendicular to a vertical line.', true, 'Their slopes are 0 and undefined.'),
+    TF('Lines of slopes 2 and −2 are perpendicular.', false, 'The product is −4, not −1.'),
+    TF('The slope of a vertical line is undefined.', true, 'The change in x is zero.'),
+    TF('Parallel lines never meet.', true, 'They rise and fall at the same rate.')
+  ];
+}
+function mathU3L6ExamExtra(u) {
+  return [
+    Q('The slope of the line through (2, 4) and (6, 12) is:', ['2', '4', '1 ÷ 2'], 0, '(12 − 4) ÷ (6 − 2) = 2.'),
+    Q('A line perpendicular to a line of slope 6 has slope:', ['−1 ÷ 6', '6', '1 ÷ 6'], 0, 'The negative reciprocal.'),
+    Q('The lines y = 5x + 2 and y = 5x − 7 are:', ['parallel', 'perpendicular', 'neither'], 0, 'Equal slopes.'),
+    Q('The slope of the line through (3, 2) and (7, 2) is:', ['0', 'undefined', '4'], 0, 'A horizontal line has slope zero.'),
+    Q('The lines y = −2x + 1 and y = 1 ÷ 2 x − 3 are:', ['perpendicular', 'parallel', 'neither'], 0, 'The product of the slopes is −1.'),
+    Q('A line parallel to a line of slope −1 ÷ 3 has slope:', ['−1 ÷ 3', '3', '1 ÷ 3'], 0, 'Equal slopes.'),
+    Q('The slope of the line through (1, 5) and (4, −1) is:', ['−2', '2', '1 ÷ 2'], 0, '(−1 − 5) ÷ (4 − 1) = −2.'),
+    Q('The slope of the line x = 7 is:', ['undefined', '0', '7'], 0, 'It is a vertical line.'),
+    Q('A line perpendicular to a line of slope −3 ÷ 4 has slope:', ['4 ÷ 3', '−4 ÷ 3', '3 ÷ 4'], 0, 'The negative reciprocal of −3 ÷ 4 is 4 ÷ 3.'),
+    Q('Two lines with equal slopes are:', ['parallel', 'perpendicular', 'the same line always'], 0, 'Equal slopes mean parallel lines.'),
+    TF('The product of the slopes of two perpendicular lines is −1.', true, 'That is the perpendicularity condition.'),
+    TF('A horizontal line has slope zero.', true, 'It does not rise as x changes.')
+  ];
+}
+function mathU3L7Extra(u) {
+  return [
+    Q('The equation of the line with slope 3 and y-intercept −2 is:', ['y = 3x − 2', 'y = −2x + 3', 'y = 3x + 2'], 0, 'Substitute m and c in y = mx + c.'),
+    Q('The equation of the line of slope 2 passing through (1, 3) is:', ['y = 2x + 1', 'y = 2x + 3', 'y = 3x + 2'], 0, 'y − 3 = 2(x − 1) gives y = 2x + 1.'),
+    Q('The equation of the line passing through (1, 2) and (3, 6) is:', ['y = 2x', 'y = 2x + 1', 'y = 3x − 1'], 0, 'The slope is 2 and the line passes through the origin.'),
+    Q('The line y = 2x + 5 cuts the y-axis at the point:', ['(0, 5)', '(5, 0)', '(0, 2)'], 0, 'The y-intercept is the constant c.'),
+    Q('A vertical line passing through x = 4 has the equation:', ['x = 4', 'y = 4', 'y = 4x'], 0, 'All its points have x = 4.'),
+    Q('The x-intercept of the line y = 3x − 6 is:', ['2', '−6', '6'], 0, 'Put y = 0: 3x = 6, so x = 2.'),
+    Q('The y-intercept of the line y = −2x + 4 is:', ['4', '−2', '−4'], 0, 'Put x = 0: y = 4.'),
+    Q('The equation of the line of slope 1 passing through (2, 5) is:', ['y = x + 3', 'y = x + 5', 'y = 2x + 1'], 0, 'y − 5 = 1(x − 2) gives y = x + 3.'),
+    Q('The equation of the line of slope −1 passing through (1, 4) is:', ['y = −x + 5', 'y = −x + 4', 'y = x + 5'], 0, 'y − 4 = −(x − 1) gives y = −x + 5.'),
+    Q('The equation of the line of slope 1 ÷ 2 and y-intercept 3 is:', ['y = x ÷ 2 + 3', 'y = 2x + 3', 'y = x ÷ 3 + 2'], 0, 'Substitute m = 1 ÷ 2 and c = 3.'),
+    Q('The equation of the line passing through the origin and (2, 6) is:', ['y = 3x', 'y = 6x', 'y = 2x'], 0, 'The slope is 3 and c = 0.'),
+    Q('The equation of the line passing through (2, 3) and (4, 7) is:', ['y = 2x − 1', 'y = 2x + 1', 'y = 4x − 5'], 0, 'The slope is 2 and y − 3 = 2(x − 2).'),
+    Q('The equation of the line passing through (1, 1) and (3, 5) is:', ['y = 2x − 1', 'y = 2x + 1', 'y = x + 2'], 0, 'The slope is 2 and y − 1 = 2(x − 1).'),
+    Q('The general form of the equation of a straight line is:', ['ax + by + c = 0', 'y = mx + c only', 'x = a only'], 0, 'This is the general form.'),
+    Q('The line y = 5 is:', ['horizontal', 'vertical', 'of slope 1'], 0, 'A horizontal line has the equation y = c.'),
+    Q('The x-intercept of the line y = 2x − 8 is:', ['4', '−8', '8'], 0, 'Put y = 0: 2x = 8.'),
+    Q('The slope of the line y = −3x + 2 is:', ['−3', '2', '3'], 0, 'The coefficient of x is the slope.'),
+    Q('The y-intercept of the line y = x ÷ 2 − 1 is:', ['−1', '1 ÷ 2', '1'], 0, 'The constant term is the y-intercept.'),
+    Q('The equation of the line passing through (3, 0) and (0, 3) is:', ['y = −x + 3', 'y = x + 3', 'y = 3x'], 0, 'The slope is −1 and c = 3.'),
+    Q('The equation of the line of slope 4 passing through the origin is:', ['y = 4x', 'y = 4', 'y = x + 4'], 0, 'The line passes through (0, 0), so c = 0.'),
+    Q('The equation of the line parallel to y = 2x + 1 passing through (0, 3) is:', ['y = 2x + 3', 'y = −x ÷ 2 + 3', 'y = 2x + 1'], 0, 'Parallel lines have the same slope.'),
+    Q('The equation of the line perpendicular to y = 2x + 1 passing through (0, 3) is:', ['y = −x ÷ 2 + 3', 'y = 2x + 3', 'y = x ÷ 2 + 3'], 0, 'The slope is the negative reciprocal of 2.'),
+    Q('The line x = −2 is:', ['vertical', 'horizontal', 'of slope zero'], 0, 'A vertical line has the equation x = a.'),
+    Q('The y-intercept of the line y = 7x is:', ['0', '7', '−7'], 0, 'Put x = 0: y = 0.'),
+    Q('The equation of the line of slope 3 passing through (−1, 2) is:', ['y = 3x + 5', 'y = 3x − 1', 'y = 3x + 2'], 0, 'y − 2 = 3(x + 1) gives y = 3x + 5.'),
+    Q('The equation of the line of slope −2 passing through (2, −1) is:', ['y = −2x + 3', 'y = −2x − 3', 'y = 2x − 5'], 0, 'y + 1 = −2(x − 2) gives y = −2x + 3.'),
+    Q('The x-intercept of the line y = −x + 5 is:', ['5', '−5', '0'], 0, 'Put y = 0: x = 5.'),
+    Q('The equation of the line passing through (4, 0) and (0, −2) is:', ['y = x ÷ 2 − 2', 'y = 2x − 2', 'y = −x ÷ 2 − 2'], 0, 'The slope is 1 ÷ 2 and c = −2.'),
+    Q('A line parallel to y = 3x + 1 passing through the origin has the equation:', ['y = 3x', 'y = 3x + 1', 'y = x ÷ 3'], 0, 'The same slope with c = 0.'),
+    Q('The equation of the line of slope −2 with y-intercept 4 is:', ['y = −2x + 4', 'y = 4x − 2', 'y = 2x + 4'], 0, 'Substitute m and c in y = mx + c.'),
+    TF('In the equation y = mx + c the letter m represents the slope.', true, 'The coefficient of x is the slope.'),
+    TF('In the equation y = 2x + 5 the y-intercept is 2.', false, 'The y-intercept is 5.'),
+    TF('A vertical line has an equation in the form x = a.', true, 'All its points have the same x-coordinate.'),
+    TF('A horizontal line has an equation in the form y = c.', true, 'All its points have the same y-coordinate.'),
+    TF('Two points on a line are enough to find its equation.', true, 'Find the slope then use one point.'),
+    TF('The x-intercept is found by putting x = 0 in the equation.', false, 'It is found by putting y = 0.'),
+    TF('y − y1 = m(x − x1) is used when the slope and one point are known.', true, 'This is the point-slope form.'),
+    TF('The general form of the equation of a straight line is ax + by + c = 0.', true, 'With a and b not both zero.'),
+    TF('The slope of the line y = 4 is undefined.', false, 'Its slope is zero because it is horizontal.'),
+    TF('The line y = 3x − 6 cuts the x-axis at x = 2.', true, 'Put y = 0 to get x = 2.')
+  ];
+}
+function mathU3L7ExamExtra(u) {
+  return [
+    Q('The equation of the line of slope 5 and y-intercept −1 is:', ['y = 5x − 1', 'y = −x + 5', 'y = 5x + 1'], 0, 'Substitute in y = mx + c.'),
+    Q('The equation of the line of slope 3 passing through (2, 4) is:', ['y = 3x − 2', 'y = 3x + 2', 'y = 2x + 3'], 0, 'y − 4 = 3(x − 2) gives y = 3x − 2.'),
+    Q('The line y = 4x − 8 cuts the x-axis at:', ['2', '−8', '8'], 0, 'Put y = 0: 4x = 8.'),
+    Q('The equation of the line passing through (0, 0) and (3, 9) is:', ['y = 3x', 'y = 9x', 'y = x + 6'], 0, 'The slope is 3 and c = 0.'),
+    Q('A horizontal line passing through (2, 7) has the equation:', ['y = 7', 'x = 2', 'y = 2x + 7'], 0, 'All its points have y = 7.'),
+    Q('The equation of the line perpendicular to y = 3x + 1 passing through (0, 2) is:', ['y = −x ÷ 3 + 2', 'y = 3x + 2', 'y = x ÷ 3 + 2'], 0, 'The slope is −1 ÷ 3.'),
+    Q('The y-intercept of the line 2y = 4x + 6 is:', ['3', '6', '2'], 0, 'Divide by 2: y = 2x + 3.'),
+    Q('The equation of the line passing through (1, 4) and (3, 8) is:', ['y = 2x + 2', 'y = 2x + 4', 'y = 4x'], 0, 'The slope is 2 and y − 4 = 2(x − 1).'),
+    Q('The x-intercept of the line y = −2x + 10 is:', ['5', '10', '−5'], 0, 'Put y = 0: x = 5.'),
+    Q('A line parallel to y = −4x + 1 passing through (0, 5) has the equation:', ['y = −4x + 5', 'y = 4x + 5', 'y = −x ÷ 4 + 5'], 0, 'The same slope with c = 5.'),
+    TF('The slope of the line y = mx + c is m.', true, 'The coefficient of x is the slope.'),
+    TF('Two points on a straight line determine its equation.', true, 'The slope and one point are enough.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 3 - review bank, unit exam, deep wrapper ===== */
+function mathU3Mixed(u) {
+  return [
+    Q('Two similar polygons have similarity ratio 3 and the smaller area is 12 cm^2. The larger area is:', ['108 cm^2', '36 cm^2', '48 cm^2'], 0, 'The area ratio is 9, so 12 × 9 = 108.'),
+    Q('Two similar triangles have corresponding sides in the ratio 3 ÷ 7. The ratio between their areas is:', ['9 ÷ 49', '3 ÷ 7', '9 ÷ 21'], 0, 'The area ratio is the square of the side ratio.'),
+    Q('A pole 1.2 m high casts a shadow 1.8 m long while a minaret casts a shadow 18 m long. The height of the minaret is:', ['12 m', '10 m', '27 m'], 0, 'The height is 1.2 × 18 ÷ 1.8 = 12 m.'),
+    Q('A dilation with scale factor 1 ÷ 3 multiplies the area by:', ['1 ÷ 9', '1 ÷ 3', '1 ÷ 6'], 0, 'The area ratio is k^2.'),
+    Q('If cos θ = 12 ÷ 13 then sin θ equals:', ['5 ÷ 13', '13 ÷ 12', '12 ÷ 5'], 0, 'The 5-12-13 triangle gives the opposite side 5.'),
+    Q('The value of 2 sin 45° cos 45° is:', ['1', '1 ÷ 2', '√2'], 0, '2 × 1 ÷ √2 × 1 ÷ √2 = 1.'),
+    Q('The value of tan 30° ÷ tan 60° is:', ['1 ÷ 3', '3', '1'], 0, '(1 ÷ √3) ÷ √3 = 1 ÷ 3.'),
+    Q('The slope of the line through (−2, 3) and (2, 7) is:', ['1', '4', '−1'], 0, '(7 − 3) ÷ (2 + 2) = 1.'),
+    Q('A line perpendicular to a line of slope 3 ÷ 5 has slope:', ['−5 ÷ 3', '5 ÷ 3', '−3 ÷ 5'], 0, 'The negative reciprocal.'),
+    Q('The equation of the line passing through (2, 5) and (4, 9) is:', ['y = 2x + 1', 'y = 2x + 5', 'y = 4x − 3'], 0, 'The slope is 2 and y − 5 = 2(x − 2).'),
+    Q('The x-intercept of the line y = 4x − 12 is:', ['3', '−12', '12'], 0, 'Put y = 0: 4x = 12.'),
+    Q('A square of side 4 cm and a square of side 10 cm have area ratio:', ['4 ÷ 25', '2 ÷ 5', '4 ÷ 10'], 0, 'The similarity ratio is 2 ÷ 5 and the area ratio is its square.'),
+    Q('Triangles with sides 8, 15, 17 and 16, 30, 34 are:', ['similar with ratio 1 ÷ 2', 'not similar', 'congruent'], 0, 'Every side of the second is twice the corresponding side.'),
+    Q('Under a dilation with centre O, if OA = 4 cm and OA′ = 10 cm then the scale factor is:', ['2.5', '6', '0.4'], 0, 'k = 10 ÷ 4 = 2.5.'),
+    Q('The line y = −3x + 6 cuts the y-axis at:', ['(0, 6)', '(6, 0)', '(0, −3)'], 0, 'The y-intercept is the constant term.')
+  ];
+}
+function mathU3UnitBank(base) {
+  var out = [];
+  base.lessons.forEach(function (l) { out = out.concat(l.questions.slice(0, 15)); });
+  return out.concat(mathU3Mixed(base.id));
+}
+function mathU3UnitExam(u) {
+  return [
+    Q('Two similar polygons have similarity ratio 4. The ratio between their areas is:', ['16', '4', '8'], 0, 'The area ratio is the square of the similarity ratio.'),
+    Q('If the ratio between the areas of two similar polygons is 81 ÷ 49, the similarity ratio is:', ['9 ÷ 7', '81 ÷ 49', '7 ÷ 9'], 0, 'Take the positive square root.'),
+    Q('Two similar triangles have perimeters 24 cm and 40 cm. The similarity ratio is:', ['3 ÷ 5', '5 ÷ 3', '9 ÷ 25'], 0, '24 ÷ 40 = 3 ÷ 5.'),
+    Q('Two triangles with sides 6, 8, 10 and 9, 12, 15 are:', ['similar with ratio 2 ÷ 3', 'not similar', 'congruent'], 0, 'Each ratio equals 2 ÷ 3.'),
+    Q('A tree casts a shadow 9 m long while a 1.5 m pole casts a shadow 2.5 m long. The height of the tree is:', ['5.4 m', '15 m', '6 m'], 0, 'The height is 1.5 × 9 ÷ 2.5 = 5.4 m.'),
+    Q('In triangle ABC ~ triangle DEF, angle A = 55° and angle B = 65°. Then angle F equals:', ['60°', '55°', '65°'], 0, 'Angle C = 60° and corresponds to angle F.'),
+    Q('A dilation with scale factor 2 is applied to a figure of area 9 cm^2. The area of the image is:', ['36 cm^2', '18 cm^2', '81 cm^2'], 0, 'The area is multiplied by 4.'),
+    Q('Under a dilation with scale factor 1 ÷ 4, a segment of length 20 cm maps to:', ['5 cm', '80 cm', '16 cm'], 0, 'Multiply by 1 ÷ 4.'),
+    Q('If the ratio between the perimeters of a figure and its image is 6, the scale factor is:', ['6', '36', '3'], 0, 'The perimeter ratio equals k.'),
+    Q('If sin θ = 7 ÷ 25 then cos θ equals:', ['24 ÷ 25', '25 ÷ 7', '7 ÷ 24'], 0, 'The 7-24-25 triangle gives the adjacent side 24.'),
+    Q('If tan θ = 5 ÷ 12 then sin θ equals:', ['5 ÷ 13', '12 ÷ 13', '12 ÷ 5'], 0, 'The hypotenuse is 13.'),
+    Q('The value of sin 60° × tan 30° is:', ['1 ÷ 2', '√3 ÷ 2', '1'], 0, '√3 ÷ 2 × 1 ÷ √3 = 1 ÷ 2.'),
+    Q('The value of cos^2 30° − sin^2 30° is:', ['1 ÷ 2', '1', '3 ÷ 4'], 0, '3 ÷ 4 − 1 ÷ 4 = 1 ÷ 2.'),
+    Q('The value of 3 tan 45° is:', ['3', '1', '3√3'], 0, '3 × 1 = 3.'),
+    Q('The slope of the line through (0, −2) and (4, 6) is:', ['2', '−2', '1 ÷ 2'], 0, '(6 + 2) ÷ 4 = 2.'),
+    Q('The lines y = 7x − 1 and y = −1 ÷ 7 x + 4 are:', ['perpendicular', 'parallel', 'neither'], 0, 'The product of the slopes is −1.'),
+    Q('The equation of the line of slope −3 and y-intercept 5 is:', ['y = −3x + 5', 'y = 5x − 3', 'y = 3x + 5'], 0, 'Substitute in y = mx + c.'),
+    Q('The equation of the line passing through (3, 5) and (5, 9) is:', ['y = 2x − 1', 'y = 2x + 1', 'y = 4x − 7'], 0, 'The slope is 2 and y − 5 = 2(x − 3).'),
+    Q('The x-intercept of the line y = 5x − 20 is:', ['4', '−20', '20'], 0, 'Put y = 0: 5x = 20.'),
+    Q('The equation of the line parallel to y = −2x + 3 through (0, 1) is:', ['y = −2x + 1', 'y = x ÷ 2 + 1', 'y = 2x + 1'], 0, 'Same slope, new intercept.'),
+    Q('A model is built at 1 : 40. The ratio between the area of the model and the real area is:', ['1 ÷ 1600', '1 ÷ 40', '1 ÷ 80'], 0, 'The area ratio is the square of the scale.'),
+    Q('Two similar polygons have corresponding sides 5 cm and 8 cm. The ratio between their areas is:', ['25 ÷ 64', '5 ÷ 8', '25 ÷ 40'], 0, 'The area ratio is the square of the side ratio.'),
+    Q('If the three sides of two triangles are proportional, the triangles are similar by:', ['the SSS case', 'the AA case', 'the SAS case'], 0, 'This is the SSS case.'),
+    Q('The value of sin 45° ÷ cos 45° is:', ['1', '1 ÷ √2', '√2'], 0, 'It equals tan 45° = 1.'),
+    TF('Two polygons are similar when their corresponding angles are equal and their corresponding sides are proportional.', true, 'Both conditions are required.'),
+    TF('The image of a figure under a dilation is similar to the original figure.', true, 'With similarity ratio k.'),
+    TF('The product of the slopes of two perpendicular lines is −1.', true, 'That is the perpendicularity condition.'),
+    TF('The trigonometric ratios of an acute angle depend on the size of the right triangle.', false, 'They depend only on the angle.'),
+    ESSAY('A vertical pole 3 m high casts a shadow 4 m long, and at the same time a tree casts a shadow 24 m long. Explain why the two triangles are similar and find the height of the tree.', 'The sun rays make equal angles with the ground, and both the pole and the tree are vertical, so the angle at the top of each is equal to the other. Two equal angles give similarity by the AA case, so the sides are proportional: the height of the tree ÷ 3 = 24 ÷ 4, and the height of the tree is 3 × 6 = 18 m.'),
+    ESSAY('Find the equation of the straight line passing through the points (2, 1) and (6, 9), then find the slope of a line perpendicular to it.', 'The slope is (9 − 1) ÷ (6 − 2) = 8 ÷ 4 = 2. Using the point (2, 1): y − 1 = 2(x − 2), so y = 2x − 3. A line perpendicular to it has slope −1 ÷ 2, because the product of the two slopes must be −1.')
+  ];
+}
+function realMathUnit3Deep(prefix) {
+  var base = realMathUnit3(prefix);
+  var u = prefix + '-u3';
+  var extras = [mathU3L1Extra(u), mathU3L2Extra(u), mathU3L3Extra(u), mathU3L4Extra(u), mathU3L5Extra(u), mathU3L6Extra(u), mathU3L7Extra(u)];
+  var exams = [mathU3L1ExamExtra(u), mathU3L2ExamExtra(u), mathU3L3ExamExtra(u), mathU3L4ExamExtra(u), mathU3L5ExamExtra(u), mathU3L6ExamExtra(u), mathU3L7ExamExtra(u)];
+  base.lessons.forEach(function (l, i) {
+    l.questions = l.questions.concat(extras[i]);
+    l.exam = l.exam.concat(exams[i]);
+    l.real = true;
+  });
+  base.questions = mathU3UnitBank(base);
+  base.exam = mathU3UnitExam(u);
+  base.real = true;
+  return base;
+}
+
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : demoUnits(termId + '-social', 'الدراسات')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
@@ -10473,7 +10972,7 @@ function realMathUnit1(prefix) {
 
 /* وحدات الرياضيات في الترم الأول: الأربع وحدات من كتاب الوزارة */
 function mathUnitsT1(prefix) {
-  return [realMathUnit1Deep(prefix), realMathUnit2Deep(prefix), realMathUnit3(prefix), realMathUnit4(prefix)];
+  return [realMathUnit1Deep(prefix), realMathUnit2Deep(prefix), realMathUnit3Deep(prefix), realMathUnit4(prefix)];
 }
 /* ===== Mathematics - Term 1 - Unit 2 questions and exam ===== */
 function realMathUnit2Questions(u) {
