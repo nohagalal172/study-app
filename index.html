@@ -7542,6 +7542,272 @@ function realScienceUnit4Deep(prefix) {
   return base;
 }
 
+/* ===== Mathematics - Term 1 - Unit 1 - Lesson 1 (Powers of Powers) ===== */
+function mathU1L1Bank(u) {
+  return [
+    Q('(a^4)^7 =', ['a^28', 'a^11', 'a^47'], 0, 'Power of a power: multiply the exponents, 4 × 7 = 28.'),
+    Q('(3^2)^5 =', ['3^10', '3^7', '3^25'], 0, 'Keep the base and multiply the exponents: 2 × 5 = 10.'),
+    Q('(x^3)^4 × x^2 =', ['x^14', 'x^12', 'x^24'], 0, '(x^3)^4 = x^12, then add the exponents: 12 + 2 = 14.'),
+    Q('(2^3)^2 =', ['64', '12', '32'], 0, '(2^3)^2 = 2^6 = 64.'),
+    Q('((−2)^3)^2 =', ['64', '−64', '−8'], 0, '(−2)^3 = −8 and (−8)^2 = 64.'),
+    Q('(x^2)^5 ÷ x^4 =', ['x^6', 'x^3', 'x^11'], 0, '(x^2)^5 = x^10, then 10 − 4 = 6.'),
+    Q('(2x^3)^2 =', ['4x^6', '2x^6', '4x^5'], 0, 'Power of a product: 2^2 × (x^3)^2 = 4x^6.'),
+    Q('(3x^2y)^3 =', ['27x^6y^3', '9x^6y^3', '27x^5y^3'], 0, '3^3 × x^6 × y^3 = 27x^6y^3.'),
+    Q('(x ÷ 2)^3 =', ['x^3 ÷ 8', 'x^3 ÷ 2', 'x ÷ 8'], 0, 'Power of a quotient: x^3 ÷ 2^3 = x^3 ÷ 8.'),
+    Q('(2 ÷ 3)^2 =', ['4 ÷ 9', '4 ÷ 3', '2 ÷ 9'], 0, 'Both the numerator and the denominator are squared.'),
+    Q('The value of 5^0 is:', ['1', '0', '5'], 0, 'Any non-zero number to the power zero equals 1.'),
+    Q('The value of 2^(−3) is:', ['1 ÷ 8', '−8', '1 ÷ 6'], 0, 'a^(−n) = 1 ÷ a^n, so 2^(−3) = 1 ÷ 8.'),
+    Q('The value of (3 ÷ 4)^(−2) is:', ['16 ÷ 9', '9 ÷ 16', '−16 ÷ 9'], 0, 'Take the reciprocal and square: (4 ÷ 3)^2 = 16 ÷ 9.'),
+    Q('The value of (−2)^4 is:', ['16', '−16', '8'], 0, 'The exponent is even, so the result is positive.'),
+    Q('The value of (−2)^3 is:', ['−8', '8', '−6'], 0, 'The exponent is odd, so the result is negative.'),
+    Q('(x^2)^3 × x^4 ÷ x^5 =', ['x^5', 'x^4', 'x^9'], 0, 'x^6 × x^4 = x^10 and x^10 ÷ x^5 = x^5.'),
+    Q('(4xy^3)^3 =', ['64x^3y^9', '12x^3y^9', '64xy^9'], 0, '4^3 = 64, x^3, and (y^3)^3 = y^9.'),
+    Q('(2x^2)^3 =', ['8x^6', '6x^6', '8x^5'], 0, '2^3 = 8 and (x^2)^3 = x^6.'),
+    Q('((√5)^3)^2 =', ['125', '25', '5√5'], 0, '(√5)^3 = 5^(3÷2), and squaring gives 5^3 = 125.'),
+    Q('(2^11)^2 × 2^3 ÷ ((2^6)^3 × 2^4) =', ['8', '4', '16'], 0, 'The numerator is 2^25 and the denominator is 2^22, so the result is 2^3 = 8.'),
+    Q('(x^2)^(−3) × (x^(−1))^2 ÷ (x^(−3) × x^(−4)) =', ['1 ÷ x', 'x', '1 ÷ x^3'], 0, 'The numerator is x^(−8) and the denominator is x^(−7), so x^(−1).'),
+    Q('(2^3 ÷ 7^2)^5 =', ['2^15 ÷ 7^10', '2^8 ÷ 7^7', '2^15 ÷ 7^7'], 0, 'The exponent is distributed to both the numerator and the denominator.'),
+    Q('(2^3 × 3)^4 =', ['2^12 × 3^4', '2^7 × 3^4', '2^12 × 3'], 0, 'The power of a product rule distributes the exponent over both factors.'),
+    Q('(4a^4b^3c)^2 =', ['16a^8b^6c^2', '8a^8b^6c^2', '16a^6b^5c^2'], 0, 'Each exponent is multiplied by 2 and 4^2 = 16.'),
+    Q('(−2m^5n^4)^3 =', ['−8m^15n^12', '8m^15n^12', '−6m^15n^12'], 0, 'The cube of a negative number is negative and each exponent is multiplied by 3.'),
+    Q('(5q p^(−2) ÷ (q^(−1) p))^3 =', ['125q^6 ÷ p^9', '125q^6 ÷ p^3', '25q^6 ÷ p^9'], 0, 'Inside the bracket the result is 5q^2p^(−3), and cubing gives 125q^6 ÷ p^9.'),
+    Q('((2^2 s^(−1) r^(−3)) ÷ (r^3 s))^(−2) =', ['s^4 r^12 ÷ 16', '16 ÷ (s^4 r^12)', 's^2 r^6 ÷ 4'], 0, 'Inside the bracket the result is 4s^(−2)r^(−6), and the power −2 inverts and squares it.'),
+    Q('(a^3b^2)^4 =', ['a^12b^8', 'a^7b^6', 'a^12b^6'], 0, 'Multiply each exponent by 4.'),
+    Q('((x^2y)^3)^2 =', ['x^12y^6', 'x^6y^6', 'x^12y^5'], 0, '(x^2y)^3 = x^6y^3 and squaring gives x^12y^6.'),
+    Q('(x^(−2))^(−3) =', ['x^6', 'x^(−6)', '1 ÷ x^6'], 0, 'The product of the two exponents is 6.'),
+    Q('(2^(−1))^(−3) =', ['8', '1 ÷ 8', '−8'], 0, '(1 ÷ 2)^(−3) = 2^3 = 8.'),
+    Q('The value of (√3)^6 is:', ['27', '9', '3√3'], 0, '(√3)^6 = (3^(1÷2))^6 = 3^3 = 27.'),
+    Q('The value of (2√2)^2 is:', ['8', '4', '4√2'], 0, '2^2 × (√2)^2 = 4 × 2 = 8.'),
+    Q('The area of a square of side length 3a^2b is:', ['9a^4b^2', '6a^4b^2', '9a^2b^2'], 0, 'The area is the side squared: (3a^2b)^2 = 9a^4b^2.'),
+    Q('The area of a square of side length 2x^2 is:', ['4x^4', '2x^4', '4x^2'], 0, '(2x^2)^2 = 4x^4.'),
+    Q('The area of a circle of radius 3a^2b is:', ['9πa^4b^2', '3πa^4b^2', '6πa^4b^2'], 0, 'The area is πr^2 = π(3a^2b)^2 = 9πa^4b^2.'),
+    Q('The volume of a cube of edge length 2x^2 is:', ['8x^6', '6x^6', '2x^6'], 0, '(2x^2)^3 = 8x^6.'),
+    Q('The volume of a cube of edge length 4xy^3 is:', ['64x^3y^9', '12x^3y^9', '64x^9y^3'], 0, '(4xy^3)^3 = 64x^3y^9.'),
+    Q('A cylinder has base radius 2kw^2 and height 4k. Its volume is:', ['16πk^3w^4', '8πk^3w^4', '16πk^2w^4'], 0, 'π(2kw^2)^2(4k) = π × 4k^2w^4 × 4k = 16πk^3w^4.'),
+    Q('If 3^a = 2, then the value of 9^a + 27^a is:', ['12', '6', '10'], 0, '9^a = (3^2)^a = 4 and 27^a = (3^3)^a = 8, so the sum is 12.'),
+    Q('If a = 5^30, b = 3^45 and c = 2^60, then the ascending order is:', ['c, a, b', 'b, a, c', 'a, c, b'], 0, 'Taking the fifteenth root gives 25, 27 and 16, so c < a < b.'),
+    Q('(x^3)^2 × (x^4)^3 =', ['x^18', 'x^14', 'x^24'], 0, 'x^6 × x^12 = x^18.'),
+    Q('(2x^2y^3)^2 × (x^3y)^3 =', ['4x^13y^9', '4x^12y^9', '2x^13y^9'], 0, '4x^4y^6 × x^9y^3 = 4x^13y^9.'),
+    Q('(x^5 ÷ x^2)^3 =', ['x^9', 'x^6', 'x^11'], 0, 'Inside the bracket the result is x^3, and cubing gives x^9.'),
+    Q('(a^2b^3 ÷ (ab))^4 =', ['a^4b^8', 'a^4b^4', 'a^8b^12'], 0, 'Inside the bracket the result is ab^2, and the fourth power is a^4b^8.'),
+    Q('The value of (3^4)^0 is:', ['1', '0', '81'], 0, 'Any non-zero number to the power zero equals 1.'),
+    Q('(x^(−1)y^2)^(−2) =', ['x^2 ÷ y^4', 'y^4 ÷ x^2', 'x^2y^4'], 0, 'The exponents become 2 and −4, so the result is x^2 ÷ y^4.'),
+    Q('(5^2 × 5^3) ÷ 5^4 =', ['5', '25', '5^9'], 0, 'The numerator is 5^5 and 5^5 ÷ 5^4 = 5.'),
+    Q('(x^3)^4 ÷ (x^2)^5 =', ['x^2', 'x', 'x^12'], 0, 'x^12 ÷ x^10 = x^2.'),
+    Q('If (2^x)^3 = 2^12 then x =', ['4', '9', '36'], 0, '3x = 12, so x = 4.'),
+    Q('If (a^2)^5 = a^n then n =', ['10', '7', '25'], 0, 'Multiply the exponents: 2 × 5 = 10.'),
+    Q('(10^3)^2 ÷ 10^4 =', ['100', '10', '1000'], 0, '10^6 ÷ 10^4 = 10^2 = 100.'),
+    Q('(2 × 10^3)^2 =', ['4 × 10^6', '4 × 10^5', '2 × 10^6'], 0, '2^2 × (10^3)^2 = 4 × 10^6.'),
+    Q('((a ÷ b)^2)^3 =', ['a^6 ÷ b^6', 'a^5 ÷ b^5', 'a^8 ÷ b^8'], 0, 'Both exponents are multiplied by 3.'),
+    Q('(−x^2)^3 =', ['−x^6', 'x^6', '−x^5'], 0, 'The cube is negative and (x^2)^3 = x^6.'),
+    Q('(−x)^4 =', ['x^4', '−x^4', '−x'], 0, 'An even exponent makes the result positive.'),
+    Q('(x^2y)^2 × (xy^2)^3 =', ['x^7y^8', 'x^6y^6', 'x^7y^6'], 0, 'x^4y^2 × x^3y^6 = x^7y^8.'),
+    Q('The value of 3^(−2) is:', ['1 ÷ 9', '−9', '1 ÷ 6'], 0, 'a^(−n) = 1 ÷ a^n.'),
+    Q('The value of (2 ÷ 5)^(−1) is:', ['5 ÷ 2', '2 ÷ 5', '−5 ÷ 2'], 0, 'A power of −1 gives the reciprocal.'),
+    TF('(a^m)^n = a^(m+n).', false, 'For a power of a power the exponents are multiplied, so (a^m)^n = a^(mn).'),
+    TF('a^0 = 1 for any a ≠ 0.', true, 'This is one of the laws of exponents.'),
+    TF('(−3)^2 = −9.', false, 'The exponent is even, so (−3)^2 = 9.'),
+    TF('(a × b)^n = a^n × b^n.', true, 'This is the power of a product rule.'),
+    TF('a^(−n) = 1 ÷ a^n for a ≠ 0.', true, 'A negative exponent gives the reciprocal of the positive power.'),
+    TF('For a negative base and an even exponent the result is positive.', true, '(−a)^n = a^n when n is even.'),
+    TF('Division by zero has no meaning.', true, 'So symbols in a denominator must not equal zero.'),
+    TF('(x^3)^4 = x^12.', true, 'Multiply the exponents.'),
+    TF('The final answer of a simplification is written with positive exponents only.', true, 'That is the simplest form required in the book.'),
+    TF('(2^3)^2 = 2^5.', false, 'The exponents are multiplied, so (2^3)^2 = 2^6.'),
+    ESSAY('Simplify (2x^3 × 3x^2)^2.', 'Multiply inside the bracket first: 2x^3 × 3x^2 = 6x^5. Then apply the power of a product rule: (6x^5)^2 = 36x^10.'),
+    ESSAY('Simplify (x^2)^3 × x^4 ÷ x^5 and then evaluate the result when x = 2.', '(x^2)^3 = x^6, then x^6 × x^4 = x^10 and x^10 ÷ x^5 = x^5. When x = 2 the value is 2^5 = 32.'),
+    ESSAY('Simplify (4x^3y^2)^2 ÷ (2xy)^2.', '(4x^3y^2)^2 = 16x^6y^4 and (2xy)^2 = 4x^2y^2. Dividing gives 4x^4y^2.')
+  ];
+}
+function mathU1L1Exam(u) {
+  return [
+    Q('(a^5)^2 ÷ a^7 =', ['a^3', 'a^10', 'a^4'], 0, 'a^10 ÷ a^7 = a^3.'),
+    Q('(2x^2y)^3 =', ['8x^6y^3', '6x^6y^3', '8x^5y^3'], 0, '2^3 × (x^2)^3 × y^3 = 8x^6y^3.'),
+    Q('The value of (2 ÷ 3)^(−2) is:', ['9 ÷ 4', '4 ÷ 9', '−9 ÷ 4'], 0, 'The reciprocal squared: (3 ÷ 2)^2 = 9 ÷ 4.'),
+    Q('(x^3)^4 × x^(−2) =', ['x^10', 'x^14', 'x^6'], 0, 'x^12 × x^(−2) = x^10.'),
+    Q('(4x^2)^2 =', ['16x^4', '8x^4', '16x^2'], 0, '4^2 = 16 and (x^2)^2 = x^4.'),
+    Q('((−3)^2)^3 =', ['729', '−729', '27'], 0, '(−3)^2 = 9 and 9^3 = 729.'),
+    Q('(x^(−2))^4 =', ['1 ÷ x^8', 'x^8', '1 ÷ x^6'], 0, 'The exponents are multiplied: −2 × 4 = −8.'),
+    Q('(3a^2b^3)^2 =', ['9a^4b^6', '6a^4b^6', '9a^2b^3'], 0, '3^2 = 9 and each exponent is doubled.'),
+    Q('(5^3)^2 ÷ 5^4 =', ['25', '5', '125'], 0, '5^6 ÷ 5^4 = 5^2 = 25.'),
+    Q('(2^5 × 2^3) ÷ 2^6 =', ['4', '2', '8'], 0, '2^8 ÷ 2^6 = 2^2 = 4.'),
+    Q('The value of (x^2y^3)^0 for x, y ≠ 0 is:', ['1', '0', 'x^2y^3'], 0, 'Any non-zero quantity to the power zero equals 1.'),
+    Q('(a^4 ÷ b^2)^3 =', ['a^12 ÷ b^6', 'a^7 ÷ b^5', 'a^12 ÷ b^2'], 0, 'Each exponent is multiplied by 3.'),
+    Q('The volume of a cube of edge length 3x^2y is:', ['27x^6y^3', '9x^6y^3', '27x^5y^3'], 0, '(3x^2y)^3 = 27x^6y^3.'),
+    Q('The area of a square of side length 5a^3 is:', ['25a^6', '10a^6', '25a^3'], 0, '(5a^3)^2 = 25a^6.'),
+    Q('(10^2)^3 =', ['1,000,000', '100,000', '10,000'], 0, '(10^2)^3 = 10^6 = 1,000,000.'),
+    Q('If (3^2)^x = 3^8 then x =', ['4', '6', '16'], 0, '2x = 8, so x = 4.'),
+    TF('(x^2)^5 = x^10.', true, 'Multiply the exponents.'),
+    TF('(−2)^5 = 32.', false, 'The exponent is odd, so (−2)^5 = −32.'),
+    ESSAY('Simplify (3x^2y)^2 × (2xy^2)^3.', '(3x^2y)^2 = 9x^4y^2 and (2xy^2)^3 = 8x^3y^6. Multiplying gives 72x^7y^8.'),
+    ESSAY('A cube has edge length 2x^2y metres. Find its volume in simplest form and then find the volume when x = 1 and y = 2.', 'The volume is (2x^2y)^3 = 8x^6y^3 cubic metres. When x = 1 and y = 2 the volume is 8 × 1 × 8 = 64 cubic metres.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 1 - Lesson 2 (Exponential Equations) ===== */
+function mathU1L2Bank(u) {
+  return [
+    Q('The solution of 2^x = 32 in R is:', ['x = 5', 'x = 6', 'x = 4'], 0, '32 = 2^5, so x = 5.'),
+    Q('The solution of 3^(x+1) = 27 in R is:', ['x = 2', 'x = 3', 'x = 4'], 0, '27 = 3^3, so x + 1 = 3 and x = 2.'),
+    Q('The solution of 2^(2x−1) = 32 in R is:', ['x = 3', 'x = 2', 'x = 5'], 0, '2^(2x−1) = 2^5, so 2x − 1 = 5 and x = 3.'),
+    Q('The solution of 4^x = 8 in R is:', ['x = 3 ÷ 2', 'x = 2', 'x = 1 ÷ 2'], 0, '(2^2)^x = 2^3, so 2x = 3 and x = 3 ÷ 2.'),
+    Q('The solution of 9^x = 27 in R is:', ['x = 3 ÷ 2', 'x = 3', 'x = 2 ÷ 3'], 0, '3^(2x) = 3^3, so 2x = 3.'),
+    Q('The solution of 2^(x−2) = 8 in R is:', ['x = 5', 'x = 1', 'x = 4'], 0, '2^(x−2) = 2^3, so x − 2 = 3 and x = 5.'),
+    Q('The solution of (1 ÷ 2)^(2x−1) = 32 in R is:', ['x = −2', 'x = 2', 'x = 3'], 0, '2^(−(2x−1)) = 2^5, so −2x + 1 = 5 and x = −2.'),
+    Q('The solution of 125 ÷ 27 = (3 ÷ 5)^(x+2) in R is:', ['x = −5', 'x = 5', 'x = −3'], 0, '(5 ÷ 3)^3 = (3 ÷ 5)^(−3), so x + 2 = −3 and x = −5.'),
+    Q('The solution of 2^(x−7) = 1 ÷ 32 in R is:', ['x = 2', 'x = −2', 'x = 12'], 0, '1 ÷ 32 = 2^(−5), so x − 7 = −5 and x = 2.'),
+    Q('The solution of 3^(x+1) = 81 in R is:', ['x = 3', 'x = 4', 'x = 2'], 0, '81 = 3^4, so x + 1 = 4.'),
+    Q('The solution of 9^(x+2) = 3^x in R is:', ['x = −4', 'x = 4', 'x = −2'], 0, '3^(2x+4) = 3^x, so 2x + 4 = x and x = −4.'),
+    Q('The solution of 125^(x+1) = 625^(x−1) in R is:', ['x = 7', 'x = 3', 'x = −7'], 0, '5^(3x+3) = 5^(4x−4), so 3x + 3 = 4x − 4 and x = 7.'),
+    Q('The set of solutions of 2^(x^2) = 16^(3−x) in R is:', ['{−6, 2}', '{6, −2}', '{3, −4}'], 0, 'x^2 = 12 − 4x gives x^2 + 4x − 12 = 0, so x = −6 or x = 2.'),
+    Q('The set of solutions of 4^(x^2−9) = 1 in R is:', ['{3, −3}', '{9}', '{3}'], 0, '4^(x^2−9) = 4^0, so x^2 = 9 and x = ±3.'),
+    Q('The solution of 2^(x+1) = 3^(x+1) in R is:', ['x = −1', 'x = 0', 'x = 1'], 0, 'Equal powers of different bases are equal only when the exponent is zero, so x + 1 = 0.'),
+    Q('The solution of 27^(x−1) = 3^(2x) in R is:', ['x = 3', 'x = 1', 'x = −3'], 0, '3^(3x−3) = 3^(2x), so 3x − 3 = 2x and x = 3.'),
+    Q('The solution of 64^(x+1) = 4^(x+7) in R is:', ['x = 2', 'x = 3', 'x = 1'], 0, '4^(3x+3) = 4^(x+7), so 2x = 4 and x = 2.'),
+    Q('The set of solutions of 2^(x^2) ÷ 16^x = 32 in R is:', ['{5, −1}', '{5, 1}', '{−5, 1}'], 0, '2^(x^2−4x) = 2^5 gives x^2 − 4x − 5 = 0, so x = 5 or x = −1.'),
+    Q('The solution of 3^(2x−3) = 1 ÷ 27 in R is:', ['x = 0', 'x = 3', 'x = −3'], 0, '3^(2x−3) = 3^(−3), so 2x − 3 = −3 and x = 0.'),
+    Q('The solution of 5^(2x−1) = 125 in R is:', ['x = 2', 'x = 1', 'x = 3'], 0, '5^(2x−1) = 5^3, so 2x − 1 = 3 and x = 2.'),
+    Q('The solution of (1 ÷ 8)^(x−2) = 128 in R is:', ['x = −1 ÷ 3', 'x = 1 ÷ 3', 'x = −3'], 0, '2^(−3x+6) = 2^7, so −3x = 1 and x = −1 ÷ 3.'),
+    Q('The solution of 4^(1−2x) = 2 in R is:', ['x = 1 ÷ 4', 'x = 4', 'x = −1 ÷ 4'], 0, '2^(2−4x) = 2^1, so 2 − 4x = 1 and x = 1 ÷ 4.'),
+    Q('The solution of 9 × 5^(x−1) = 25 × 3^(x−1) in R is:', ['x = 3', 'x = 2', 'x = 1'], 0, 'Divide both sides by 3^(x−1) × 5^(x−1) to get 3^(3−x) = 5^(3−x), so x = 3.'),
+    Q('The solution of 7^(x+2) = 2^x × 2^(−x) in R is:', ['x = −2', 'x = 2', 'x = 0'], 0, 'The right side equals 2^0 = 1, so x + 2 = 0 and x = −2.'),
+    Q('The solution of 7^(2x+3) = 7^(x−4) in R is:', ['x = −7', 'x = 7', 'x = −1'], 0, '2x + 3 = x − 4, so x = −7.'),
+    Q('The solution of 32^(x−3) = 8^(2x+1) in R is:', ['x = −18', 'x = 18', 'x = −6'], 0, '2^(5x−15) = 2^(6x+3), so 5x − 15 = 6x + 3 and x = −18.'),
+    Q('The solution of (1 ÷ 4)^(2x−1) = 8^(x+3) in R is:', ['x = −1', 'x = 1', 'x = −2'], 0, '2^(−4x+2) = 2^(3x+9), so −4x + 2 = 3x + 9 and x = −1.'),
+    Q('The solution of (216)^x = 1 ÷ 6 in R is:', ['x = −1 ÷ 3', 'x = 1 ÷ 3', 'x = −3'], 0, '6^(3x) = 6^(−1), so 3x = −1.'),
+    Q('The solution of 36^(x+1) ÷ 6^(x−1) = 216 in R is:', ['x = 0', 'x = 1', 'x = −1'], 0, '6^(2x+2−x+1) = 6^3, so x + 3 = 3 and x = 0.'),
+    Q('The solution of 8^(x−1) × 4^(2x+1) = 64 in R is:', ['x = 1', 'x = 2', 'x = 0'], 0, '2^(3x−3+4x+2) = 2^6, so 7x − 1 = 6 and x = 1.'),
+    Q('The solution of (8^x × 9^x) ÷ 18^x = 64 in R is:', ['x = 3', 'x = 2', 'x = 4'], 0, 'The left side is (72 ÷ 18)^x = 4^x, so 4^x = 4^3.'),
+    Q('The solution of 3^(x−1) = 3^(2x−5) in R is:', ['x = 4', 'x = 2', 'x = −4'], 0, 'x − 1 = 2x − 5, so x = 4.'),
+    Q('The equation 2^(3x) = 8^(x−1) in R:', ['has no solution', 'has the solution x = 1', 'has the solution x = −1'], 0, 'It becomes 3x = 3x − 3, which is impossible, so there is no solution.'),
+    Q('Bacteria double every hour. Starting from one cell, the number reaches 512 cells after:', ['9 hours', '8 hours', '10 hours'], 0, '2^n = 512 = 2^9, so n = 9.'),
+    Q('Starting from one cell, the number of bacteria reaches 1024 cells after n hours where 2^n = 1024. Then n =', ['10', '9', '12'], 0, '1024 = 2^10.'),
+    Q('A sum of money doubles every year. It becomes eight times its value after:', ['3 years', '4 years', '8 years'], 0, '2^n = 8 = 2^3, so n = 3.'),
+    Q('The solution of 3^(2x) = 81 in R is:', ['x = 2', 'x = 4', 'x = 8'], 0, '81 = 3^4, so 2x = 4.'),
+    Q('The solution of 5^(x+1) = 1 in R is:', ['x = −1', 'x = 0', 'x = 1'], 0, '5^(x+1) = 5^0, so x + 1 = 0.'),
+    Q('The solution of 2^x = 1 ÷ 16 in R is:', ['x = −4', 'x = 4', 'x = −2'], 0, '1 ÷ 16 = 2^(−4).'),
+    Q('The solution of 10^(2x) = 1000 in R is:', ['x = 3 ÷ 2', 'x = 3', 'x = 2 ÷ 3'], 0, '10^(2x) = 10^3, so 2x = 3.'),
+    Q('The solution of 4^(x+1) = 1 ÷ 8 in R is:', ['x = −5 ÷ 2', 'x = 5 ÷ 2', 'x = −1 ÷ 2'], 0, '2^(2x+2) = 2^(−3), so 2x + 2 = −3 and x = −5 ÷ 2.'),
+    Q('The solution of 27^x = 9 in R is:', ['x = 2 ÷ 3', 'x = 3 ÷ 2', 'x = 2'], 0, '3^(3x) = 3^2, so 3x = 2.'),
+    Q('The solution of 8^x = 4 in R is:', ['x = 2 ÷ 3', 'x = 3 ÷ 2', 'x = 1 ÷ 2'], 0, '2^(3x) = 2^2, so 3x = 2.'),
+    Q('The solution of 16^(3x) = 2 in R is:', ['x = 1 ÷ 12', 'x = 12', 'x = 1 ÷ 4'], 0, '2^(12x) = 2^1, so 12x = 1.'),
+    Q('The solution of 25^x = 125 in R is:', ['x = 3 ÷ 2', 'x = 2 ÷ 3', 'x = 5'], 0, '5^(2x) = 5^3, so 2x = 3.'),
+    Q('The solution of (2 ÷ 3)^x = 8 ÷ 27 in R is:', ['x = 3', 'x = 2', 'x = −3'], 0, '8 ÷ 27 = (2 ÷ 3)^3.'),
+    Q('The solution of (3 ÷ 4)^x = 16 ÷ 9 in R is:', ['x = −2', 'x = 2', 'x = −1'], 0, '16 ÷ 9 = (4 ÷ 3)^2 = (3 ÷ 4)^(−2).'),
+    Q('The solution of 6^(x+2) = 1 in R is:', ['x = −2', 'x = 0', 'x = 2'], 0, '6^(x+2) = 6^0, so x + 2 = 0.'),
+    Q('A rectangle has sides of length 3^x cm and 7 cm and its area is 63 cm^2. Then x =', ['2', '3', '1'], 0, '3^x × 7 = 63, so 3^x = 9 = 3^2 and x = 2.'),
+    Q('A box has dimensions 2^(x+2), 2^(x+1) and 2^x metres and its volume is 1 m^3. Then x =', ['−1', '1', '0'], 0, '2^(3x+3) = 2^0, so 3x + 3 = 0 and x = −1.'),
+    Q('The solution of 2^x + 2^(x+1) + 2^(x+2) = 112 in R is:', ['x = 4', 'x = 5', 'x = 3'], 0, 'Take 2^x as a common factor: 2^x × 7 = 112, so 2^x = 16 = 2^4.'),
+    Q('The solution of 2 × 3^(x+1) − 3^x = 5^(x+1) − 2 × 5^x in R is:', ['x = 1', 'x = 0', 'x = 2'], 0, 'The left side is 5 × 3^x and the right side is 3 × 5^x, so 3^(x−1) = 5^(x−1) and x = 1.'),
+    Q('The equation 2^x = 0 in R:', ['has no solution', 'has the solution x = 0', 'has the solution x = 1'], 0, 'A power of a positive base is always positive, so it never equals zero.'),
+    Q('The solution of 3^(x) × 3^(2) = 3^(5) in R is:', ['x = 3', 'x = 7', 'x = 2'], 0, 'Add the exponents: x + 2 = 5.'),
+    TF('An exponential equation is an equation in which the unknown appears in the exponent.', true, 'That is the definition given in the book.'),
+    TF('If a^x = a^y where a > 0 and a ≠ 1, then x = y.', true, 'This is the property used to solve exponential equations.'),
+    TF('The number 125 can be written as 5^3.', true, '125 = 5 × 5 × 5.'),
+    TF('If a^x = 1 where a > 0 and a ≠ 1, then x = 0.', true, 'a^0 = 1.'),
+    TF('If a^x = b^x where a, b > 0 and a ≠ b, then x = 0.', true, 'The only common exponent is zero.'),
+    TF('The solution of 2^x = 32 is x = 6.', false, '32 = 2^5, so x = 5.'),
+    TF('The solution of 4^x = 8 is x = 3 ÷ 2.', true, '2^(2x) = 2^3, so 2x = 3.'),
+    TF('The property a^x = a^y gives x = y when a = 1.', false, 'The property requires a > 0 and a ≠ 1.'),
+    TF('The number 64 can be written as 2^6, 4^3 and 8^2.', true, 'All three forms are correct.'),
+    TF('The number 1 ÷ 8 equals 2^(−3).', true, 'A negative exponent gives the reciprocal of the power.'),
+    ESSAY('Solve the equation 3^(x+1) = 27 in R and check your answer.', 'Write 27 as 3^3, so 3^(x+1) = 3^3 and x + 1 = 3, giving x = 2. Check: 3^(2+1) = 3^3 = 27.'),
+    ESSAY('Solve the equation 4^(2x−1) = 32 in R.', 'Write both sides with base 2: 4^(2x−1) = 2^(4x−2) and 32 = 2^5, so 4x − 2 = 5, 4x = 7 and x = 7 ÷ 4.'),
+    ESSAY('A bacterium divides into two cells every hour. Starting from one cell, write an exponential equation for the number of cells after n hours, then find after how many hours the number reaches 4096.', 'The number of cells after n hours is 2^n. Setting 2^n = 4096 = 2^12 gives n = 12, so the number reaches 4096 cells after 12 hours.')
+  ];
+}
+function mathU1L2Exam(u) {
+  return [
+    Q('The solution of 2^(x+3) = 32 in R is:', ['x = 2', 'x = 3', 'x = 5'], 0, '32 = 2^5, so x + 3 = 5.'),
+    Q('The solution of 3^(2x) = 81 in R is:', ['x = 2', 'x = 4', 'x = 8'], 0, '81 = 3^4, so 2x = 4.'),
+    Q('The solution of 5^(x−1) = 25 in R is:', ['x = 3', 'x = 2', 'x = 1'], 0, '25 = 5^2, so x − 1 = 2.'),
+    Q('The solution of 8^x = 2 in R is:', ['x = 1 ÷ 3', 'x = 3', 'x = 1 ÷ 2'], 0, '2^(3x) = 2^1, so 3x = 1.'),
+    Q('The solution of 9^(x−1) = 27 in R is:', ['x = 5 ÷ 2', 'x = 2 ÷ 5', 'x = 4'], 0, '3^(2x−2) = 3^3, so 2x − 2 = 3.'),
+    Q('The solution of (1 ÷ 2)^x = 8 in R is:', ['x = −3', 'x = 3', 'x = −8'], 0, '2^(−x) = 2^3, so x = −3.'),
+    Q('The solution of 2^(2x) = 1 ÷ 4 in R is:', ['x = −1', 'x = 1', 'x = −2'], 0, '2^(2x) = 2^(−2), so 2x = −2.'),
+    Q('The solution of 10^(x+1) = 100 in R is:', ['x = 1', 'x = 2', 'x = 0'], 0, '100 = 10^2, so x + 1 = 2.'),
+    Q('The solution of 3^x = 1 ÷ 9 in R is:', ['x = −2', 'x = 2', 'x = −1'], 0, '1 ÷ 9 = 3^(−2).'),
+    Q('The solution of 27^(x+1) = 9^(x+2) in R is:', ['x = 1', 'x = 2', 'x = −1'], 0, '3^(3x+3) = 3^(2x+4), so 3x + 3 = 2x + 4.'),
+    Q('The solution of 2^(x+1) × 2^(x−1) = 16 in R is:', ['x = 2', 'x = 4', 'x = 1'], 0, '2^(2x) = 2^4, so 2x = 4.'),
+    Q('The solution of 5^(2x+1) = 125 in R is:', ['x = 1', 'x = 2', 'x = 3'], 0, '5^(2x+1) = 5^3, so 2x + 1 = 3.'),
+    Q('The solution of 6^(2x−2) = 36 in R is:', ['x = 2', 'x = 1', 'x = 3'], 0, '6^(2x−2) = 6^2, so 2x − 2 = 2.'),
+    Q('The solution of 4^(x+1) = 64 in R is:', ['x = 2', 'x = 3', 'x = 1'], 0, '4^(x+1) = 4^3, so x + 1 = 3.'),
+    Q('The solution of 7^(2x−1) = 49 in R is:', ['x = 3 ÷ 2', 'x = 2 ÷ 3', 'x = 2'], 0, '7^(2x−1) = 7^2, so 2x − 1 = 2.'),
+    Q('The set of solutions of 2^(x^2−1) = 8 in R is:', ['{2, −2}', '{2}', '{4, −4}'], 0, 'x^2 − 1 = 3, so x^2 = 4 and x = ±2.'),
+    TF('If 3^x = 1 then x = 0.', true, 'a^0 = 1 for a ≠ 0.'),
+    TF('The equation 2^x = 0 has the solution x = 0.', false, 'A power of 2 is always positive, so the equation has no solution.'),
+    ESSAY('Solve the equation 9^x = 27 in R, showing the conversion to a common base.', 'Write 9 = 3^2 and 27 = 3^3, so (3^2)^x = 3^3, that is 3^(2x) = 3^3. Then 2x = 3 and x = 3 ÷ 2.'),
+    ESSAY('Bacteria double every hour. Starting from one cell, write the exponential equation for the number of cells after n hours and find when the number reaches 2048.', 'The number of cells is 2^n, so 2^n = 2048 = 2^11 and n = 11 hours.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 1 - review bank and unit exam ===== */
+function mathU1UnitExtra(u) {
+  return [
+    Q('(2^5 × 3^2) ÷ (2^2 × 3) =', ['24', '12', '48'], 0, 'The powers of 2 give 2^3 and the powers of 3 give 3, so 8 × 3 = 24.'),
+    Q('If 4^x = 2^y then y =', ['2x', 'x ÷ 2', 'x^2'], 0, '4^x = 2^(2x), so y = 2x.'),
+    Q('(x^(2a))^3 =', ['x^(6a)', 'x^(2a+3)', 'x^(5a)'], 0, 'Multiply the exponents: 2a × 3 = 6a.'),
+    Q('The area of a square of side length 2^x is:', ['4^x', '2^(x^2)', '2 × 2^x'], 0, '(2^x)^2 = 2^(2x) = 4^x.'),
+    Q('A cube has edge length 3 × 2^x. Its volume is:', ['27 × 8^x', '9 × 8^x', '27 × 2^x'], 0, '(3 × 2^x)^3 = 27 × 2^(3x) = 27 × 8^x.'),
+    Q('The solution of 5^(x−1) = 1 in R is:', ['x = 1', 'x = 0', 'x = −1'], 0, '5^(x−1) = 5^0, so x − 1 = 0.'),
+    Q('The value of (a^3 ÷ b^6)^0 for a, b ≠ 0 is:', ['1', '0', 'a^3 ÷ b^6'], 0, 'Any non-zero quantity to the power zero equals 1.'),
+    Q('(x^4 ÷ x)^2 =', ['x^6', 'x^8', 'x^5'], 0, 'Inside the bracket the result is x^3, and squaring gives x^6.'),
+    Q('If 2^a = 3 then 4^a =', ['9', '6', '12'], 0, '4^a = (2^2)^a = (2^a)^2 = 9.'),
+    Q('If 3^x = 5 then 9^(x+1) =', ['225', '75', '45'], 0, '9^(x+1) = 9^x × 9 = 25 × 9 = 225.'),
+    Q('The value of 2^(−4) × 2^4 is:', ['1', '0', '2^8'], 0, 'The exponents cancel, so the result is 2^0 = 1.')
+  ];
+}
+function mathU1UnitBank(u) {
+  return mathU1L1Bank(u).concat(mathU1L2Bank(u)).concat(mathU1UnitExtra(u));
+}
+function mathU1UnitExam(u) {
+  return [
+    Q('(2^4)^3 ÷ 2^5 =', ['128', '64', '2^12'], 0, '2^12 ÷ 2^5 = 2^7 = 128.'),
+    Q('(3x^2y^3)^2 =', ['9x^4y^6', '6x^4y^6', '9x^2y^3'], 0, '3^2 = 9 and each exponent is doubled.'),
+    Q('The solution of 2^(x−1) = 32 in R is:', ['x = 6', 'x = 5', 'x = 4'], 0, '32 = 2^5, so x − 1 = 5.'),
+    Q('The value of (2 ÷ 5)^(−2) is:', ['25 ÷ 4', '4 ÷ 25', '−25 ÷ 4'], 0, 'The reciprocal squared: (5 ÷ 2)^2 = 25 ÷ 4.'),
+    Q('(x^3)^2 × x^(−1) =', ['x^5', 'x^6', 'x^4'], 0, 'x^6 × x^(−1) = x^5.'),
+    Q('The solution of 9^(2x) = 27 in R is:', ['x = 3 ÷ 4', 'x = 4 ÷ 3', 'x = 3 ÷ 2'], 0, '3^(4x) = 3^3, so 4x = 3.'),
+    Q('(−3x^2)^3 =', ['−27x^6', '27x^6', '−9x^6'], 0, '(−3)^3 = −27 and (x^2)^3 = x^6.'),
+    Q('The value of 7^0 + 7^(−1) is:', ['8 ÷ 7', '1 ÷ 7', '2'], 0, '1 + 1 ÷ 7 = 8 ÷ 7.'),
+    Q('The solution of 5^(x+2) = 1 ÷ 25 in R is:', ['x = −4', 'x = 4', 'x = −2'], 0, '1 ÷ 25 = 5^(−2), so x + 2 = −2.'),
+    Q('The volume of a cube of edge length 2x^3y^2 is:', ['8x^9y^6', '6x^9y^6', '8x^3y^2'], 0, '(2x^3y^2)^3 = 8x^9y^6.'),
+    Q('(a^2b)^3 ÷ (ab)^2 =', ['a^4b', 'a^3b', 'a^4b^2'], 0, 'a^6b^3 ÷ a^2b^2 = a^4b.'),
+    Q('The solution of 4^(3x) = 8 in R is:', ['x = 1 ÷ 2', 'x = 2', 'x = 3 ÷ 2'], 0, '2^(6x) = 2^3, so 6x = 3.'),
+    Q('(10^4)^2 ÷ (10^3 × 10^2) =', ['1000', '100', '10000'], 0, '10^8 ÷ 10^5 = 10^3.'),
+    Q('If (a^3)^n = a^15 then n =', ['5', '12', '45'], 0, '3n = 15.'),
+    Q('The set of solutions of 3^(x^2) = 81 in R is:', ['{2, −2}', '{2}', '{4, −4}'], 0, 'x^2 = 4, so x = ±2.'),
+    Q('The area of a circle of radius 2x^2 is:', ['4πx^4', '2πx^4', '4πx^2'], 0, 'π(2x^2)^2 = 4πx^4.'),
+    Q('The solution of 2^(2x+1) = 1 ÷ 8 in R is:', ['x = −2', 'x = 2', 'x = −1'], 0, '2^(2x+1) = 2^(−3), so 2x + 1 = −3.'),
+    Q('(5^2)^3 × 5^(−4) =', ['25', '125', '5'], 0, '5^6 × 5^(−4) = 5^2 = 25.'),
+    Q('Bacteria triple every hour. Starting from one bacterium, the number reaches 81 after:', ['4 hours', '3 hours', '5 hours'], 0, '3^n = 81 = 3^4, so n = 4.'),
+    Q('The solution of (1 ÷ 3)^x = 27 in R is:', ['x = −3', 'x = 3', 'x = −1'], 0, '3^(−x) = 3^3, so x = −3.'),
+    Q('(4x^2y)^2 × (x^3)^2 =', ['16x^10y^2', '16x^8y^2', '8x^10y^2'], 0, '16x^4y^2 × x^6 = 16x^10y^2.'),
+    Q('The solution of 8^(x−1) = 4^(x+1) in R is:', ['x = 5', 'x = 3', 'x = 1'], 0, '2^(3x−3) = 2^(2x+2), so 3x − 3 = 2x + 2.'),
+    Q('The value of (−1)^100 is:', ['1', '−1', '100'], 0, 'An even exponent gives a positive result.'),
+    Q('(x^2 ÷ y^3)^(−1) =', ['y^3 ÷ x^2', 'x^2 ÷ y^3', '−x^2 ÷ y^3'], 0, 'A power of −1 gives the reciprocal.'),
+    TF('(a^m)^n = a^(mn).', true, 'Multiply the exponents for a power of a power.'),
+    TF('If 2^x = 2^y then x = y.', true, 'The base is positive and not equal to 1.'),
+    TF('(−5)^3 = 125.', false, 'The exponent is odd, so (−5)^3 = −125.'),
+    TF('The equation 3^x = −9 has no solution in R.', true, 'A power of a positive base is always positive.'),
+    ESSAY('Simplify (2x^3y)^2 × (3xy^2)^3.', '(2x^3y)^2 = 4x^6y^2 and (3xy^2)^3 = 27x^3y^6. Multiplying gives 108x^9y^8.'),
+    ESSAY('Solve the equation 2^(2x−3) = 1 ÷ 16 in R.', 'Write 1 ÷ 16 = 2^(−4), so 2^(2x−3) = 2^(−4) and 2x − 3 = −4, giving 2x = −1 and x = −1 ÷ 2.')
+  ];
+}
+function realMathUnit1Deep(prefix) {
+  var base = realMathUnit1(prefix);
+  var u = prefix + '-u1';
+  base.lessons[0].questions = mathU1L1Bank(u);
+  base.lessons[0].exam = mathU1L1Exam(u);
+  base.lessons[1].questions = mathU1L2Bank(u);
+  base.lessons[1].exam = mathU1L2Exam(u);
+  base.lessons.forEach(function (l) { l.real = true; });
+  base.questions = mathU1UnitBank(u);
+  base.exam = mathU1UnitExam(u);
+  base.real = true;
+  return base;
+}
+
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : demoUnits(termId + '-social', 'الدراسات')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
@@ -9829,7 +10095,7 @@ function realMathUnit1(prefix) {
 
 /* وحدات الرياضيات في الترم الأول: الأربع وحدات من كتاب الوزارة */
 function mathUnitsT1(prefix) {
-  return [realMathUnit1(prefix), realMathUnit2(prefix), realMathUnit3(prefix), realMathUnit4(prefix)];
+  return [realMathUnit1Deep(prefix), realMathUnit2(prefix), realMathUnit3(prefix), realMathUnit4(prefix)];
 }
 /* ===== Mathematics - Term 1 - Unit 2 questions and exam ===== */
 function realMathUnit2Questions(u) {
@@ -10539,9 +10805,19 @@ function applySocialMix(subject) {
 /* ============================ الاختبارات ============================ */
 var quiz = null;
 
+function shuffleMcq(q) {
+  if (!q || q.type !== 'mcq' || !q.choices || q.choices.length < 2) return q;
+  var idx = q.choices.map(function (_, i) { return i; });
+  for (var i = idx.length - 1; i > 0; i -= 1) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = idx[i]; idx[i] = idx[j]; idx[j] = t;
+  }
+  return { type: q.type, q: q.q, choices: idx.map(function (k) { return q.choices[k]; }), correct: idx.indexOf(q.correct), why: q.why };
+}
+
 function startQuiz(key, questions, mode, backTo, backLabel, kicker) {
   quiz = {
-    key: key, questions: questions, mode: mode, index: 0,
+    key: key, questions: questions.map(shuffleMcq), mode: mode, index: 0,
     answers: questions.map(function () { return null; }),
     checked: questions.map(function () { return false; }),
     revealed: questions.map(function () { return false; }),
