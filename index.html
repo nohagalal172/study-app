@@ -7808,6 +7808,384 @@ function realMathUnit1Deep(prefix) {
   return base;
 }
 
+/* ===== Mathematics - Term 1 - Unit 2 - Lessons 1-2 extra banks (Ministry book) ===== */
+function mathU2L1Extra(u) {
+  return [
+    Q('The vertex of the curve of f(x) = x^2 − 4x + 1 is:', ['(2, −3)', '(−2, −3)', '(2, 3)'], 0, 'x = −b ÷ (2a) = 2 and f(2) = 4 − 8 + 1 = −3.'),
+    Q('The vertex of the curve of f(x) = x^2 + 6x + 5 is:', ['(−3, −4)', '(3, −4)', '(−3, 4)'], 0, 'x = −6 ÷ 2 = −3 and f(−3) = 9 − 18 + 5 = −4.'),
+    Q('The x-coordinate of the vertex of f(x) = 2x^2 − 8x + 3 is:', ['2', '−2', '4'], 0, 'x = −b ÷ (2a) = 8 ÷ 4 = 2.'),
+    Q('The vertex of the curve of f(x) = −x^2 + 4x is:', ['(2, 4)', '(−2, 4)', '(2, −4)'], 0, 'x = −4 ÷ (−2) = 2 and f(2) = −4 + 8 = 4.'),
+    Q('The minimum value of f(x) = x^2 − 2x + 5 is:', ['4', '5', '−4'], 0, 'The vertex is (1, 4) and the curve opens upward, so the minimum value is 4.'),
+    Q('The maximum value of f(x) = −x^2 + 6x − 5 is:', ['4', '−4', '3'], 0, 'The vertex is (3, 4) and the curve opens downward, so the maximum value is 4.'),
+    Q('The vertex of the curve of f(x) = (x − 2)^2 + 3 is:', ['(2, 3)', '(−2, 3)', '(2, −3)'], 0, 'In the vertex form f(x) = a(x − h)^2 + k the vertex is (h, k).'),
+    Q('The vertex of the curve of f(x) = (x + 1)^2 − 4 is:', ['(−1, −4)', '(1, −4)', '(−1, 4)'], 0, 'Here h = −1 and k = −4.'),
+    Q('The axis of symmetry of f(x) = 3(x − 1)^2 + 2 is:', ['x = 1', 'x = −1', 'y = 2'], 0, 'The axis is the vertical line through the vertex, x = h.'),
+    Q('The curve of the function that opens downward is:', ['f(x) = −2x^2 + 3x', 'f(x) = 2x^2 + 3x', 'f(x) = x^2 − 3x'], 0, 'The curve opens downward only when a < 0.'),
+    Q('The y-intercept of f(x) = (x − 3)^2 + 6 is:', ['15', '6', '9'], 0, 'f(0) = 9 + 6 = 15.'),
+    Q('The axis of symmetry of f(x) = x^2 − 4x + 1 is:', ['x = 2', 'x = −2', 'x = 4'], 0, 'x = −b ÷ (2a) = 4 ÷ 2 = 2.'),
+    Q('The vertex of the curve of f(x) = x^2 is:', ['(0, 0)', '(1, 1)', '(0, 1)'], 0, 'The simplest parabola has its vertex at the origin.'),
+    Q('The minimum value of f(x) = x^2 − 8x + 10 is:', ['−6', '10', '−4'], 0, 'The vertex is (4, −6), so the minimum value is −6.'),
+    Q('A ball moves so that its height is h(t) = −5t^2 + 20t metres. Its maximum height is:', ['20 metres', '10 metres', '40 metres'], 0, 't = −20 ÷ (−10) = 2 and h(2) = −20 + 40 = 20.'),
+    Q('A dolphin follows f(x) = −0.2x^2 + 2x. The maximum height it reaches is:', ['5 metres', '10 metres', '2 metres'], 0, 'The vertex is at x = 5 and f(5) = −5 + 10 = 5.'),
+    Q('A rectangle has perimeter 20 cm and one side x. Its area is A(x) = x(10 − x). The greatest area is:', ['25 cm^2', '20 cm^2', '50 cm^2'], 0, 'The vertex is at x = 5 and A(5) = 5 × 5 = 25.'),
+    Q('The vertex of the curve of f(x) = x^2 − 2x − 3 is:', ['(1, −4)', '(−1, −4)', '(1, 4)'], 0, 'x = 1 and f(1) = 1 − 2 − 3 = −4.'),
+    Q('The vertex of the curve of f(x) = 2x^2 + 4x + 1 is:', ['(−1, −1)', '(1, −1)', '(−1, 1)'], 0, 'x = −4 ÷ 4 = −1 and f(−1) = 2 − 4 + 1 = −1.'),
+    Q('If the vertex of a parabola is (2, −3) and a > 0, then the minimum value of the function is:', ['−3', '2', '3'], 0, 'The minimum value is the y-coordinate of the vertex.'),
+    Q('If the vertex of a parabola is (2, −3) and a < 0, then the maximum value of the function is:', ['−3', '2', '−2'], 0, 'The maximum value is the y-coordinate of the vertex.'),
+    Q('The point (3, 4) lies on the curve of f(x) = x^2 − 5x + 10 because f(3) equals:', ['4', '3', '10'], 0, 'f(3) = 9 − 15 + 10 = 4, which equals the y-coordinate.'),
+    Q('The point (1, 2) lies on the curve of f(x) = x^2 + 3x − 2 because f(1) equals:', ['2', '1', '0'], 0, 'f(1) = 1 + 3 − 2 = 2.'),
+    Q('The point (2, 5) does not lie on the curve of f(x) = x^2 − x + 1 because f(2) equals:', ['3', '5', '1'], 0, 'f(2) = 4 − 2 + 1 = 3, which is not 5.'),
+    Q('The maximum value of f(x) = −3x^2 + 6x − 1 is:', ['2', '−1', '3'], 0, 'The vertex is (1, 2) and the curve opens downward.'),
+    Q('The minimum value of f(x) = x^2 + 4x + 9 is:', ['5', '9', '4'], 0, 'The vertex is (−2, 5).'),
+    Q('The axis of symmetry of f(x) = x^2 − 10x is:', ['x = 5', 'x = −5', 'x = 10'], 0, 'x = −b ÷ (2a) = 10 ÷ 2 = 5.'),
+    Q('The vertex of the curve of f(x) = x^2 − 10x + 21 is:', ['(5, −4)', '(−5, −4)', '(5, 4)'], 0, 'x = 5 and f(5) = 25 − 50 + 21 = −4.'),
+    Q('If f(x) = 2(x + 1)^2 + 5 then the vertex of the curve is:', ['(−1, 5)', '(1, 5)', '(−1, −5)'], 0, 'Write it as 2(x − (−1))^2 + 5, so h = −1 and k = 5.'),
+    Q('The vertex form of f(x) = x^2 − 6x + 5 is:', ['(x − 3)^2 − 4', '(x − 3)^2 + 4', '(x + 3)^2 − 4'], 0, 'x^2 − 6x + 5 = (x − 3)^2 − 9 + 5 = (x − 3)^2 − 4.'),
+    Q('The curve of f(x) = x^2 − 4 is obtained from the curve of f(x) = x^2 by:', ['shifting it 4 units down', 'shifting it 4 units up', 'shifting it 4 units right'], 0, 'Subtracting a constant moves the curve vertically.'),
+    Q('The maximum value of f(x) = −x^2 + 2x − 5 is:', ['−4', '−5', '1'], 0, 'The vertex is (1, −4) and the curve opens downward.'),
+    Q('The minimum value of f(x) = x^2 − x + 1 is:', ['3 ÷ 4', '1', '1 ÷ 2'], 0, 'x = 1 ÷ 2 and f(1 ÷ 2) = 1 ÷ 4 − 1 ÷ 2 + 1 = 3 ÷ 4.'),
+    Q('If a quadratic function has a minimum at the point (3, −2) then f(3) equals:', ['−2', '3', '0'], 0, 'The vertex lies on the curve, so f(3) is the y-coordinate of the vertex.'),
+    TF('The graph of a quadratic function is a straight line.', false, 'The graph of a quadratic function is a parabola.'),
+    TF('If a > 0 in a quadratic function the curve opens upward.', true, 'The coefficient a controls the direction of opening.'),
+    TF('The vertex of f(x) = (x − 2)^2 + 3 is the point (2, 3).', true, 'In the vertex form the vertex is (h, k).'),
+    TF('The axis of symmetry of f(x) = x^2 − 4x is the line x = 2.', true, 'x = −b ÷ (2a) = 4 ÷ 2 = 2.'),
+    TF('The y-intercept of f(x) = 3x^2 − 2x + 5 is 5.', true, 'Putting x = 0 gives f(0) = c = 5.'),
+    TF('The curve of a quadratic function cuts the y-axis at two points.', false, 'It cuts the y-axis at exactly one point, (0, c).'),
+    TF('The domain of f(x) = x^2 − 3x is the set of real numbers.', true, 'The domain of every quadratic function is R.'),
+    TF('f(x) = −x^2 + 1 has a minimum value at its vertex.', false, 'Since a < 0 the curve opens downward, so it has a maximum value.'),
+    TF('The maximum value of f(x) = −x^2 + 4x is 4.', true, 'The vertex is (2, 4) and the curve opens downward.'),
+    TF('The expression x = −b ÷ (2a) gives the x-coordinate of the vertex.', true, 'It also gives the axis of symmetry.')
+  ];
+}
+function mathU2L1ExamExtra(u) {
+  return [
+    Q('The vertex of the curve of f(x) = x^2 + 2x − 3 is:', ['(−1, −4)', '(1, −4)', '(−1, 4)'], 0, 'x = −1 and f(−1) = 1 − 2 − 3 = −4.'),
+    Q('The minimum value of f(x) = 2x^2 − 8x + 1 is:', ['−7', '1', '−3'], 0, 'The vertex is (2, −7).'),
+    Q('The axis of symmetry of f(x) = x^2 + 6x is:', ['x = −3', 'x = 3', 'x = 6'], 0, 'x = −6 ÷ 2 = −3.'),
+    Q('The y-intercept of f(x) = x^2 − 7x + 2 is:', ['2', '−7', '0'], 0, 'f(0) = 2.'),
+    Q('The vertex of the curve of f(x) = −2(x − 4)^2 + 1 is:', ['(4, 1)', '(−4, 1)', '(4, −1)'], 0, 'h = 4 and k = 1.'),
+    Q('A ball follows h(t) = −5t^2 + 10t. The time at which it reaches its maximum height is:', ['1 second', '2 seconds', '5 seconds'], 0, 't = −10 ÷ (−10) = 1.'),
+    Q('The point (2, 3) lies on the curve of f(x) = x^2 − 2x + 3 because f(2) equals:', ['3', '2', '0'], 0, 'f(2) = 4 − 4 + 3 = 3.'),
+    Q('The vertex form of f(x) = x^2 + 4x + 1 is:', ['(x + 2)^2 − 3', '(x + 2)^2 + 3', '(x − 2)^2 − 3'], 0, 'x^2 + 4x + 1 = (x + 2)^2 − 4 + 1.'),
+    Q('If a < 0 and the vertex is (5, 7), the maximum value of the function is:', ['7', '5', '−7'], 0, 'The maximum value is the y-coordinate of the vertex.'),
+    Q('The minimum value of f(x) = x^2 − 6x + 11 is:', ['2', '11', '−2'], 0, 'The vertex is (3, 2).'),
+    TF('The axis of symmetry of a parabola passes through its vertex.', true, 'It is the vertical line through the vertex.'),
+    TF('The minimum value of f(x) = x^2 + 2x + 2 is 1.', true, 'The vertex is (−1, 1).')
+  ];
+}
+function mathU2L2Extra(u) {
+  return [
+    Q('The set of real zeros of f(x) = 2x + 6 is:', ['{−3}', '{3}', '{6}'], 0, '2x + 6 = 0 gives x = −3.'),
+    Q('The set of real zeros of f(x) = x^2 − 16 is:', ['{4, −4}', '{16}', '{4}'], 0, '(x − 4)(x + 4) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 − 5x + 6 is:', ['{2, 3}', '{−2, −3}', '{1, 6}'], 0, '(x − 2)(x − 3) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 2x is:', ['{0, −2}', '{2}', '{0, 2}'], 0, 'x(x + 2) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 4 is:', ['the empty set', '{2, −2}', '{2}'], 0, 'x^2 = −4 has no real solution.'),
+    Q('The set of real zeros of f(x) = x^3 − 9x is:', ['{0, 3, −3}', '{3, −3}', '{0, 9}'], 0, 'x(x − 3)(x + 3) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 − 2x − 15 is:', ['{5, −3}', '{−5, 3}', '{5, 3}'], 0, '(x − 5)(x + 3) = 0.'),
+    Q('The set of real zeros of f(x) = (x + 3)^2 is:', ['{−3}', '{3}', '{−3, 3}'], 0, 'The factor repeats, so there is one zero.'),
+    Q('The set of real zeros of f(x) = 4x − 8 is:', ['{2}', '{−2}', '{8}'], 0, '4x − 8 = 0 gives x = 2.'),
+    Q('The set of real zeros of f(x) = x^3 + x^2 is:', ['{0, −1}', '{1, −1}', '{0, 1}'], 0, 'x^2(x + 1) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 − x − 12 is:', ['{4, −3}', '{−4, 3}', '{4, 3}'], 0, '(x − 4)(x + 3) = 0.'),
+    Q('The set of real zeros of f(x) = 2x^2 − 8 is:', ['{2, −2}', '{4, −4}', '{2}'], 0, '2(x^2 − 4) = 0.'),
+    Q('The set of real zeros of f(x) = x^3 − 4x^2 is:', ['{0, 4}', '{4}', '{0, −4}'], 0, 'x^2(x − 4) = 0.'),
+    Q('The set of real zeros of f(x) = 9 − x^2 is:', ['{3, −3}', '{9}', '{3}'], 0, '(3 − x)(3 + x) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 6x + 9 is:', ['{−3}', '{3}', '{−3, 3}'], 0, '(x + 3)^2 = 0.'),
+    Q('The set of real zeros of the constant function f(x) = 5 is:', ['the empty set', '{5}', 'R'], 0, 'A constant function that is never zero has no zeros.'),
+    Q('The set of real zeros of the zero polynomial function f(x) = 0 is:', ['R', 'the empty set', '{0}'], 0, 'Every real number makes it zero.'),
+    Q('The set of real zeros of f(x) = x^2 − 3x is:', ['{0, 3}', '{3}', '{0, −3}'], 0, 'x(x − 3) = 0.'),
+    Q('The set of real zeros of f(x) = x^3 + 8 is:', ['{−2}', '{2}', '{−2, 2}'], 0, 'x^3 = −8 gives x = −2.'),
+    Q('The set of real zeros of f(x) = x^2 − 7x + 10 is:', ['{5, 2}', '{−5, −2}', '{10, 1}'], 0, '(x − 5)(x − 2) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 2x + 5 is:', ['the empty set', '{−1}', '{5}'], 0, 'x^2 + 2x + 5 = 0 has no real solution.'),
+    Q('The set of real zeros of f(x) = x^4 − 16 is:', ['{2, −2}', '{4, −4}', '{2}'], 0, '(x^2 − 4)(x^2 + 4) = 0 and the second factor has no real zeros.'),
+    Q('The set of real zeros of f(x) = x^2 − 4x + 4 is:', ['{2}', '{−2}', '{2, −2}'], 0, '(x − 2)^2 = 0.'),
+    Q('The set of real zeros of f(x) = x^3 − x is:', ['{0, 1, −1}', '{1, −1}', '{0}'], 0, 'x(x − 1)(x + 1) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 9 is:', ['the empty set', '{3, −3}', '{9}'], 0, 'x^2 = −9 has no real solution.'),
+    Q('The set of real zeros of f(x) = 2x^2 − 18 is:', ['{3, −3}', '{9}', '{3}'], 0, '2(x^2 − 9) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + x − 6 is:', ['{2, −3}', '{−2, 3}', '{6, 1}'], 0, '(x + 3)(x − 2) = 0.'),
+    Q('The set of real zeros of f(x) = −x^2 + 4 is:', ['{2, −2}', '{−4}', '{4, −4}'], 0, '4 − x^2 = 0 gives x = ±2.'),
+    Q('If (x − 2) is a factor of the polynomial f(x) then:', ['f(2) = 0', 'f(0) = 2', 'f(−2) = 0'], 0, 'A factor (x − a) corresponds to the zero a.'),
+    Q('The curve of a quadratic function that touches the x-axis at one point has:', ['one real zero', 'two real zeros', 'no real zeros'], 0, 'Touching at one point means a repeated zero.'),
+    TF('A quadratic function always has two real zeros.', false, 'It may have one repeated zero or no real zeros.'),
+    TF('The real zeros of a function are the x-coordinates of the points where its curve cuts the x-axis.', true, 'That is the graphical meaning of the zeros.'),
+    TF('If f(a) = 0 then (x − a) is a factor of f(x).', true, 'Zeros, solutions and factors are linked this way.'),
+    TF('The constant function f(x) = 7 has no real zeros.', true, 'It is never equal to zero.'),
+    TF('The zero polynomial function has the set of real numbers as its set of zeros.', true, 'Every real number is a zero of f(x) = 0.'),
+    TF('A curve that touches the x-axis at one point has one real zero.', true, 'The zero is repeated but the set of zeros has one element.'),
+    TF('The real zeros of a function are the x-coordinates of the points where its curve cuts the y-axis.', false, 'They are where the curve cuts the x-axis.'),
+    TF('If a polynomial equation has no real roots then the set of real zeros of the function is empty.', true, 'The zeros are exactly the real roots.'),
+    TF('The set of real zeros of f(x) = x^2 − 9 is {9}.', false, 'It is {3, −3}.'),
+    TF('The zeros of a polynomial function, the solutions of its equation and its factors describe the same relation.', true, 'If f(a) = 0 then x = a is a solution and (x − a) is a factor.')
+  ];
+}
+function mathU2L2ExamExtra(u) {
+  return [
+    Q('The set of real zeros of f(x) = 3x + 9 is:', ['{−3}', '{3}', '{9}'], 0, '3x + 9 = 0 gives x = −3.'),
+    Q('The set of real zeros of f(x) = x^2 − 25 is:', ['{5, −5}', '{25}', '{5}'], 0, '(x − 5)(x + 5) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 3x is:', ['{0, −3}', '{3}', '{0, 3}'], 0, 'x(x + 3) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 − 4x − 5 is:', ['{5, −1}', '{−5, 1}', '{5, 1}'], 0, '(x − 5)(x + 1) = 0.'),
+    Q('The set of real zeros of f(x) = x^2 + 1 is:', ['the empty set', '{1, −1}', '{1}'], 0, 'x^2 = −1 has no real solution.'),
+    Q('The set of real zeros of f(x) = x^3 − 4x is:', ['{0, 2, −2}', '{2, −2}', '{0, 4}'], 0, 'x(x − 2)(x + 2) = 0.'),
+    Q('The set of real zeros of the constant function f(x) = −3 is:', ['the empty set', '{−3}', 'R'], 0, 'A constant function that is never zero has no zeros.'),
+    Q('The set of real zeros of f(x) = x^2 − 6x + 9 is:', ['{3}', '{−3}', '{3, −3}'], 0, '(x − 3)^2 = 0.'),
+    Q('If f(4) = 0 for a polynomial f then (x − 4) is:', ['a factor of f(x)', 'a zero of f(x)', 'not related to f(x)'], 0, 'A zero a gives the factor (x − a).'),
+    Q('The set of real zeros of f(x) = x^2 + 5x + 6 is:', ['{−2, −3}', '{2, 3}', '{−6, −1}'], 0, '(x + 2)(x + 3) = 0.'),
+    TF('The set of real zeros of f(x) = x^2 + 4 is the empty set.', true, 'x^2 = −4 has no real solution.'),
+    TF('The real zeros of a function can be read from the points where its curve cuts the x-axis.', true, 'That is the graphical meaning of the zeros.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 2 - Lessons 3-5 extra banks (Ministry book) ===== */
+function mathU2L3Extra(u) {
+  return [
+    Q('The domain of f(x) = 1 ÷ (x − 5) is:', ['R − {5}', 'R − {−5}', 'R'], 0, 'The denominator is zero at x = 5.'),
+    Q('The domain of f(x) = (x + 3) ÷ (x^2 − 9) is:', ['R − {3, −3}', 'R − {3}', 'R − {−3}'], 0, 'x^2 − 9 = (x − 3)(x + 3).'),
+    Q('The domain of f(x) = (x^2 − 1) ÷ (x^2 + 1) is:', ['R', 'R − {1, −1}', 'R − {0}'], 0, 'x^2 + 1 has no real zeros.'),
+    Q('The domain of f(x) = 5 ÷ (x^2 + 4) is:', ['R', 'R − {2, −2}', 'R − {0}'], 0, 'The denominator has no real zeros.'),
+    Q('The domain of f(x) = 2x ÷ (x^2 − 5x + 6) is:', ['R − {2, 3}', 'R − {−2, −3}', 'R − {6}'], 0, 'x^2 − 5x + 6 = (x − 2)(x − 3).'),
+    Q('The simplest form of (x^2 − 9) ÷ (x + 3) is:', ['x − 3', 'x + 3', 'x^2 − 3'], 0, 'Cancel the common factor (x + 3); the domain is R − {−3}.'),
+    Q('The simplest form of (x^2 + 5x + 6) ÷ (x + 2) is:', ['x + 3', 'x + 2', 'x^2 + 3'], 0, 'The numerator is (x + 2)(x + 3).'),
+    Q('The simplest form of (x^2 − x − 6) ÷ (x − 3) is:', ['x + 2', 'x − 2', 'x + 3'], 0, 'The numerator is (x − 3)(x + 2).'),
+    Q('If f(x) = (x^2 − 25) ÷ (x − 5) then f(5) is:', ['undefined', '0', '10'], 0, '5 is not in the domain, so the function is undefined there.'),
+    Q('The simplest form of (2x^2 − 8) ÷ (x − 2) is:', ['2x + 4', '2x − 4', 'x + 4'], 0, '2(x^2 − 4) ÷ (x − 2) = 2(x + 2).'),
+    Q('The simplest form of (x^3 − x) ÷ x is:', ['x^2 − 1', 'x^2', 'x^2 − x'], 0, 'x(x^2 − 1) ÷ x = x^2 − 1, with the domain R − {0}.'),
+    Q('The simplest form of (x^2 + 2x) ÷ x^2 is:', ['(x + 2) ÷ x', 'x + 2', '(x + 2) ÷ x^2'], 0, 'Cancel one factor of x.'),
+    Q('If f(x) = (x + 2) ÷ (x^2 + x − 6) then f(0) is:', ['−1 ÷ 3', '1 ÷ 3', 'undefined'], 0, 'f(0) = 2 ÷ (−6) = −1 ÷ 3.'),
+    Q('The domain of f(x) = (x − 1) ÷ (x^2 − 1) is:', ['R − {1, −1}', 'R − {1}', 'R'], 0, 'Both zeros of the denominator are excluded.'),
+    Q('The simplest form of (x^2 − 4x + 4) ÷ (x − 2) is:', ['x − 2', 'x + 2', 'x^2 − 2'], 0, 'The numerator is (x − 2)^2.'),
+    Q('The domain of f(x) = 3x ÷ (x^2 + 9) is:', ['R', 'R − {3, −3}', 'R − {0}'], 0, 'x^2 + 9 has no real zeros.'),
+    Q('The simplest form of 6x^2 ÷ (2x) is:', ['3x', '3x^2', '4x'], 0, '6 ÷ 2 = 3 and x^2 ÷ x = x.'),
+    Q('The simplest form of (x^2 − 7x + 12) ÷ (x − 4) is:', ['x − 3', 'x + 3', 'x − 4'], 0, 'The numerator is (x − 4)(x − 3).'),
+    Q('The simplest form of (x^2 + 3x − 10) ÷ (x − 2) is:', ['x + 5', 'x − 5', 'x + 2'], 0, 'The numerator is (x + 5)(x − 2).'),
+    Q('If f(x) = (x + 1) ÷ (x − 1) then f(−1) equals:', ['0', 'undefined', '−1'], 0, 'f(−1) = 0 ÷ (−2) = 0.'),
+    Q('The domain of f(x) = (x + 4) ÷ (x^2 − 16) is:', ['R − {4, −4}', 'R − {4}', 'R − {−4}'], 0, 'x^2 − 16 = (x − 4)(x + 4).'),
+    Q('The simplest form of (x^3 + 8) ÷ (x + 2) is:', ['x^2 − 2x + 4', 'x^2 + 2x + 4', 'x^2 − 4'], 0, 'x^3 + 8 = (x + 2)(x^2 − 2x + 4).'),
+    Q('The domain of f(x) = 1 ÷ (x^2 − 3x) is:', ['R − {0, 3}', 'R − {3}', 'R − {0, −3}'], 0, 'x(x − 3) = 0 gives x = 0 or x = 3.'),
+    Q('The simplest form of (x^2 − 1) ÷ (x^2 − x) is:', ['(x + 1) ÷ x', '(x − 1) ÷ x', 'x + 1'], 0, 'Cancel the common factor (x − 1).'),
+    Q('If f(x) = (x^2 − 9) ÷ (x − 3) then f(3) is:', ['undefined', '0', '6'], 0, '3 is excluded from the domain.'),
+    Q('The simplest form of (x^2 + 6x + 9) ÷ (x + 3) is:', ['x + 3', 'x − 3', 'x^2 + 3'], 0, 'The numerator is (x + 3)^2.'),
+    Q('The domain of f(x) = x ÷ (x^2 − 4) is:', ['R − {2, −2}', 'R − {2}', 'R'], 0, 'x^2 − 4 = (x − 2)(x + 2).'),
+    Q('The simplest form of (3x^2 − 3) ÷ (x − 1) is:', ['3(x + 1)', '3(x − 1)', '3x'], 0, '3(x^2 − 1) ÷ (x − 1) = 3(x + 1).'),
+    Q('If f(x) = (x^2 + 2x − 3) ÷ (x − 1) then f(1) is:', ['undefined', '0', '4'], 0, 'The denominator is zero at x = 1.'),
+    Q('The domain of f(x) = (2x + 1) ÷ (x^2 + 2x + 1) is:', ['R − {−1}', 'R − {1}', 'R'], 0, 'x^2 + 2x + 1 = (x + 1)^2.'),
+    TF('A rational algebraic function is the quotient of two polynomial functions.', true, 'That is its definition, with the denominator not the zero polynomial.'),
+    TF('The domain of a rational function is the set of real numbers except the zeros of the numerator.', false, 'It excludes the zeros of the denominator.'),
+    TF('After cancelling a common factor the excluded values stay excluded from the domain.', true, 'The domain is the domain of the original function.'),
+    TF('A rational algebraic function is undefined at any value that makes the denominator zero.', true, 'The quotient is not defined there.'),
+    TF('If the denominator of a rational function has no real zeros then its domain is R.', true, 'There are no values to exclude.'),
+    TF('The function (x^2 − 4) ÷ (x − 2) equals x + 2 for every real value of x.', false, 'It is undefined at x = 2.'),
+    TF('To simplify a rational algebraic function we factorize the numerator and the denominator.', true, 'Then the common factors are cancelled.'),
+    TF('The numerator of a rational algebraic function may be zero.', true, 'Only the denominator is restricted.'),
+    TF('A rational algebraic function can have the empty set as its domain.', false, 'The domain is R except finitely many values, so it is never empty.'),
+    TF('The domain must be stated together with the simplest form of the function.', true, 'An answer without the domain is incomplete.')
+  ];
+}
+function mathU2L3ExamExtra(u) {
+  return [
+    Q('The domain of f(x) = (x − 2) ÷ (x^2 − 4) is:', ['R − {2, −2}', 'R − {2}', 'R'], 0, 'Both zeros of the denominator are excluded.'),
+    Q('The simplest form of (x^2 − 16) ÷ (x − 4) is:', ['x + 4', 'x − 4', 'x^2 + 4'], 0, 'The numerator is (x − 4)(x + 4).'),
+    Q('The simplest form of (x^2 + 7x + 12) ÷ (x + 3) is:', ['x + 4', 'x − 4', 'x + 3'], 0, 'The numerator is (x + 3)(x + 4).'),
+    Q('The domain of f(x) = 4 ÷ (x^2 + 1) is:', ['R', 'R − {1, −1}', 'R − {0}'], 0, 'x^2 + 1 has no real zeros.'),
+    Q('If f(x) = (x^2 − 1) ÷ (x + 1) then f(−1) is:', ['undefined', '0', '−2'], 0, '−1 is not in the domain.'),
+    Q('The domain of f(x) = (x + 1) ÷ (x^2 − x) is:', ['R − {0, 1}', 'R − {1}', 'R − {0, −1}'], 0, 'x(x − 1) = 0.'),
+    Q('The simplest form of (x^2 − 2x) ÷ x is:', ['x − 2', 'x + 2', 'x^2 − 2'], 0, 'x(x − 2) ÷ x = x − 2 with x ≠ 0.'),
+    Q('The domain of f(x) = (x^2 + 2) ÷ (x^2 − 2x + 1) is:', ['R − {1}', 'R − {−1}', 'R'], 0, '(x − 1)^2 = 0 gives x = 1.'),
+    Q('The simplest form of (x^2 − 5x + 6) ÷ (x − 2) is:', ['x − 3', 'x + 3', 'x − 2'], 0, 'The numerator is (x − 2)(x − 3).'),
+    Q('If f(x) = (x + 5) ÷ (x^2 − 25) then f(0) is:', ['−1 ÷ 5', '1 ÷ 5', 'undefined'], 0, 'f(0) = 5 ÷ (−25) = −1 ÷ 5.'),
+    TF('The domain of f(x) = 1 ÷ (x^2 + 9) is R.', true, 'x^2 + 9 has no real zeros.'),
+    TF('Simplifying a rational function can change its domain.', false, 'The domain of the original function stays the same.')
+  ];
+}
+function mathU2L4Extra(u) {
+  return [
+    Q('The common domain of f(x) = 1 ÷ (x − 3) and g(x) = 1 ÷ (x + 4) is:', ['R − {3, −4}', 'R − {3}', 'R − {−4}'], 0, 'Every value excluded by either function is removed.'),
+    Q('The domain of f(x) = x ÷ (x^2 + 1) is:', ['R', 'R − {1, −1}', 'R − {0}'], 0, 'The denominator has no real zeros.'),
+    Q('The common domain of f(x) = x ÷ (x^2 − 4) and g(x) = 1 ÷ (x − 2) is:', ['R − {2, −2}', 'R − {2}', 'R − {−2}'], 0, 'The union of the excluded values is {2, −2}.'),
+    Q('The common domain of f(x) = 1 ÷ (x^2 − 1) and g(x) = 1 ÷ (x^2 − 4) is:', ['R − {1, −1, 2, −2}', 'R − {1, 2}', 'R − {4, 1}'], 0, 'All four values are excluded.'),
+    Q('The functions f(x) = (x^2 − 1) ÷ (x − 1) and g(x) = x + 1 are:', ['not equivalent, because their domains differ', 'equivalent', 'equivalent only for positive x'], 0, 'f excludes x = 1 while g is defined there.'),
+    Q('The functions f(x) = 2x ÷ 2 and g(x) = x are:', ['equivalent', 'not equivalent', 'equivalent only at x = 0'], 0, 'Both have domain R and the same values.'),
+    Q('The functions f(x) = (x^2 − 9) ÷ (x + 3) and g(x) = x − 3 are:', ['not equivalent, because f excludes −3', 'equivalent', 'equivalent only for x > 0'], 0, 'The domains differ.'),
+    Q('The functions f(x) = (x^2 + 2x) ÷ x and g(x) = x + 2 are:', ['not equivalent, because f excludes 0', 'equivalent', 'equivalent only at x = 1'], 0, 'The domains differ.'),
+    Q('The functions f(x) = 1 ÷ x and g(x) = x ÷ x^2 are:', ['equivalent', 'not equivalent', 'equivalent only for x > 0'], 0, 'Both have domain R − {0} and the same values.'),
+    Q('The common domain of f(x) = (x + 1) ÷ (x^2 − 9) and g(x) = x ÷ (x^2 + 4) is:', ['R − {3, −3}', 'R − {3}', 'R'], 0, 'The second denominator excludes nothing.'),
+    Q('The common domain of f(x) = 1 ÷ x and g(x) = 1 ÷ x^2 is:', ['R − {0}', 'R', 'R − {0, 1}'], 0, 'Both exclude 0.'),
+    Q('The common domain of f(x) = x ÷ (x − 1) and g(x) = x ÷ (x + 1) is:', ['R − {1, −1}', 'R − {1}', 'R − {−1}'], 0, 'Both values are excluded.'),
+    Q('The domain of f(x) = (x + 2) ÷ (x^2 + 2x + 1) is:', ['R − {−1}', 'R − {1}', 'R'], 0, '(x + 1)^2 = 0 gives x = −1.'),
+    Q('The domain of f(x) = 3 ÷ (x^2 − x − 6) is:', ['R − {3, −2}', 'R − {−3, 2}', 'R − {6}'], 0, 'x^2 − x − 6 = (x − 3)(x + 2).'),
+    Q('The domain of f(x) = x ÷ (x^2 − 5x + 6) is:', ['R − {2, 3}', 'R − {−2, −3}', 'R − {6}'], 0, 'x^2 − 5x + 6 = (x − 2)(x − 3).'),
+    Q('The functions f(x) = (x^2 − 4) ÷ (x + 2) and g(x) = x − 2 are:', ['not equivalent, because f excludes −2', 'equivalent', 'equivalent only for x > 2'], 0, 'The domains differ.'),
+    Q('The functions f(x) = (x^2 − 16) ÷ (x − 4) and g(x) = x + 4 are:', ['not equivalent, because f excludes 4', 'equivalent', 'equivalent only for x < 4'], 0, 'The domains differ.'),
+    Q('The common domain of f(x) = 1 ÷ (x^2 + 1) and g(x) = 1 ÷ (x − 2) is:', ['R − {2}', 'R', 'R − {2, −2}'], 0, 'Only 2 is excluded.'),
+    Q('The common domain of f(x) = x ÷ (x^2 − 1), g(x) = x ÷ (x^2 − 4) and h(x) = x ÷ (x^2 − 9) is:', ['R − {1, −1, 2, −2, 3, −3}', 'R − {1, 2, 3}', 'R'], 0, 'All six values are excluded.'),
+    Q('The domain of f(x) = x^2 ÷ (x^2 + 3) is:', ['R', 'R − {3, −3}', 'R − {0}'], 0, 'The denominator has no real zeros.'),
+    Q('The functions f(x) = 1 ÷ (x − 2) and g(x) = (x + 2) ÷ (x^2 − 4) are:', ['not equivalent, because g excludes −2 as well', 'equivalent', 'equivalent only for x > 2'], 0, 'The domains differ by the value −2.'),
+    Q('The functions f(x) = (x^2 − 25) ÷ (x − 5) and g(x) = x + 5 are:', ['not equivalent, because f excludes 5', 'equivalent', 'equivalent only for x > 5'], 0, 'The domains differ.'),
+    Q('The functions f(x) = x^2 ÷ x and g(x) = x are:', ['not equivalent, because f excludes 0', 'equivalent', 'equivalent only for x > 0'], 0, 'The domains differ.'),
+    Q('The common domain of f(x) = 1 ÷ (x − 1) and g(x) = 1 ÷ (x − 1)^2 is:', ['R − {1}', 'R', 'R − {1, −1}'], 0, 'Both exclude 1.'),
+    Q('If D(f) = R − {2} and D(g) = R − {3} then the common domain is:', ['R − {2, 3}', 'R − {2}', 'R'], 0, 'The union of the excluded values is removed.'),
+    Q('Two rational functions are equivalent when:', ['they have the same domain and the same value for every x in it', 'they have the same simplest form', 'their denominators are equal'], 0, 'Both conditions are required.'),
+    Q('To prove that two rational functions are equivalent we:', ['simplify both and compare the simplest forms and the domains', 'compare the numerators only', 'substitute one value of x'], 0, 'Both the rule and the domain must match.'),
+    Q('The domain of f(x) = (x − 3) ÷ (x^2 + 4) is:', ['R', 'R − {3}', 'R − {2, −2}'], 0, 'The denominator has no real zeros.'),
+    Q('The common domain of f(x) = 1 ÷ (x + 5) and g(x) = x ÷ (x^2 + 1) is:', ['R − {−5}', 'R', 'R − {5}'], 0, 'Only −5 is excluded.'),
+    Q('The domain of f(x) = (x − 1) ÷ (x^2 + 5) is:', ['R', 'R − {1}', 'R − {1, −1}'], 0, 'The denominator has no real zeros, so the domain is R.'),
+    TF('The common domain of two rational functions is the intersection of their domains.', true, 'It is the set of values where both are defined.'),
+    TF('Two rational functions are equivalent only if their simplest forms and their domains are equal.', true, 'Both conditions are needed.'),
+    TF('A function whose denominator has no real zeros does not restrict the common domain.', true, 'It excludes no values.'),
+    TF('Two rational functions with the same rule are always equivalent.', false, 'Their domains may differ.'),
+    TF('The common domain can exclude more values than the domain of either function alone.', true, 'It removes every value excluded by any of them.'),
+    TF('The domain of a rational function excludes the zeros of its denominator.', true, 'The function is undefined there.'),
+    TF('To prove equivalence we simplify both functions and compare them.', true, 'Then the domains are compared as well.'),
+    TF('Operations on rational functions need the common domain of the functions.', true, 'The operation is defined only where both are defined.'),
+    TF('If the domains of two rational functions differ then they are not equivalent.', true, 'Equivalence requires equal domains.'),
+    TF('The common domain of two rational functions can be the empty set.', false, 'Only finitely many values are excluded, so real numbers remain.')
+  ];
+}
+function mathU2L4ExamExtra(u) {
+  return [
+    Q('The common domain of f(x) = 1 ÷ (x − 2) and g(x) = 1 ÷ (x + 5) is:', ['R − {2, −5}', 'R − {2}', 'R − {−5}'], 0, 'Both values are excluded.'),
+    Q('The domain of f(x) = x ÷ (x^2 + 9) is:', ['R', 'R − {3, −3}', 'R − {0}'], 0, 'The denominator has no real zeros.'),
+    Q('The functions f(x) = (x^2 − 36) ÷ (x − 6) and g(x) = x + 6 are:', ['not equivalent, because f excludes 6', 'equivalent', 'equivalent only for x > 6'], 0, 'The domains differ.'),
+    Q('The common domain of f(x) = 1 ÷ (x^2 − 9) and g(x) = 1 ÷ (x + 3) is:', ['R − {3, −3}', 'R − {3}', 'R − {−3}'], 0, 'The union of the excluded values.'),
+    Q('The domain of f(x) = (x + 1) ÷ (x^2 − 6x + 9) is:', ['R − {3}', 'R − {−3}', 'R'], 0, '(x − 3)^2 = 0 gives x = 3.'),
+    Q('The functions f(x) = 3x ÷ 3 and g(x) = x are:', ['equivalent', 'not equivalent', 'equivalent only at x = 1'], 0, 'Same domain and same values.'),
+    Q('The common domain of f(x) = x ÷ (x^2 − 1) and g(x) = x ÷ (x^2 + 1) is:', ['R − {1, −1}', 'R − {1}', 'R'], 0, 'The second function excludes nothing.'),
+    Q('The functions f(x) = (x^2 − 1) ÷ (x + 1) and g(x) = x − 1 are:', ['not equivalent, because f excludes −1', 'equivalent', 'equivalent only for x > 0'], 0, 'The domains differ.'),
+    Q('The common domain of f(x) = 1 ÷ (x − 4) and g(x) = 1 ÷ (x − 4)^2 is:', ['R − {4}', 'R', 'R − {4, −4}'], 0, 'Both exclude 4.'),
+    Q('The domain of f(x) = 2 ÷ (x^2 + 2x + 5) is:', ['R', 'R − {−1}', 'R − {5}'], 0, 'The denominator has no real zeros.'),
+    TF('Equivalence of two rational functions requires equal domains and equal values.', true, 'Both conditions must hold.'),
+    TF('The common domain is the intersection of the domains of the functions.', true, 'It contains the values where all are defined.')
+  ];
+}
+function mathU2L5Extra(u) {
+  return [
+    Q('(x ÷ (x + 2)) × ((x + 2) ÷ (x − 1)) in simplest form is:', ['x ÷ (x − 1)', 'x ÷ (x + 2)', '1'], 0, 'Cancel the common factor (x + 2).'),
+    Q('(x^2 ÷ (x + 1)) ÷ (x ÷ (x + 1)) in simplest form is:', ['x', 'x^2', '1'], 0, 'Multiply by the reciprocal: (x^2 ÷ (x + 1)) × ((x + 1) ÷ x) = x.'),
+    Q('1 ÷ x + 1 ÷ (x + 2) in simplest form is:', ['(2x + 2) ÷ (x^2 + 2x)', '(2x + 2) ÷ (2x + 2)', '2 ÷ (2x + 2)'], 0, 'The LCD is x(x + 2), so the numerator is (x + 2) + x.'),
+    Q('1 ÷ x − 1 ÷ (x + 1) in simplest form is:', ['1 ÷ (x^2 + x)', '1 ÷ (2x + 1)', '(2x + 1) ÷ (x^2 + x)'], 0, 'The numerator is (x + 1) − x = 1.'),
+    Q('2 ÷ (x + 1) + 3 ÷ (x + 1) in simplest form is:', ['5 ÷ (x + 1)', '5 ÷ (2x + 2)', '6 ÷ (x + 1)'], 0, 'The denominators are equal, so add the numerators.'),
+    Q('(x ÷ (x − 3)) × ((x − 3) ÷ x) in simplest form is:', ['1', 'x', 'x ÷ (x − 3)'], 0, 'Every factor cancels.'),
+    Q('(1 ÷ (x − 1)) ÷ (1 ÷ (x − 1)) in simplest form is:', ['1', '0', '(x − 1)^2'], 0, 'A quantity divided by itself is 1.'),
+    Q('3 ÷ x + 2 ÷ x in simplest form is:', ['5 ÷ x', '5 ÷ 2x', '6 ÷ x'], 0, 'Add the numerators over the same denominator.'),
+    Q('x ÷ (x + 1) − x ÷ (x + 1) in simplest form is:', ['0', '1', '2x ÷ (x + 1)'], 0, 'The two terms are equal, so the difference is zero.'),
+    Q('((x^2 − 1) ÷ x) × (x ÷ (x − 1)) in simplest form is:', ['x + 1', 'x − 1', 'x^2 + 1'], 0, 'Cancel x and (x − 1).'),
+    Q('The least common denominator of 1 ÷ (x − 1) and 1 ÷ (x + 2) is:', ['(x − 1)(x + 2)', '(x − 1)', '(x + 2)'], 0, 'The two denominators have no common factor.'),
+    Q('The least common denominator of 2 ÷ x^2 and 3 ÷ x is:', ['x^2', 'x', 'x^3'], 0, 'x^2 is the least common multiple of x^2 and x.'),
+    Q('1 ÷ (x^2 − 1) + 1 ÷ (x − 1) in simplest form is:', ['(x + 2) ÷ ((x − 1)(x + 1))', '(x + 2) ÷ (x^2 − 1)', '(2x + 1) ÷ (x^2 − 1)'], 0, 'The LCD is (x − 1)(x + 1) and the numerator is 1 + (x + 1).'),
+    Q('(2 ÷ x) × (x ÷ 4) in simplest form is:', ['1 ÷ 2', '2 ÷ 4x', '8 ÷ x^2'], 0, 'Cancel x and simplify 2 ÷ 4.'),
+    Q('(x ÷ (x + 1)) ÷ (x^2 ÷ (x + 1)) in simplest form is:', ['1 ÷ x', 'x', 'x^2'], 0, 'Multiply by the reciprocal to get x ÷ x^2 = 1 ÷ x.'),
+    Q('1 ÷ (x + 3) − 1 ÷ (x + 3) in simplest form is:', ['0', '1', '2 ÷ (x + 3)'], 0, 'Equal terms subtract to zero.'),
+    Q('The domain of 1 ÷ x + 1 ÷ (x + 1) is:', ['R − {0, −1}', 'R − {0}', 'R − {−1}'], 0, 'Both denominators must not be zero.'),
+    Q('The domain of (x ÷ (x − 2)) × ((x − 2) ÷ (x + 2)) is:', ['R − {2, −2}', 'R − {2}', 'R − {−2}'], 0, 'Both original denominators are excluded.'),
+    Q('((x^2 − 4) ÷ x) ÷ ((x − 2) ÷ x) in simplest form is:', ['x + 2', 'x − 2', '1'], 0, 'Multiply by the reciprocal: (x^2 − 4) ÷ (x − 2) = x + 2.'),
+    Q('(x^2 ÷ (x − 1)) × ((x − 1) ÷ x) in simplest form is:', ['x', 'x^2', '1 ÷ x'], 0, 'Cancel (x − 1) and one factor of x.'),
+    Q('1 ÷ (x − 2) + 1 ÷ (2 − x) in simplest form is:', ['0', '2 ÷ (x − 2)', '1 ÷ (x − 2)'], 0, 'Since 2 − x = −(x − 2) the two terms cancel.'),
+    Q('To divide one rational fraction by another we:', ['multiply the first by the reciprocal of the second', 'divide the numerators and divide the denominators', 'cross add the fractions'], 0, 'That is the rule for division of fractions.'),
+    Q('The least common multiple of x and x^2 is:', ['x^2', 'x', 'x^3'], 0, 'The higher power contains the lower one.'),
+    Q('3 ÷ (x − 1) + 2 ÷ (1 − x) in simplest form is:', ['1 ÷ (x − 1)', '5 ÷ (x − 1)', '−1 ÷ (x − 1)'], 0, 'Write the second term as −2 ÷ (x − 1), so the sum is 1 ÷ (x − 1).'),
+    Q('(x ÷ (x + 1))^2 × ((x + 1)^2 ÷ x) in simplest form is:', ['x', 'x^2', '1'], 0, 'Cancel (x + 1)^2 and one factor of x.'),
+    Q('(1 ÷ x + 1) ÷ (1 ÷ x) in simplest form is:', ['1 + x', '1 ÷ x', 'x'], 0, 'Multiply by x: (1 + x) ÷ 1.'),
+    Q('2 ÷ x^2 − 1 ÷ x^2 in simplest form is:', ['1 ÷ x^2', '1 ÷ (2x^2)', '3 ÷ x^2'], 0, 'Subtract the numerators over the same denominator.'),
+    Q('((x^2 − 9) ÷ (x + 3)) × (1 ÷ (x − 3)) in simplest form is:', ['1', 'x − 3', 'x + 3'], 0, 'The first fraction simplifies to x − 3, which cancels.'),
+    Q('(1 ÷ (x − 1)) × (x − 1) in simplest form is:', ['1', 'x − 1', '0'], 0, 'A factor cancels with the same factor.'),
+    Q('The domain of 2 ÷ (x^2 − 1) − 1 ÷ (x − 1) is:', ['R − {1, −1}', 'R − {1}', 'R − {−1}'], 0, 'Both denominators are considered.'),
+    TF('To divide two rational fractions we multiply the first by the reciprocal of the second.', true, 'This follows the rule for numerical fractions.'),
+    TF('To add fractions with different denominators we use the least common denominator.', true, 'Each fraction is rewritten with the LCD.'),
+    TF('To multiply two rational fractions we multiply the numerators and the denominators then cancel.', true, 'Then the result is simplified.'),
+    TF('The domain excludes every value that makes any of the original denominators zero.', true, 'All original denominators count.'),
+    TF('To add two rational fractions we add the numerators and add the denominators.', false, 'A common denominator is needed first.'),
+    TF('Factorizing the denominators helps in finding the least common denominator.', true, 'The common factors become visible.'),
+    TF('The final answer of an operation on rational fractions must be simplified.', true, 'An unsimplified answer is incomplete.'),
+    TF('The domain may be ignored when the answer is written in its simplest form.', false, 'The domain must be stated with the answer.'),
+    TF('(x ÷ (x + 1)) × ((x + 1) ÷ (x − 3)) simplifies to x ÷ (x − 3).', true, 'The factor (x + 1) cancels.'),
+    TF('1 ÷ x + 1 ÷ (x + 1) equals 2 ÷ (2x + 1).', false, 'It equals (2x + 1) ÷ (x^2 + x).')
+  ];
+}
+function mathU2L5ExamExtra(u) {
+  return [
+    Q('(x ÷ (x + 3)) × ((x + 3) ÷ (x − 2)) in simplest form is:', ['x ÷ (x − 2)', 'x ÷ (x + 3)', '1'], 0, 'Cancel the factor (x + 3).'),
+    Q('1 ÷ x + 1 ÷ (x + 3) in simplest form is:', ['(2x + 3) ÷ (x^2 + 3x)', '(2x + 3) ÷ (2x + 3)', '2 ÷ (2x + 3)'], 0, 'The LCD is x(x + 3) and the numerator is (x + 3) + x.'),
+    Q('1 ÷ x − 1 ÷ (x + 2) in simplest form is:', ['2 ÷ (x^2 + 2x)', '2 ÷ (2x + 2)', '(2x + 2) ÷ (x^2 + 2x)'], 0, 'The numerator is (x + 2) − x = 2.'),
+    Q('The least common denominator of 3 ÷ (x + 1) and 2 ÷ (x − 4) is:', ['(x + 1)(x − 4)', '(x + 1)', '(x − 4)'], 0, 'The denominators share no factor.'),
+    Q('(x^2 ÷ (x − 2)) ÷ (x ÷ (x − 2)) in simplest form is:', ['x', 'x^2', '1'], 0, 'Multiply by the reciprocal to get x.'),
+    Q('4 ÷ x − 1 ÷ x in simplest form is:', ['3 ÷ x', '3 ÷ 2x', '5 ÷ x'], 0, 'Subtract the numerators.'),
+    Q('The domain of 1 ÷ (x + 1) + 1 ÷ (x − 1) is:', ['R − {−1, 1}', 'R − {1}', 'R − {−1}'], 0, 'Both denominators must not be zero.'),
+    Q('((x^2 − 1) ÷ x) × (x ÷ (x + 1)) in simplest form is:', ['x − 1', 'x + 1', 'x^2 − 1'], 0, 'Cancel x and (x + 1).'),
+    Q('1 ÷ (x − 3) + 1 ÷ (3 − x) in simplest form is:', ['0', '2 ÷ (x − 3)', '1 ÷ (x − 3)'], 0, 'The second term is the negative of the first.'),
+    Q('(2 ÷ (x + 1)) ÷ (4 ÷ (x + 1)) in simplest form is:', ['1 ÷ 2', '2', '8 ÷ (x + 1)^2'], 0, 'Multiply by the reciprocal: 2 ÷ 4.'),
+    TF('To subtract two rational fractions we use the least common denominator.', true, 'Then the numerators are subtracted.'),
+    TF('((x^2 − 4) ÷ x) ÷ ((x + 2) ÷ x) simplifies to x − 2.', true, 'Multiply by the reciprocal and cancel.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 2 - review bank, unit exam, deep wrapper ===== */
+function mathU2Mixed(u) {
+  return [
+    Q('The vertex of the curve of f(x) = x^2 − 6x + 8 is:', ['(3, −1)', '(−3, −1)', '(3, 1)'], 0, 'x = 3 and f(3) = 9 − 18 + 8 = −1.'),
+    Q('The set of real zeros of f(x) = x^2 − 6x + 8 is:', ['{2, 4}', '{−2, −4}', '{2, −4}'], 0, '(x − 2)(x − 4) = 0.'),
+    Q('The domain of f(x) = (x^2 − 1) ÷ (x^2 + 2x + 1) is:', ['R − {−1}', 'R − {1}', 'R − {1, −1}'], 0, 'The denominator is (x + 1)^2, which is zero at x = −1.'),
+    Q('The simplest form of (x^2 − 9) ÷ (x^2 − 3x) is:', ['(x + 3) ÷ x', '(x − 3) ÷ x', 'x + 3'], 0, 'Cancel the common factor (x − 3).'),
+    Q('The common domain of f(x) = 1 ÷ (x − 1) and g(x) = 1 ÷ (x + 2) is:', ['R − {1, −2}', 'R − {1}', 'R − {−2}'], 0, 'Both values are excluded.'),
+    Q('1 ÷ (x + 1) + 1 ÷ (x − 1) in simplest form is:', ['2x ÷ (x^2 − 1)', '2x ÷ (2x)', '(2x + 2) ÷ (x^2 − 1)'], 0, 'The numerator is (x − 1) + (x + 1) = 2x.'),
+    Q('The maximum value of f(x) = −2x^2 + 8x − 3 is:', ['5', '−3', '2'], 0, 'The vertex is (2, 5) and the curve opens downward.'),
+    Q('The set of real zeros of f(x) = x^3 − 2x^2 − 3x is:', ['{0, 3, −1}', '{3, −1}', '{0, 3}'], 0, 'x(x − 3)(x + 1) = 0.'),
+    Q('The functions f(x) = (x^2 − 16) ÷ (x − 4) and g(x) = x + 4 are:', ['not equivalent, because f excludes 4', 'equivalent', 'equivalent only for x > 4'], 0, 'The domains differ.'),
+    Q('The domain of f(x) = 2 ÷ (x^2 + 4) is:', ['R', 'R − {2, −2}', 'R − {0}'], 0, 'The denominator has no real zeros.')
+  ];
+}
+function mathU2UnitBank(base) {
+  var out = [];
+  base.lessons.forEach(function (l) { out = out.concat(l.questions.slice(0, 22)); });
+  return out.concat(mathU2Mixed(base.id));
+}
+function mathU2UnitExam(u) {
+  return [
+    Q('The vertex of the curve of f(x) = x^2 + 8x + 7 is:', ['(−4, −9)', '(4, −9)', '(−4, 9)'], 0, 'x = −4 and f(−4) = 16 − 32 + 7 = −9.'),
+    Q('The minimum value of f(x) = x^2 − 10x + 30 is:', ['5', '30', '−5'], 0, 'The vertex is (5, 5).'),
+    Q('The set of real zeros of f(x) = x^2 + 5x − 14 is:', ['{2, −7}', '{−2, 7}', '{7, 2}'], 0, '(x − 2)(x + 7) = 0.'),
+    Q('The set of real zeros of f(x) = x^3 − 16x is:', ['{0, 4, −4}', '{4, −4}', '{0, 16}'], 0, 'x(x − 4)(x + 4) = 0.'),
+    Q('The domain of f(x) = (x + 2) ÷ (x^2 − x − 2) is:', ['R − {2, −1}', 'R − {−2, 1}', 'R − {2}'], 0, 'x^2 − x − 2 = (x − 2)(x + 1).'),
+    Q('The simplest form of (x^2 + 8x + 16) ÷ (x + 4) is:', ['x + 4', 'x − 4', 'x^2 + 4'], 0, 'The numerator is (x + 4)^2.'),
+    Q('The domain of f(x) = 5 ÷ (x^2 + 2x + 2) is:', ['R', 'R − {−1}', 'R − {2}'], 0, 'The denominator has no real zeros.'),
+    Q('The common domain of f(x) = 1 ÷ (x − 5) and g(x) = 1 ÷ (x^2 − 25) is:', ['R − {5, −5}', 'R − {5}', 'R − {−5}'], 0, 'Both values are excluded.'),
+    Q('The functions f(x) = (x^2 − 1) ÷ (x − 1) and g(x) = x + 1 are:', ['not equivalent, because f excludes 1', 'equivalent', 'equivalent only for x > 0'], 0, 'The domains differ.'),
+    Q('1 ÷ x + 1 ÷ (x + 4) in simplest form is:', ['(2x + 4) ÷ (x^2 + 4x)', '(2x + 4) ÷ (2x + 4)', '2 ÷ (2x + 4)'], 0, 'The numerator is (x + 4) + x.'),
+    Q('(x ÷ (x + 2)) ÷ (x^2 ÷ (x + 2)) in simplest form is:', ['1 ÷ x', 'x', '1'], 0, 'Multiply by the reciprocal: x ÷ x^2 = 1 ÷ x.'),
+    Q('The domain of f(x) = 3 ÷ (x^2 − x − 12) is:', ['R − {4, −3}', 'R − {−4, 3}', 'R − {12}'], 0, 'x^2 − x − 12 = (x − 4)(x + 3).'),
+    Q('The simplest form of (2x^2 − 18) ÷ (x − 3) is:', ['2(x + 3)', '2(x − 3)', '2x'], 0, '2(x^2 − 9) ÷ (x − 3) = 2(x + 3).'),
+    Q('The vertex of the curve of f(x) = 2(x − 5)^2 − 7 is:', ['(5, −7)', '(−5, −7)', '(5, 7)'], 0, 'h = 5 and k = −7.'),
+    Q('The maximum value of f(x) = −x^2 + 8x − 10 is:', ['6', '−10', '4'], 0, 'The vertex is (4, 6).'),
+    Q('The set of real zeros of f(x) = 4 − x^2 is:', ['{2, −2}', '{4}', '{2}'], 0, '(2 − x)(2 + x) = 0.'),
+    Q('The domain of f(x) = (x − 3) ÷ (x^2 + 9) is:', ['R', 'R − {3}', 'R − {3, −3}'], 0, 'The denominator has no real zeros.'),
+    Q('The simplest form of (x^2 − 4) ÷ (x^2 + 2x) is:', ['(x − 2) ÷ x', '(x + 2) ÷ x', 'x − 2'], 0, 'Cancel the common factor (x + 2).'),
+    Q('The common domain of f(x) = 1 ÷ (x^2 − 4) and g(x) = 1 ÷ (x − 2) is:', ['R − {2, −2}', 'R − {2}', 'R − {−2}'], 0, 'The union of the excluded values.'),
+    Q('The functions f(x) = 1 ÷ x and g(x) = 2 ÷ (2x) are:', ['equivalent', 'not equivalent', 'equivalent only for x > 0'], 0, 'Same domain and the same values everywhere.'),
+    Q('2 ÷ (x − 1) − 1 ÷ (x − 1) in simplest form is:', ['1 ÷ (x − 1)', '3 ÷ (x − 1)', '1 ÷ (2x − 2)'], 0, 'Subtract the numerators over the same denominator.'),
+    Q('The least common denominator of 1 ÷ x^2 and 1 ÷ x^3 is:', ['x^3', 'x^2', 'x^5'], 0, 'The higher power contains the lower one.'),
+    Q('The set of real zeros of f(x) = x^2 − 4x + 4 is:', ['{2}', '{−2}', '{2, −2}'], 0, '(x − 2)^2 = 0.'),
+    Q('The domain of f(x) = x ÷ (x^2 − 2x) is:', ['R − {0, 2}', 'R − {2}', 'R − {0}'], 0, 'x(x − 2) = 0.'),
+    TF('The vertex of the curve of f(x) = (x − 1)^2 + 2 is the point (1, 2).', true, 'In the vertex form the vertex is (h, k).'),
+    TF('A rational algebraic function is undefined at the zeros of its denominator.', true, 'The quotient cannot be computed there.'),
+    TF('Two rational functions with the same simplest form are always equivalent.', false, 'Their domains may differ.'),
+    TF('The real zeros of a function are the x-coordinates of the points where its curve cuts the x-axis.', true, 'That is the graphical meaning.'),
+    ESSAY('Find the vertex of the curve of f(x) = x^2 − 2x − 3 and its set of real zeros.', 'The x-coordinate of the vertex is x = −b ÷ (2a) = 2 ÷ 2 = 1 and f(1) = 1 − 2 − 3 = −4, so the vertex is (1, −4). For the zeros, x^2 − 2x − 3 = (x − 3)(x + 1) = 0, so the set of real zeros is {3, −1}.'),
+    ESSAY('Simplify (x^2 + 3x) ÷ (x^2 − 9) and state its domain.', 'Factorize: the numerator is x(x + 3) and the denominator is (x − 3)(x + 3). The denominator is zero at x = 3 and x = −3, so the domain is R − {3, −3}. Cancelling (x + 3) gives the simplest form x ÷ (x − 3) with the same domain.')
+  ];
+}
+function realMathUnit2Deep(prefix) {
+  var base = realMathUnit2(prefix);
+  var u = prefix + '-u2';
+  var extras = [mathU2L1Extra(u), mathU2L2Extra(u), mathU2L3Extra(u), mathU2L4Extra(u), mathU2L5Extra(u)];
+  var exams = [mathU2L1ExamExtra(u), mathU2L2ExamExtra(u), mathU2L3ExamExtra(u), mathU2L4ExamExtra(u), mathU2L5ExamExtra(u)];
+  base.lessons.forEach(function (l, i) {
+    l.questions = l.questions.concat(extras[i]);
+    l.exam = l.exam.concat(exams[i]);
+    l.real = true;
+  });
+  base.questions = mathU2UnitBank(base);
+  base.exam = mathU2UnitExam(u);
+  base.real = true;
+  return base;
+}
+
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : demoUnits(termId + '-social', 'الدراسات')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
@@ -10095,7 +10473,7 @@ function realMathUnit1(prefix) {
 
 /* وحدات الرياضيات في الترم الأول: الأربع وحدات من كتاب الوزارة */
 function mathUnitsT1(prefix) {
-  return [realMathUnit1Deep(prefix), realMathUnit2(prefix), realMathUnit3(prefix), realMathUnit4(prefix)];
+  return [realMathUnit1Deep(prefix), realMathUnit2Deep(prefix), realMathUnit3(prefix), realMathUnit4(prefix)];
 }
 /* ===== Mathematics - Term 1 - Unit 2 questions and exam ===== */
 function realMathUnit2Questions(u) {
