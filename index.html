@@ -8685,6 +8685,193 @@ function realMathUnit3Deep(prefix) {
   return base;
 }
 
+/* ===== Mathematics - Term 1 - Unit 4 - Lesson 1 extra bank (Measures of Dispersion) ===== */
+function mathU4L1Extra(u) {
+  return [
+    Q('The range of the values 45, 52, 61, 48 is:', ['16', '13', '6'], 0, '61 − 45 = 16.'),
+    Q('The range of the values 3, 9, 4, 11, 7 is:', ['8', '7', '11'], 0, '11 − 3 = 8.'),
+    Q('The range of the values 20, 25, 30, 35 is:', ['15', '10', '5'], 0, '35 − 20 = 15.'),
+    Q('The range of the values 100, 102, 98, 105 is:', ['7', '5', '2'], 0, '105 − 98 = 7.'),
+    Q('The range of the values 5, 5, 5, 5 is:', ['0', '5', '1'], 0, 'The greatest and smallest values are equal.'),
+    Q('The arithmetic mean of the values 2, 4, 6, 8 is:', ['5', '6', '4'], 0, '20 ÷ 4 = 5.'),
+    Q('The arithmetic mean of the values 10, 20, 30 is:', ['20', '15', '30'], 0, '60 ÷ 3 = 20.'),
+    Q('The arithmetic mean of the values 4, 6, 8, 10 is:', ['7', '6', '8'], 0, '28 ÷ 4 = 7.'),
+    Q('The arithmetic mean of the values 6, 8, 10, 12, 14 is:', ['10', '12', '8'], 0, '50 ÷ 5 = 10.'),
+    Q('The standard deviation of the values 2, 4, 6, 8 is:', ['√5, about 2.24', '5', '√20, about 4.47'], 0, 'The mean is 5 and the squared deviations total 20, so σ = √(20 ÷ 4).'),
+    Q('The standard deviation of the values 4, 4, 6, 6 is:', ['1', '2', '4'], 0, 'The mean is 5 and the squared deviations total 4, so σ = √1 = 1.'),
+    Q('The standard deviation of the values 5, 5, 5, 5 is:', ['0', '5', '1'], 0, 'All the values equal the mean, so there is no deviation.'),
+    Q('The standard deviation of the values 2, 2, 8, 8 is:', ['3', '6', '9'], 0, 'The mean is 5 and the squared deviations total 36, so σ = √9 = 3.'),
+    Q('The variance of the values 2, 4, 6, 8 is:', ['5', '√5', '20'], 0, 'The variance is the mean of the squared deviations, 20 ÷ 4 = 5.'),
+    Q('The variance of the values 4, 4, 6, 6 is:', ['1', '2', '4'], 0, 'The squared deviations total 4 and 4 ÷ 4 = 1.'),
+    Q('The standard deviation of the values 10, 12, 14, 16 is:', ['√5, about 2.24', '√10, about 3.16', '4'], 0, 'The mean is 13 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 7, 9, 11, 13 is:', ['√5, about 2.24', '2', '5'], 0, 'The mean is 10 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 8, 8, 10, 10 is:', ['1', '2', '0'], 0, 'The mean is 9 and the squared deviations total 4.'),
+    Q('A distribution has the value 1 with frequency 2 and the value 3 with frequency 2. Its standard deviation is:', ['1', '2', '4'], 0, 'The mean is 2 and Σf(x − x̄)^2 = 4, so σ = √(4 ÷ 4) = 1.'),
+    Q('A distribution has the value 5 with frequency 4 and the value 9 with frequency 4. Its standard deviation is:', ['2', '4', '1'], 0, 'The mean is 7 and Σf(x − x̄)^2 = 32, so σ = √(32 ÷ 8) = 2.'),
+    Q('A distribution has the value 3 with frequency 5 and the value 7 with frequency 5. Its standard deviation is:', ['2', '4', '5'], 0, 'The mean is 5 and Σf(x − x̄)^2 = 40, so σ = √(40 ÷ 10) = 2.'),
+    Q('A distribution has the value 2 with frequency 3 and the value 6 with frequency 1. Its arithmetic mean is:', ['3', '4', '6'], 0, 'Σfx = 12 and Σf = 4, so the mean is 3.'),
+    Q('A distribution has the value 0 with frequency 1 and the value 4 with frequency 3. Its arithmetic mean is:', ['3', '4', '2'], 0, 'Σfx = 12 and Σf = 4, so the mean is 3.'),
+    Q('The centre of the interval 10–20 is:', ['15', '10', '20'], 0, '(10 + 20) ÷ 2 = 15.'),
+    Q('The centre of the interval 20–30 is:', ['25', '20', '15'], 0, '(20 + 30) ÷ 2 = 25.'),
+    Q('The centre of the interval 0–8 is:', ['4', '8', '2'], 0, '(0 + 8) ÷ 2 = 4.'),
+    Q('Of two sets of data, the more consistent set is the one with:', ['the smaller standard deviation', 'the greater range', 'the greater mean'], 0, 'A small standard deviation means the values are close to the mean.'),
+    Q('If the standard deviation of a set of values is zero then:', ['all the values are equal', 'all the values are zero', 'the mean is zero'], 0, 'No deviation from the mean means every value equals the mean.'),
+    Q('The measure of dispersion that depends only on the greatest and the smallest values is:', ['the range', 'the standard deviation', 'the arithmetic mean'], 0, 'The other values do not affect the range.'),
+    Q('The standard deviation is measured in:', ['the same unit as the data', 'square units of the data', 'no unit'], 0, 'It is the square root of a mean of squares, so it returns to the original unit.'),
+    TF('The range of a set of values equals the greatest value minus the smallest value.', true, 'That is the definition of the range.'),
+    TF('The standard deviation uses all the values of the set.', true, 'That is why it is the most important measure of dispersion.'),
+    TF('A large standard deviation means that the values are consistent and close to the mean.', false, 'A large standard deviation means the values are more spread out.'),
+    TF('The range is affected by extreme values.', true, 'It depends only on the two extreme values.'),
+    TF('If the standard deviation of a set is zero then all its values are equal.', true, 'Every value equals the mean.'),
+    TF('The variance is the square of the standard deviation.', true, 'So the standard deviation is its positive square root.'),
+    TF('The standard deviation of a set of values can be negative.', false, 'It is the positive square root of a mean of squares.'),
+    TF('The arithmetic mean of the values 3, 5, 7 is 5.', true, '15 ÷ 3 = 5.'),
+    TF('The centre of the interval 30–40 is 35.', true, '(30 + 40) ÷ 2 = 35.'),
+    TF('Two sets with the same arithmetic mean have the same dispersion.', false, 'They may be spread very differently around that mean.')
+  ];
+}
+function mathU4L1ExamExtra(u) {
+  return [
+    Q('The range of the values 64, 58, 71, 66 is:', ['13', '7', '10'], 0, '71 − 58 = 13.'),
+    Q('The range of the values 15, 22, 19, 27, 20 is:', ['12', '5', '15'], 0, '27 − 15 = 12.'),
+    Q('The arithmetic mean of the values 12, 14, 16, 18 is:', ['15', '16', '14'], 0, '60 ÷ 4 = 15.'),
+    Q('The standard deviation of the values 1, 3, 5, 7 is:', ['√5, about 2.24', '√10, about 3.16', '4'], 0, 'The mean is 4 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 6, 6, 8, 8 is:', ['1', '2', '0'], 0, 'The mean is 7 and the squared deviations total 4.'),
+    Q('The variance of the values 10, 12, 14, 16 is:', ['5', '√5', '20'], 0, 'The mean of the squared deviations is 20 ÷ 4 = 5.'),
+    Q('A distribution has the value 4 with frequency 3 and the value 8 with frequency 1. Its arithmetic mean is:', ['5', '6', '4'], 0, 'Σfx = 20 and Σf = 4, so the mean is 5.'),
+    Q('The centre of the interval 40–50 is:', ['45', '40', '50'], 0, '(40 + 50) ÷ 2 = 45.'),
+    Q('Of two groups with the same mean, the group whose marks lie between 24 and 33 is:', ['more consistent than the group between 6 and 43', 'less consistent', 'equally consistent'], 0, 'A smaller spread means more consistency.'),
+    Q('The standard deviation of the values 9, 9, 9, 9, 9 is:', ['0', '9', '1'], 0, 'All the values equal the mean.'),
+    TF('The range ignores the values between the greatest and the smallest.', true, 'It depends on the two extreme values only.'),
+    TF('A small standard deviation means the values are close to the arithmetic mean.', true, 'That is the meaning of a small dispersion.')
+  ];
+}
+
+/* ===== Mathematics - Term 1 - Unit 4 - review bank, unit exam, deep wrapper ===== */
+function mathU4UnitNew(u) {
+  return [
+    Q('The range of the values 82, 75, 90, 68 is:', ['22', '15', '7'], 0, '90 − 68 = 22.'),
+    Q('The range of the values 14, 21, 9, 17 is:', ['12', '7', '5'], 0, '21 − 9 = 12.'),
+    Q('The range of the values 6, 11, 3, 8 is:', ['8', '5', '3'], 0, '11 − 3 = 8.'),
+    Q('The range of the values 120, 135, 128, 142 is:', ['22', '14', '7'], 0, '142 − 120 = 22.'),
+    Q('The range of the values 33, 41, 38, 35 is:', ['8', '6', '3'], 0, '41 − 33 = 8.'),
+    Q('The range of the values 7, 7, 12, 12 is:', ['5', '7', '0'], 0, '12 − 7 = 5.'),
+    Q('The range of the values 55, 60, 58, 62 is:', ['7', '5', '4'], 0, '62 − 55 = 7.'),
+    Q('The range of the values 1, 9, 4, 6 is:', ['8', '5', '9'], 0, '9 − 1 = 8.'),
+    Q('The range of the values 88, 92, 79, 95 is:', ['16', '13', '4'], 0, '95 − 79 = 16.'),
+    Q('The range of the values 24, 30, 27, 21 is:', ['9', '6', '3'], 0, '30 − 21 = 9.'),
+    Q('The arithmetic mean of the values 3, 7, 9, 5 is:', ['6', '7', '5'], 0, '24 ÷ 4 = 6.'),
+    Q('The arithmetic mean of the values 12, 16, 20 is:', ['16', '18', '14'], 0, '48 ÷ 3 = 16.'),
+    Q('The arithmetic mean of the values 5, 10, 15, 20 is:', ['12.5', '15', '10'], 0, '50 ÷ 4 = 12.5.'),
+    Q('The arithmetic mean of the values 8, 9, 10, 11, 12 is:', ['10', '11', '9'], 0, '50 ÷ 5 = 10.'),
+    Q('The arithmetic mean of the values 2, 4, 6, 8, 10, 12 is:', ['7', '6', '8'], 0, '42 ÷ 6 = 7.'),
+    Q('The arithmetic mean of the values 40, 50, 60 is:', ['50', '45', '55'], 0, '150 ÷ 3 = 50.'),
+    Q('The arithmetic mean of the values 15, 25, 35 is:', ['25', '30', '20'], 0, '75 ÷ 3 = 25.'),
+    Q('The arithmetic mean of the values 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 is:', ['5.5', '5', '6'], 0, '55 ÷ 10 = 5.5.'),
+    Q('The arithmetic mean of the values 6, 6, 6, 10 is:', ['7', '6', '8'], 0, '28 ÷ 4 = 7.'),
+    Q('The arithmetic mean of the values 18, 22, 26, 30 is:', ['24', '26', '22'], 0, '96 ÷ 4 = 24.'),
+    Q('The standard deviation of the values 4, 6, 8, 10 is:', ['√5, about 2.24', '√10, about 3.16', '3'], 0, 'The mean is 7 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 6, 8, 10, 12 is:', ['√5, about 2.24', '2', '√10, about 3.16'], 0, 'The mean is 9 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 1, 5, 9, 13 is:', ['√20, about 4.47', '√5, about 2.24', '12'], 0, 'The mean is 7 and the squared deviations total 80.'),
+    Q('The standard deviation of the values 3, 5, 7, 9 is:', ['√5, about 2.24', '2', '6'], 0, 'The mean is 6 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 2, 6, 10, 14 is:', ['√20, about 4.47', '√5, about 2.24', '6'], 0, 'The mean is 8 and the squared deviations total 80.'),
+    Q('The standard deviation of the values 0, 4, 8, 12 is:', ['√20, about 4.47', '4', '12'], 0, 'The mean is 6 and the squared deviations total 80.'),
+    Q('The standard deviation of the values 5, 5, 9, 9 is:', ['2', '4', '1'], 0, 'The mean is 7 and the squared deviations total 16.'),
+    Q('The standard deviation of the values 12, 12, 16, 16 is:', ['2', '4', '0'], 0, 'The mean is 14 and the squared deviations total 16.'),
+    Q('The standard deviation of the values 1, 1, 9, 9 is:', ['4', '8', '2'], 0, 'The mean is 5 and the squared deviations total 64.'),
+    Q('The standard deviation of the values 3, 3, 11, 11 is:', ['4', '2', '8'], 0, 'The mean is 7 and the squared deviations total 64.'),
+    Q('The standard deviation of the values 7, 7, 7, 7 is:', ['0', '7', '1'], 0, 'There is no deviation from the mean.'),
+    Q('The standard deviation of the values 10, 10, 14, 14 is:', ['2', '4', '1'], 0, 'The mean is 12 and the squared deviations total 16.'),
+    Q('The standard deviation of the values 4, 8, 12, 16 is:', ['√20, about 4.47', '√5, about 2.24', '12'], 0, 'The mean is 10 and the squared deviations total 80.'),
+    Q('The standard deviation of the values 6, 10, 14, 18 is:', ['√20, about 4.47', '4', '√5, about 2.24'], 0, 'The mean is 12 and the squared deviations total 80.'),
+    Q('The standard deviation of the values 20, 22, 24, 26 is:', ['√5, about 2.24', '2', '6'], 0, 'The mean is 23 and the squared deviations total 20.'),
+    Q('The variance of the values 4, 6, 8, 10 is:', ['5', '√5', '20'], 0, 'The mean of the squared deviations is 20 ÷ 4 = 5.'),
+    Q('The variance of the values 5, 5, 9, 9 is:', ['4', '2', '16'], 0, 'The squared deviations total 16 and 16 ÷ 4 = 4.'),
+    Q('The variance of the values 1, 1, 9, 9 is:', ['16', '4', '64'], 0, 'The squared deviations total 64 and 64 ÷ 4 = 16.'),
+    Q('The variance of the values 8, 8, 10, 10 is:', ['1', '2', '4'], 0, 'The squared deviations total 4 and 4 ÷ 4 = 1.'),
+    Q('The variance of the values 10, 12, 14, 16 is:', ['5', '25', '√5'], 0, 'The mean of the squared deviations is 20 ÷ 4 = 5.'),
+    Q('A distribution has the value 2 with frequency 2 and the value 6 with frequency 2. Its standard deviation is:', ['2', '4', '1'], 0, 'The mean is 4 and Σf(x − x̄)^2 = 16, so σ = √(16 ÷ 4) = 2.'),
+    Q('A distribution has the value 1 with frequency 4 and the value 5 with frequency 4. Its standard deviation is:', ['2', '4', '1'], 0, 'The mean is 3 and Σf(x − x̄)^2 = 32, so σ = √(32 ÷ 8) = 2.'),
+    Q('A distribution has the value 10 with frequency 3 and the value 14 with frequency 1. Its arithmetic mean is:', ['11', '12', '10'], 0, 'Σfx = 44 and Σf = 4, so the mean is 11.'),
+    Q('The centre of the interval 50–60 is:', ['55', '50', '60'], 0, '(50 + 60) ÷ 2 = 55.'),
+    Q('The centre of the interval 12–18 is:', ['15', '12', '18'], 0, '(12 + 18) ÷ 2 = 15.'),
+    Q('Group A has standard deviation 1.2 and group B has standard deviation 3.4. The more consistent group is:', ['group A', 'group B', 'they are equal'], 0, 'The smaller standard deviation means the values are closer to the mean.'),
+    Q('The measure of dispersion that uses all the values of the set is:', ['the standard deviation', 'the range', 'the arithmetic mean'], 0, 'The standard deviation uses every value.'),
+    Q('If all the values of a set are equal, the range is:', ['0', 'the value itself', 'undefined'], 0, 'The greatest and smallest values are equal.'),
+    Q('Which of the following is not a measure of dispersion?', ['the arithmetic mean', 'the range', 'the standard deviation'], 0, 'The mean is a measure of central tendency.'),
+    Q('The standard deviation of a set of values is 4. Its variance is:', ['16', '2', '8'], 0, 'The variance is the square of the standard deviation.'),
+    Q('A set of values has variance 25. Its standard deviation is:', ['5', '25', '12.5'], 0, 'The standard deviation is the positive square root.'),
+    TF('The standard deviation is the positive square root of the variance.', true, 'By definition.'),
+    TF('A small range means the values are close together.', true, 'The extremes are near each other.'),
+    TF('The arithmetic mean is a measure of dispersion.', false, 'It is a measure of central tendency.'),
+    TF('The range of the values 4, 4, 4 is zero.', true, 'The greatest and smallest values are equal.'),
+    TF('For n values, the standard deviation is the positive square root of the mean of the squared deviations from the mean.', true, 'That is the formula σ = √(Σ(x − x̄)^2 ÷ n).'),
+    TF('For a frequency distribution the arithmetic mean equals Σfx ÷ Σf.', true, 'That is the mean of a frequency distribution.'),
+    TF('For a distribution with intervals the centre of each interval is used as its value.', true, 'The centre is (lower limit + upper limit) ÷ 2.'),
+    TF('The standard deviation of a set of values is always greater than its range.', false, 'The spread of the values around the mean is smaller than the distance between the extremes.'),
+    TF('A large range means the values are more spread out.', true, 'The extremes are far apart.'),
+    TF('Two sets can have the same range but different standard deviations.', true, 'The range ignores the values in between.'),
+    TF('The variance has the same unit as the data.', false, 'It is measured in square units of the data.'),
+    TF('If all the values of a set are equal then both the range and the standard deviation are zero.', true, 'There is no spread at all.'),
+    TF('The range uses every value of the set.', false, 'It uses only the greatest and smallest values.'),
+    TF('The standard deviation of the values 2, 2, 2, 2 is 2.', false, 'It is zero.'),
+    TF('A set of values with standard deviation zero has all its values equal.', true, 'Every value equals the mean.'),
+    TF('The arithmetic mean of the values 10, 20, 30 is 20.', true, '60 ÷ 3 = 20.'),
+    TF('The centre of the interval 60–70 is 65.', true, '(60 + 70) ÷ 2 = 65.'),
+    TF('If the values are close to the mean the standard deviation is small.', true, 'That is what a small dispersion means.'),
+    TF('The standard deviation of the values 1, 3, 5, 7 is √5.', true, 'The squared deviations total 20 and 20 ÷ 4 = 5.')
+  ];
+}
+function mathU4UnitBank(base) {
+  var lesson = base.lessons[0].questions;
+  return lesson.concat(mathU4UnitNew(base.id));
+}
+function mathU4UnitExam(u) {
+  return [
+    Q('The range of the values 47, 55, 62, 51 is:', ['15', '11', '7'], 0, '62 − 47 = 15.'),
+    Q('The range of the values 9, 3, 14, 7, 11 is:', ['11', '8', '5'], 0, '14 − 3 = 11.'),
+    Q('The range of the values 25, 25, 25, 25 is:', ['0', '25', '1'], 0, 'The extremes are equal.'),
+    Q('The arithmetic mean of the values 7, 9, 11, 13 is:', ['10', '11', '9'], 0, '40 ÷ 4 = 10.'),
+    Q('The arithmetic mean of the values 30, 40, 50, 60 is:', ['45', '40', '50'], 0, '180 ÷ 4 = 45.'),
+    Q('The arithmetic mean of the values 4, 8, 12 is:', ['8', '12', '6'], 0, '24 ÷ 3 = 8.'),
+    Q('The standard deviation of the values 1, 3, 5, 7 is:', ['√5, about 2.24', '4', '√10, about 3.16'], 0, 'The mean is 4 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 10, 10, 12, 12 is:', ['1', '2', '0'], 0, 'The mean is 11 and the squared deviations total 4.'),
+    Q('The standard deviation of the values 2, 2, 10, 10 is:', ['4', '2', '8'], 0, 'The mean is 6 and the squared deviations total 64.'),
+    Q('The standard deviation of the values 5, 7, 9, 11 is:', ['√5, about 2.24', '2', '6'], 0, 'The mean is 8 and the squared deviations total 20.'),
+    Q('The standard deviation of the values 3, 3, 3, 3 is:', ['0', '3', '1'], 0, 'All the values equal the mean.'),
+    Q('The variance of the values 6, 8, 10, 12 is:', ['5', '√5', '20'], 0, 'The mean of the squared deviations is 20 ÷ 4 = 5.'),
+    Q('The variance of the values 3, 3, 7, 7 is:', ['4', '2', '16'], 0, 'The squared deviations total 16 and 16 ÷ 4 = 4.'),
+    Q('A set of values has standard deviation 6. Its variance is:', ['36', '3', '12'], 0, 'The variance is the square of the standard deviation.'),
+    Q('A set of values has variance 49. Its standard deviation is:', ['7', '49', '24.5'], 0, 'The positive square root of 49.'),
+    Q('A distribution has the value 4 with frequency 2 and the value 8 with frequency 2. Its standard deviation is:', ['2', '4', '1'], 0, 'The mean is 6 and Σf(x − x̄)^2 = 16, so σ = 2.'),
+    Q('A distribution has the value 2 with frequency 1 and the value 8 with frequency 3. Its arithmetic mean is:', ['6.5', '5', '8'], 0, 'Σfx = 26 and Σf = 4, so the mean is 6.5.'),
+    Q('The centre of the interval 30–40 is:', ['35', '30', '40'], 0, '(30 + 40) ÷ 2 = 35.'),
+    Q('The centre of the interval 5–15 is:', ['10', '5', '15'], 0, '(5 + 15) ÷ 2 = 10.'),
+    Q('The range of the values 15, 18, 22, 25 is:', ['10', '7', '4'], 0, '25 − 15 = 10.'),
+    Q('Two sets of marks have the same mean. The set that is more consistent has:', ['the smaller standard deviation', 'the greater standard deviation', 'the greater range'], 0, 'A smaller standard deviation means less spread.'),
+    Q('Which measure of dispersion is most affected by one extreme value?', ['the range', 'the standard deviation', 'neither'], 0, 'The range depends only on the two extremes.'),
+    Q('The standard deviation of the values 4, 4, 4, 4, 4, 4 is:', ['0', '4', '2'], 0, 'All the values equal the mean.'),
+    Q('The arithmetic mean of the values 2, 2, 2, 10 is:', ['4', '2', '8'], 0, '16 ÷ 4 = 4.'),
+    TF('The range is the difference between the greatest and the smallest value.', true, 'That is its definition.'),
+    TF('The standard deviation uses all the values of the set.', true, 'That is why it is preferred over the range.'),
+    TF('A set of values can have a negative standard deviation.', false, 'It is the positive square root of a mean of squares.'),
+    TF('If the standard deviation of a set is zero then all its values are equal.', true, 'There is no deviation from the mean.'),
+    ESSAY('Find the range and the standard deviation of the values 13, 15, 17, 18, 12.', 'The range is 18 − 12 = 6. The arithmetic mean is 75 ÷ 5 = 15. The deviations are −2, 0, 2, 3 and −3, and their squares are 4, 0, 4, 9 and 9, with total 26. So the standard deviation is √(26 ÷ 5) which is approximately 2.28.'),
+    ESSAY('Explain why the standard deviation is a better measure of dispersion than the range, using an example.', 'The range uses only the greatest and the smallest values, so it ignores all the values in between and is affected by a single extreme value. The standard deviation uses every value, because it is built from the deviations of all the values from the arithmetic mean. For example the two sets 5, 5, 5, 5, 5, 20 and 5, 12, 5, 13, 5, 10 have the same range but different standard deviations, so the standard deviation describes the spread more truthfully.')
+  ];
+}
+function realMathUnit4Deep(prefix) {
+  var base = realMathUnit4(prefix);
+  var u = prefix + '-u4';
+  base.lessons[0].questions = base.lessons[0].questions.concat(mathU4L1Extra(u));
+  base.lessons[0].exam = base.lessons[0].exam.concat(mathU4L1ExamExtra(u));
+  base.lessons[0].real = true;
+  base.questions = mathU4UnitBank(base);
+  base.exam = mathU4UnitExam(u);
+  base.real = true;
+  return base;
+}
+
 function buildSubjects(termId) {
   return [
     { id: termId + '-social', name: 'الدراسات الاجتماعية', units: (termId === 't1' ? socialUnitsT1(termId + '-social') : demoUnits(termId + '-social', 'الدراسات')), final: (termId === 't1' ? realSocialFinal() : demoFinal('الدراسات')) },
@@ -10972,7 +11159,7 @@ function realMathUnit1(prefix) {
 
 /* وحدات الرياضيات في الترم الأول: الأربع وحدات من كتاب الوزارة */
 function mathUnitsT1(prefix) {
-  return [realMathUnit1Deep(prefix), realMathUnit2Deep(prefix), realMathUnit3Deep(prefix), realMathUnit4(prefix)];
+  return [realMathUnit1Deep(prefix), realMathUnit2Deep(prefix), realMathUnit3Deep(prefix), realMathUnit4Deep(prefix)];
 }
 /* ===== Mathematics - Term 1 - Unit 2 questions and exam ===== */
 function realMathUnit2Questions(u) {
